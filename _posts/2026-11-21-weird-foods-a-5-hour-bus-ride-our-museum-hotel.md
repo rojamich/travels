@@ -70,7 +70,7 @@ We went to haul our stuff upstairs and took the elevator one by one.
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795893794/yussn7w9fi6wgqx6p0cd.jpg "Mike wanted to go at the same time...it's like he doesn't remember that he's gotten stuck in two elevators in the last three months!")
 
-Our room is nice, good for a short stay. We do have "ac" in our room but it was another shared system so the heat kicked on randomly. By now, we feel these should be illegal. And you should only open the window if you're fine with the crowd noises! Its a busy street, as you can imagine. We are so grateful for a large and comfy bed 🛏️
+Our room is nice, good for a short stay. We do have "ac" in our room but it was another shared system so the heat kicked on randomly. It like other people aren't using the AC in winter or something?? By now, we feel these should be illegal. And you should only open the window if you're fine with the crowd noises! Its a busy street, as you can imagine. We are so grateful for a large and comfy bed 🛏️
 
 Hungry, we set out to try some local dishes! Steps away from our place is the historic Bar Santos where the line stretched down the street. An even longer line of people stood across from it, eating, using the wall as a table. We ordered local favorites: 
 
