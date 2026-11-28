@@ -15,14 +15,13 @@ header:
 tags:
   - Architecture
   - Tours
-  - Sight-Seeing
   - Trains
   - Christmas
 new_tags: []
 location:
-  name: " Monument to Francesc Macià, Barcelona"
-  lat: 41
-  lng: 2.1701
+  name: Barcelona Cathedral, Barcelona
+  lat: 41.38414764404297
+  lng: 2.1763949394226074
 stay: day_trip
 toc: false
 ---
