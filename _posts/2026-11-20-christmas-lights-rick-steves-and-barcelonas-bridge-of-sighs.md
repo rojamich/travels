@@ -45,7 +45,7 @@ There are many who wish Catalunya to be independent from Spain. They have their 
 
 We enjoyed walking down the Ramblas but it will probably be even more beautiful when the construction is finished 🚧
 
-Turning off of the Ramblas, we admired the architecture of the Gothic Quarter!
+Turning off of the Ramblas, we admired the architecture as we went.
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795868078/wbysdtgagqhnxzgxoenz.jpg)
 
