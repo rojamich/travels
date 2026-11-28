@@ -25,7 +25,7 @@ location:
 stay: day_trip
 toc: false
 ---
-Two Barcelona tours down and one to go! Rick Steves is back to walk us through the historic district of Barcelona 
+Two Barcelona tours down and one to go! Rick Steves is back to walk us through the historic district of Barcelona. 
 
 On our way over, we saw this: 
 
@@ -45,9 +45,11 @@ There are many who wish Catalunya to be independent from Spain. They have their 
 
 We enjoyed walking down the Ramblas but it will probably be even more beautiful when the construction is finished 🚧
 
+Turning off of the Ramblas, we admired the architecture of the Gothic Quarter!
+
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795868078/wbysdtgagqhnxzgxoenz.jpg)
 
-This architecture is stunning! Beautiful gothic stone work and lovely balconies. Check out the roofs, you'll see the pully system used to help people move in (especially heavy furniture) as these buildings don't have elevators!
+Check out the beautiful gothic stone work and lovely balconies. If you look at the roofs, you'll see the pully system used to help people move in (especially heavy furniture) as these buildings don't have elevators!
 
 Down a side alley, we found the Els Quatre Gats — The four cats and we learned that Picasso used to hang out here and nurse drinks! Check out the beautiful hanging lantern with a dragon on it 🐲
 
