@@ -30,7 +30,7 @@ This meant the train was cancelled until further notice so we switched to a five
 
 Madrid's bus station is HUGE and got so busy — probably, in part, because of all the cancelled trains. Our bus dock was announced and we headed over, hoping for enough space for our bags. Thankfully, we boarded quickly (seemingly no order and an out-of-sorts driver). As I hopped on board, the driver half-heartedly pointed to my travel mug and said no beverages and then left.. There was plenty of space for bags below and we found our seats in the back, grateful (somewhat) that there was no bathroom on board. On one hand, I hydrate like crazy but on the other, I don't want to smell that the whole ride.
 
-Much to our delight, the bus ride was actually really enjoyable! I sorted photos, listened to music and we were at the bus stop before we knew it! It was a really lengthy stop, maybe 30 minutes? But we were making great times! For the first time in human history, there was a line for the men's restroom but not the women's. It was a real sausage fest to say the least. 
+Much to our delight, the bus ride was actually really enjoyable! I sorted photos, listened to music and we were at the halfway point rest stop before we knew it! It was a really lengthy stop, maybe 30 minutes? But we were making great time! For the first time in human history, there was a line for the men's restroom but not the women's. It was a real sausage fest to say the least. 
 
 The ride towards Cordoba was a scenic and pretty one! 
 
