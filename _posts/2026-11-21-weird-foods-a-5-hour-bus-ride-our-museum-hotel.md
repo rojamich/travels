@@ -88,7 +88,7 @@ On the upside, we passed the Historical Archive of Cordoba — isn't it pretty? 
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795894441/hurcjwau2i30blvtydyx.jpg)
 
-Our last site before turning in was the Templo Romano: A Roman temple from the first century that wasn't discovered until the 1950s!
+Before turning in, we happened upon this! It is the Templo Romano: A Roman temple from the first century that wasn't discovered until the 1950s! We were set to see it if we had time on our last day, but stumbled upon it here. How lucky!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795894452/n7ummysz0pwn9inszark.jpg)
 
