@@ -24,7 +24,7 @@ location:
 stay: night
 toc: false
 ---
-Beep Beep, all aboard! It was transfer day: Madrid ➡️ Cordoba. That's about a two hour train ride and we had booked for months! Unfortunately, there was a major train crash (twice) this year, but the most recent being in November: [https://www.bbc.com/news/articles/c6x2wwnz5445o ](https://www.bbc.com/news/articles/c6x2wwnz5445o)
+Beep Beep, all aboard! It was transfer day: Madrid ➡️ Cordoba. That's about a two hour train ride and we've had it booked for months! Unfortunately, there was a major train crash (twice) this year, but the most recent being in November: [https://www.bbc.com/news/articles/c6x2wwnz5445o ](https://www.bbc.com/news/articles/c6x2wwnz5445o)
 
 This meant the train was cancelled until further notice so we switched to a five hour bus ride. Our last long bus ride was in Belgium and its not our favorite form of transportation. We are hoping it'll be more pleasant than the hassle of a plane ride. All packed up, we headed to the bus station, grabbing coffee along the way ☕
 
