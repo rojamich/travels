@@ -72,7 +72,7 @@ We went to haul our stuff upstairs and took the elevator one by one.
 
 Our room is nice, good for a short stay. We do have "ac" in our room but it was another shared system so the heat kicked on randomly. It like other people aren't using the AC in winter or something?? By now, we feel these should be illegal. And you should only open the window if you're fine with the crowd noises! Its a busy street, as you can imagine. We are so grateful for a large and comfy bed 🛏️
 
-Hungry, we set out to try some local dishes! Steps away from our place is the historic Bar Santos where the line stretched down the street. An even longer line of people stood across from it, eating, using the wall as a table. We ordered local favorites: 
+Hungry, we set out to try some local dishes! Steps away from our place is the historic Bar Santos where the line stretched down the street. An even longer line of people stood across from it, eating, using the historic mosque-cathedral wall as a table. We ordered local favorites: 
 
 1. Tortilla de patatas: Spanish potato omelette
 2. Salmorejo cordobés: cold, creamy tomato and ham soup
@@ -80,7 +80,9 @@ Hungry, we set out to try some local dishes! Steps away from our place is the hi
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795894175%2Fdugrydmbwrirxfj6izwc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795894176%2Flg7zsu4ntt1kiebjuiiq.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-It was all bad. The soup wouldn't be bad if it was hot! Who wants cold soup?? Oy. We set out in search for gelato. Unfortunately, we found it, and it was also bad. 
+It was all bad. The soup wouldn't be bad if it was hot! Who wants cold soup?? Oy. After we finished eating, we saw a streetsweeper coming. It was heedless of the tourists standing at the wall and began storming up the busy roadway. People scattered, leaving cups and food, others scrambled up atop the wall to safety! That driver gave zero cares 🫪
+
+We set out in search for gelato. Unfortunately, we found it, and it was also bad. 
 
 On the upside, we pasted the Historical Archive of Cordoba — isn't it pretty?
 
