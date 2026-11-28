@@ -6,7 +6,7 @@ categories:
 order: 6.75
 header:
   teaser_focal_x: 50
-  teaser_focal_y: 47
+  teaser_focal_y: 37
   overlay_focal_x: 50
   overlay_focal_y: 41
   overlay_filter: 0.4
@@ -64,7 +64,7 @@ Peaking through the narrow walkways, we see the highlight of the tour: Barcelona
 
 The spiky spires were designed to look like flickering, spiritual fires and is actually a gothic style called flamboyant (meaning flame-like!)
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869544%2Fuya8x40kbwoevikspm5t.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869552%2Fkrf9fvj3hqi9iqvcawif.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869560%2Fy5snjw4xjpm0dldbooc1.jpg%22%7D%5D%2C%22caption%22%3A%22The%20spire%20is%20230feet%20tall!%20%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2224%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869544%2Fuya8x40kbwoevikspm5t.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2226%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869552%2Fkrf9fvj3hqi9iqvcawif.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2228%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869560%2Fy5snjw4xjpm0dldbooc1.jpg%22%7D%5D%2C%22caption%22%3A%22The%20spire%20is%20230feet%20tall!%20%22%7D %}
 
 For 2,000 years, a religious site has stood on this ground — Roman temples, Pagan temples, and finally this Cathedral, built in the 1300s!
 
@@ -86,4 +86,48 @@ The tour took us through some of the gothic, twisting, and narrow alleyways.
 
 We passed the Jewish Quarter where the Jewish population was forced to live — there was a tour group in this tight space so it wasn't easy to get a photo. There weren't many indications of it being a Jewish neighborhood either. Eventually, Jews here were forced to convert, expelled, or massacred. The Jewish Quarter then ceased to exist. 
 
-The tour returned us to the
+The tour returned us to the Monument to the Martyrs where we veered left a the lane connected on each side by the Sky Bridge. On our way, we passed a street performer and learned that many cities in Spain have strict rules and permits that regulate their public entertainers. The permits are granted for specific times of year, dedicated spots only, for short periods of time. 
+
+Looking up at the bridge, Mike says it reminds him of the Venice Bridge of Sighs, at that moment in the tour, Rick says, "This elaborately-carved stone structure has been compared with Venice's famed Bridge of Sighs," WOW, you are good, babe!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%22100%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795875049%2Ftfamxoigudfgqjlndf4j.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795875077%2Fd9cpd3jgxeuwtyfvt6zg.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795816458%2Fqbj8mpyzfnepng01jsti.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The bridge connects the Catalan government building and a mansion that used to house the Catalan President for ceremonies. Continuing down the street, it opens up to the Plaça de Sant Jaume. 
+
+We pull up short to see police surrounding this meager protest. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795875230/hdtqjed0qgp6rou0fuyc.jpg "The building behind the protestor is Barcelona City Hall!")
+
+The protests are hosting a hunger strike to bring awareness and change regarding the housing crisis here in Spain.  The generalized protests occurring in Spain are uncommon and haven't happened for 14 years! From the UN Habitat website, they say, "Around 2,000 people sleep on the streets of Barcelona every night—a 43% increase since 2023".
+
+Behind the protestors sits the Historic Government Palace which houses the Catalan regional government.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795875788/evm9nz4zovefkv3efhjj.jpg)
+
+I took a peek down the street and look how idyllic it is 😍
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795875828/kzxfttd941nrrybxs3mk.jpg)
+
+In need of snacks and train snacks for later (of course), we stopped into a place called Gelaaati DI MARCO. I had a cinnamon roll gelato and we grabbed cannoli for later. We've been craving them!
+
+Curving through the winding lanes once again, we passed the same tour group for a third time! I swear we aren't following you sir, we can't even understand what you're saying. He didn't notice us, this all went on in my head lol. We were on the way to the Roman Temple of Augustus.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795875836/fdqevatdfrm41z2d6d4v.jpg)
+
+In 15BC, Romans built the town of Barcino and founded a fort in this very spot! This is what's left of a 120ft long temple😲
+
+This concluded our tour by Rick and we learned so much about Barcelona today and saw some unforgettable structures. I love this city 😍 I'm so grateful we made this spontaneous trip! Now it was time to walk to the metro station. After one oops, we took the wrong stop, we exited the station and walked the rest of the way to the train station. Its huge! But, somehow, has limited food options. Unpicky, Mike found a ham stand and got a sandwich while I circled the train station trying to get back to the McDonalds (twice in one day, clearly desperate for food). This time I tried the Big Mac. I'd gotten food poisoning once from one when I was a tween and hadn't tried it ever again 🤢 Thankfully, this one wasn't bad, in either sense of the word. I didn't get sick and it was tasty. 
+
+Time to head through security, hmm is this the line for our security section? No one is in line... We tried to ask the security officer running the line but he scanned our tickets instead, motioned for us to come around the poles, exasperated, shaking his head, and muttering about us. What a douchecanoe 🛶 The security men running the luggage scanners said we didn't have to run our food bags through the scanners... what kind of security are they running here??
+
+The line for our train was LOOONNNNNNNNG 🧍🏻🧍🏻‍♂️🧍🏻‍♀️🧍🏻‍♀️🧍🏻‍♂️🧍🏻🧍🏻🧍🏻‍♂️🧍🏻‍♀️and we were in it for at least a half our. About 8 minutes before the train was set to depart, we were finally moving and boarding the train 😅It was a good train ride, I got to work more on the blog 🥳
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795875842/xyan82jqah8gywrceajp.jpg)
+
+Plus, the cannolis were fantastic! Mike got the pistachio (now is usual) and I got the chocolate, wow!!
+
+Back in Madrid, the train ride was four hours long but felt too short anyways! We stepped out into the street for our walk back to the hotel and the lights were finally lit up! What a treat!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795816466%2Fk9iexsn4plqsp3nemrrh.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%22100%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795877107%2Fjkhsuekagynl8wyhuuxp.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2243%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795877103%2Fpxlzffi0uporyejwh4jv.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%22100%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795877104%2Frck5l9nmiyqw90mipxad.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Man, this day was seriously amazing 💗💗💗
