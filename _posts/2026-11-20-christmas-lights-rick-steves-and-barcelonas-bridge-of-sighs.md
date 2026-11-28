@@ -19,9 +19,9 @@ tags:
   - Christmas
 new_tags: []
 location:
-  name: Barcelona Cathedral, Barcelona
-  lat: 41.38414764404297
-  lng: 2.1763949394226074
+  name: Madrid Spain
+  lat: 40.416782
+  lng: -3.703507
 stay: day_trip
 toc: false
 ---
