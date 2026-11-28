@@ -64,6 +64,26 @@ Peaking through the narrow walkways, we see the highlight of the tour: Barcelona
 
 The spiky spires were designed to look like flickering, spiritual fires and is actually a gothic style called flamboyant (meaning flame-like!)
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869544%2Fuya8x40kbwoevikspm5t.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869552%2Fkrf9fvj3hqi9iqvcawif.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869560%2Fy5snjw4xjpm0dldbooc1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869544%2Fuya8x40kbwoevikspm5t.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869552%2Fkrf9fvj3hqi9iqvcawif.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795869560%2Fy5snjw4xjpm0dldbooc1.jpg%22%7D%5D%2C%22caption%22%3A%22The%20spire%20is%20230feet%20tall!%20%22%7D %}
 
-For 2,000 years, a religious site has stood on this ground — Roman temples, Pagan temples, and finally this Cathedral.
+For 2,000 years, a religious site has stood on this ground — Roman temples, Pagan temples, and finally this Cathedral, built in the 1300s!
+
+We headed up to the cathedral to inquire about entering but it was closing in 10 minutes and about $18 each for us to enter 😱 Skipping that, we passed the inner courtyard of Casa de l'Ardiaca, which is the Archdeacon's house and was built in the 12th century! 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795873799/zkpxszgo5eb8ry84doxj.jpg)
+
+There is an art installation in the center by Edgar Massegú, called Ciclo which means Cyclone. It represents ecological disorder and sends a message about environmental conservation. 
+
+We were led to the Monument to the Martyrs of Independence which honors the five brave men who spoke out against the oppression of Napoleon in 1809. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795874319/ugok1qslmrsdya2jdh5t.jpg)
+
+These men spoke out against the atrocities being committed by French soldiers in Madrid. They were arrested and sentenced to death. 
+
+The tour took us through some of the gothic, twisting, and narrow alleyways.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795874491/zf6qxayxjkaw5nqtvldi.jpg)
+
+We passed the Jewish Quarter where the Jewish population was forced to live — there was a tour group in this tight space so it wasn't easy to get a photo. There weren't many indications of it being a Jewish neighborhood either. Eventually, Jews here were forced to convert, expelled, or massacred. The Jewish Quarter then ceased to exist. 
+
+The tour returned us to the
