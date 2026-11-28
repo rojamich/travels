@@ -82,4 +82,22 @@ Hungry, we set out to try some local dishes! Steps away from our place is the hi
 
 It was all bad. The soup wouldn't be bad if it was hot! Who wants cold soup?? Oy. We set out in search for gelato. Unfortunately, we found it, and it was also bad. 
 
-On the upside,
+On the upside, we pasted the Historical Archive of Cordoba — isn't it pretty?
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795894441/hurcjwau2i30blvtydyx.jpg)
+
+Our last site before turning in was the Templo Romano: A Roman temple from the first century that wasn't discovered until the 1950s!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795894452/n7ummysz0pwn9inszark.jpg)
+
+Amazing to see how much of it is left! Kinda makes us miss Italy honestly.
+
+That evening we enjoyed more football and ventured out to grab dinner to-go. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795894472/jraw9ejiwni0pdyafx73.jpg)
+
+We had Egyptian gyro and it was good with delicious spices! Evidenced by the fact that I have no photos to show for it lol. The restaurant was cool though!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795893671/rm9bciadjdkqf12yn201.jpg)
+
+So far it was a fun start to Cordoba with beautiful sights 🖼️
