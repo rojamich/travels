@@ -24,4 +24,8 @@ location:
 stay: night
 toc: false
 ---
-draft
+Beep Beep, all aboard! It was transfer day: Madrid ➡️ Cordoba. That's about a two hour train ride and we had booked for months! Unfortunately, there was a major train crash (twice) this year, but the most recent being in November: [https://www.bbc.com/news/articles/c6x2wwnz5445o ](https://www.bbc.com/news/articles/c6x2wwnz5445o)
+
+This meant the train was cancelled until further notice so we switched to a five hour bus ride. Our last long bus ride was in Belgium and its not our favorite form of transportation. We are hoping it'll be more pleasant than the hassle of a plane ride. All packed up, we headed to the bus station, grabbing coffee along the way ☕
+
+Madrid's bus station is HUGE and got so busy — probably, in part, because of all the cancelled trains. Our bus dock was announced and we headed over, hoping for enough space for our bags. Thankfully, we boarded quickly (seemingly no order and an out-of-sorts driver). There was plenty of space for bags below and we found our seats in the back, grateful (somewhat) that there was no bathroom on board. On one hand, I hydrate like crazy but on the other, I don't want to smell that the whole ride.
