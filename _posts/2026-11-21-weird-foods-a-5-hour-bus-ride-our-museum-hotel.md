@@ -40,7 +40,7 @@ I pointed out a beautiful and historic looking city to Mike and was like wow, we
 
 We rolled into the (probably) most scenic bus station in history!
 
-![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795882268/n8koe26cf7pxkyobcxm0.jpg "We actually looked up scenic bus stations in the world and this one is by far the prettiest (not stops, stations). ")
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795882268/n8koe26cf7pxkyobcxm0.jpg "We actually looked up scenic bus stations in the world and this one might be the prettiest (not stops, stations). Its only competition might be San Francisco Salesforce Center (at least what we saw online). ")
 
 Look at those vines and flowers, wowzers! It was only a 30 minute walk to our hotel but we had a good workout with our bags on 😅💪🏻
 
