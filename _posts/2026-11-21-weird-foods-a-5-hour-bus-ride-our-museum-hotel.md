@@ -84,7 +84,7 @@ It was all bad. The soup wouldn't be bad if it was hot! Who wants cold soup?? Oy
 
 We set out in search for gelato. Unfortunately, we found it, and it was also bad. 
 
-On the upside, we pasted the Historical Archive of Cordoba — isn't it pretty?
+On the upside, we passed the Historical Archive of Cordoba — isn't it pretty?
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795894441/hurcjwau2i30blvtydyx.jpg)
 
