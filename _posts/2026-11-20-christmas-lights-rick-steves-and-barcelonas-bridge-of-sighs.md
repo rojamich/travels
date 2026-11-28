@@ -125,9 +125,9 @@ The line for our train was LOOONNNNNNNNG 🧍🏻🧍🏻‍♂️🧍🏻‍♀
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795875842/xyan82jqah8gywrceajp.jpg)
 
-Plus, the cannolis were fantastic! Mike got the pistachio (now is usual) and I got the chocolate, wow!!
+Plus, the cannolis were fantastic! Mike got the pistachio (now his usual) and I got the chocolate, wow!!
 
-Back in Madrid, the train ride was four hours long but felt too short anyways! We stepped out into the street for our walk back to the hotel and the lights were finally lit up! What a treat!
+The train ride was four hours long but it still felt too short! Back in Madrid, we stepped out into the street for our walk back to the hotel and the lights were finally lit up! What a treat!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795816466%2Fk9iexsn4plqsp3nemrrh.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%22100%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795877107%2Fjkhsuekagynl8wyhuuxp.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2243%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795877103%2Fpxlzffi0uporyejwh4jv.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%22100%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795877104%2Frck5l9nmiyqw90mipxad.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
