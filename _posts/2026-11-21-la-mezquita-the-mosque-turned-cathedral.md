@@ -39,7 +39,7 @@ Its a flor frita (on top) and a palmera de chocolate below it. The flor frita is
 
 Unfortunately, the flor frita had a styrofoam consistency. But the chocolate pastry was good! 
 
-Today we were set to explore the Mezquita, A UNESCO World Heritage site, across the street. We hopped in the "line" which was really just a crowd outside the gate. The site was free to explore fro 830am-930am 🥳
+Today we were set to explore the Mezquita, A UNESCO World Heritage site, across the street. We hopped in the "line" which was really just a crowd outside the gate. The site was free to explore from 830am-930am 🥳
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%220%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795932257%2Fkpzeobuzvqdj5pgu0t4r.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795932256%2Fhj32czun5pqyzmj8tevh.jpg%22%7D%5D%2C%22caption%22%3A%22I%20shuffled%20to%20the%20front%20to%20grab%20a%20quick%20photo%20and%20then%20got%20back%20to%20our%20spot%20in%20the%20group%20%F0%9F%98%86%22%7D %}
 
