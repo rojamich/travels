@@ -35,7 +35,7 @@ The pastry shop seemed like there were only locals present so I steeled myself, 
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795931700/miieu9xkd8ce4l0ncbfi.jpg)
 
-Its a a flor frita (on top) and a palmera de chocolate below it. The flor frita is the symbol of the Cross of Calatrava, which we saw everywhere here! Apparently that's the medieval military-religious order based in Ciudad Real, here in Spain! 
+Its a flor frita (on top) and a palmera de chocolate below it. The flor frita is the symbol of the Cross of Calatrava, which we saw everywhere here! Apparently that's the medieval military-religious order based in Ciudad Real, here in Spain! 
 
 Unfortunately, the flor frita had a styrofoam consistency. But the chocolate pastry was good! 
 
