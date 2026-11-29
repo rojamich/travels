@@ -56,6 +56,26 @@ They did really well on this lighting! Wait til Hollywood finds out about this p
 
 It was amazing to learn that it was an 8th Century Mosque and then turned into a 16th century cathedral 😲They even kept many of the mosque features when converting it!
 
-The archways were my favorite part, each one was so unique!
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933064%2Fro0r038kiuu2j2grteho.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933065%2Fedigyulnuwevwasx5bcj.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933074%2Funladnq2bijc6y22wxsb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933075%2Fajt5gooixuacvm28yfwa.jpg%22%7D%5D%2C%22caption%22%3A%22The%20archways%20were%20my%20favorite%20part%2C%20each%20one%20was%20so%20unique!%22%7D %}
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933064%2Fro0r038kiuu2j2grteho.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933065%2Fedigyulnuwevwasx5bcj.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933074%2Funladnq2bijc6y22wxsb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933075%2Fajt5gooixuacvm28yfwa.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+This is the back wall of the nave, added when the Mosque was converted to a cathedral!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795933428/ymtspkxp6f9cqcyckqu5.jpg)
+
+Here is the nave interior:
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933494%2Fgoh6jelx3zyrctgzr8fn.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933497%2Fmauqbzm41jwsefaqoosm.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933496%2Fk31najirjyths2lcfhdr.jpg%22%7D%5D%2C%22caption%22%3A%22Wow%2C%20that%20is%20ornate!%22%7D %}
+
+These are some other beautiful features of the Mosque-Cathedral ⛪💒
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933573%2Fbkpme9z7gqpat5lbu2oz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795933576%2Fsfeijeq6n2j6dsudpny0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+It was amazing to learn that there was originally a Roman temple here and then a Basilica before it was a mosque! There was a spot in the floor to view archeological remains of the Basilica from the 6th century!
+
+Even the floor tiles have designs on them 🤩
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795933574/cvemhrixlah6l6zfnxqo.jpg)
+
+On our way out, we took time to enjoy the stained glass. A feature we always appreciate in architecture! 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795933575/tvu2hvbt3csefidgdmvq.jpg "It makes me think of the Winchester Mystery House!")
