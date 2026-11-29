@@ -50,7 +50,7 @@ We are all caught up on the Amazing Race now! Mike and I are down to (2) teams f
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795945092/u4j2n0ay8aamuutvuiso.jpg)
 
-We tried a cannoli from a gelato place and they fill their cannoli's with their gelato! It was good and super different! You can tell how much Mike liked his pistachio-flavored one lol
+We tried a cannoli from a gelato place and they fill their cannoli's with their gelato! It was good and super different! You can tell how much Mike liked his pistachio/orange-flavored one lol
 
 I've gotten to go for a run here, it was a beautiful day but some of the streets were blocked off for a procession...
 
