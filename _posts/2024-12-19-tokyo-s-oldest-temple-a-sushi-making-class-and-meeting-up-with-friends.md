@@ -82,9 +82,7 @@ They love strawberry-flavored snacks here! I swear, in Tokyo, you don't have to 
 
 All the stalls were open by then and we made sure to stop and try nearly every snack we were unfamiliar with! If I never get to revisit Japan, I want no regrets!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699046/blogger-import/f1e1c1bde6a9d0ed1247.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699055/blogger-import/882a5efc0c3b35be438b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699064/blogger-import/ff89276bf314647434c2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699073/blogger-import/b8ac8b095418f4be85e8.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699083/blogger-import/355923b3b9d2573fb153.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699093/blogger-import/1a92fcaf1e4edef9a08c.jpg)   
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492233%2Fblogger-import%2Ff1e1c1bde6a9d0ed1247.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509172%2Fblogger-import%2Fb8ac8b095418f4be85e8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500220%2Fblogger-import%2F1a92fcaf1e4edef9a08c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 These were like fluffy donuts! Mike had custard dipping sauce and I got caramel/whipped cream dipping sauce. 
 
@@ -102,15 +100,11 @@ Mike had also researched where to get nice quality chopsticks and found the [coo
 
 Naturally, we were snacky again and found a Starbucks to enjoy the last of our temple district snacks. The food had a cracker-like quality but was sugary and covered in sugar granules. I liked the chalk Starbucks map of all the highlights in the area!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699165/blogger-import/5801aba91d2092ca7001.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699175/blogger-import/6ec85779192639806dc5.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699185/blogger-import/827f03b48a3b17fce735.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699194/blogger-import/1c61fe8cd805c59ec0d1.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699205/blogger-import/5a143b3ae07506daaad0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699215/blogger-import/ed63ca2c4c07c26d9b40.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787496966%2Fblogger-import%2F5801aba91d2092ca7001.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492887%2Fblogger-import%2F827f03b48a3b17fce735.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787496705%2Fblogger-import%2F5a143b3ae07506daaad0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Now it was time to get ready for my absolute favorite part of the trip so far! Sushi-making class! Note that I am very nervous in the first photo!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699219/blogger-import/1dfb47c7ea2e33525d2b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699222/blogger-import/a3f9b0d0688085eb76ea.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699226/blogger-import/1f7f348ba77da8ef11ba.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699229/blogger-import/83b16628a02860d4434f.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699233/blogger-import/8abbc3347e45396d26d2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699237/blogger-import/da980380beda83e0d8e1.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498975%2Fblogger-import%2Fa3f9b0d0688085eb76ea.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502223%2Fblogger-import%2F1f7f348ba77da8ef11ba.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498477%2Fblogger-import%2F8abbc3347e45396d26d2.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is our initial effort! We were pretty pleased with how it turned out. Mike was happy we couldn't see the "ugly side" of his sushi roll lol.
 
@@ -136,9 +130,7 @@ It was time to hop aboard our next train to meet our friends! It also happened t
 
 We met our friends on a safari tour in Botswana earlier this year! They were so very sweet and offered to meet up with us when we came to Japan! We kept in touch and they chose this awesome restaurant with so many different meats - kebab style! When we made it to the meeting spot, Mike was in line for an espresso when they rounded the corner. I saw their faces light up and gesture towards Mike. They said, we knew exactly what to look for, a very tall man with a beard (very rare here!) It was so funny!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699316/blogger-import/bd8c5bb4e36d398551f7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699318/blogger-import/bae3f411c4b02a0321cf.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699321/blogger-import/f38ce23d37263ee604f2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699323/blogger-import/6767e9f90010ea88c9ba.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699326/blogger-import/4d6d178eeec7d031af94.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699328/blogger-import/ddcc0690c1490234a5b3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785699316%2Fblogger-import%2Fbd8c5bb4e36d398551f7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785699321%2Fblogger-import%2Ff38ce23d37263ee604f2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785699326%2Fblogger-import%2F4d6d178eeec7d031af94.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Next, they guided us to a beautifully-lit part of Tokyo, all made up for Christmas! We strolled down the street together and even found a spot to snap a few photos! The crossing guards were trying to rush us away but they calmly said "just a minute". I was so worried haha!  
 
