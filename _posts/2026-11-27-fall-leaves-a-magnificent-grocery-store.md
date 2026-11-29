@@ -58,8 +58,8 @@ I've gotten to go for a run here, it was a beautiful day but some of the streets
 
 Turns out it was the end of a Sacred Art Exhibition called, "Kerygma: El arte de evangelizar" aka "Kerygma: the art of Evangelizing".
 
-My phone dropped signal during my run but I didn't realize it until my map didn't update, about 10 minutes in. I couldn't get my planned route because googlemaps only allows offline maps for driving, UGH! It took me through construction and up/down hills. Eventually, I got on google maps every few blocks on my phone and mapped it myself and checked it every few blocks so I didn't get lost.
+My phone dropped signal during my run but I didn't realize it until my map didn't update, about 10 minutes in. I couldn't get my planned route because googlemaps only allows offline maps for driving, UGH! It took me through construction and up/down hills. Eventually, I got on google maps every few blocks on my phone, mapped it myself, and checked it every few blocks so I didn't get lost.
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795944612/bswisgadbwdvmqqpwqjy.jpg)
 
-At least the park was beautiful! There were a few around here and they've been good for exercising! We are happy for a good first week here in Granada!
+At least the park was beautiful! There are a few around here and they've been good for exercising! We are happy for a good first week here in Granada!
