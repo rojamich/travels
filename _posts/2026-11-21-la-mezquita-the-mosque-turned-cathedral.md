@@ -118,3 +118,53 @@ Looking back, this is quite a view of the historic city we just crossed the brid
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795934337/kb8ekh1pyaqcm2zxkcpg.jpg "Yes, that is a running path below, along the water!")
 
 No wonder Mike was enchanted enough to make this a stop in our Spain tour and I was enchanted when I spotted it from our bus ride 😄🤩
+
+It was time for lunch and we were both craving sushi, it's been so long! We walked through a modern part of Cordoba and saw that the Christmas markets being assembled even have rides?!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795934947%2Fuwviy6ttxofljvs2cvb9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795934949%2Ftae2ciekhzn9uo5oo70v.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+We tried three different rolls and were not in love but not completely disappointed, it was just enough to hit the spot 🍣🍥
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795934948%2Fc3kr7hx9iqsbnvzvmykj.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795934958%2Fi2wknvqjyi2okwrozgcp.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The real star of the show was a baked roll...
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935068%2Fnoortvskj4e6o1xpmnjc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935065%2Fzcpk1ifl53rzhfn3jdhd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935066%2Fvnpkcfarnaimi7liem0n.jpg%22%7D%5D%2C%22caption%22%3A%22Even%20the%20woman%20at%20the%20next%20table%20is%20impressed%20lol!%22%7D %}
+
+We had no idea we'd be part of the cooking process 🤯🤯
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795935140/zweptde7t6v8twjzjsnr.jpg)
+
+Again, it was just fine. 
+
+Off to our next spot to explore, we passed a bakery next door...
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935184%2Fnzkyqmjefw9uty4mhrc0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935188%2Fcwoz8atbpguqhpmrtwen.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935186%2Fqep5xn2odxku3rc1p0hk.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Well... we can't just *walk by*... Think of those poor homeless pastries...We grabbed one for tomorrow's train but no spoilers!!
+
+We are off to see the park we glanced at during our walk into the city: Parque de los Patos aka Duck Park lol 🦆🪿
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935353%2Feg29zsd02e7j7c8t12qf.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+It was a lovely walk and great weather! No ducks though...
+
+We cut through the courtyard on our way back and there were still amazing designs to admire from another angle!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795935448/tltrvxsgvuwtjurivuu8.jpg)
+
+Back at our hotel, I have to show you, this is the view from our hotel hallway!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795935441/snby6llwgn9uocbc0fho.jpg)
+
+We get to glimpse at that every time we pass by, how cool is that?!
+
+That evening we decided to try Gino's Italian food nearby. We ordered two dishes to share:
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935450%2Fbmi1jvorqwqufxp8hg4f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795935452%2Fqafbccorfwivutgpyrep.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Sorry, both are dug into at the time of the photo but were *so good!!* Mike ordered the Girasoli di Ossobuco al Tartufo e Funghi which is braised beef ravioli with truffle and mushroom cream sauce. Let me tell you, that sauce was DI.VINE!!!
+
+I ordered the Pizza Carbonara which had a very undercooked egg on it! I wasn't sure how I felt about that but, Mike's instincts were to try it (of course) so I popped it and spread it around. AMAZING. Where has Ginos been all our lives??
+
+Today was our only full day in Cordoba and we consider it a great success! What a lovely and historic city we got to explore 👣
