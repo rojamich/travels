@@ -20,6 +20,7 @@ tags:
   - Food
   - Dessert
   - Parks
+  - Books
 new_tags: []
 stay: night
 toc: false
@@ -72,10 +73,48 @@ These are some other beautiful features of the Mosque-Cathedral ⛪💒
 
 It was amazing to learn that there was originally a Roman temple here and then a Basilica before it was a mosque! There was a spot in the floor to view archeological remains of the Basilica from the 6th century!
 
-Even the floor tiles have designs on them 🤩
-
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795933574/cvemhrixlah6l6zfnxqo.jpg)
 
 On our way out, we took time to enjoy the stained glass. A feature we always appreciate in architecture! 
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795933575/tvu2hvbt3csefidgdmvq.jpg "It makes me think of the Winchester Mystery House!")
+
+We headed back out into the courtyard to enjoy a slower walk around it this time. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795933889/ffnr4pevsoesxjej5wdd.jpg)
+
+We learned that it's free to enter the courtyard and we can actually use it to pass through the city and back to our hotel, wow! One last look back, it was time to keep touring Cordoba!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795934141/s2mh5pxfsl6wxckk6how.jpg)
+
+We grabbed some coffee and were on our way to see the Puerta del Puente or Gate of the Bridge from the 16th century!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795934227/rka4u190tynk2lxrgwxo.jpg)
+
+But first, we were stunned by these buildings! Look at that tile!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795934231/dukidml1lbyyml4fuolf.jpg)
+
+We were able to walk through the gate and onto the bridge, over our right shoulder we spotted a remake of a medieval water wheel! 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795934328/njafevnlpfuxzlkec3hj.jpg "Unfun fact, Queen Isabella I stayed in the Alcazar and the wheel kept her up at night with it's creaking so she had the original dismantled.")
+
+This city feels like a visit back in time — just like the book we recently read together by Michael Crichton: Timeline!
+
+We are standing on a 1st century BC Roman bridge! Holy crap! It was busy and hard to see the other side with the sun, don't worry, we get closer to that tower!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795934331/vnr9ynjuhkxuyuksfejn.jpg)
+
+We are crossing over the Guadalquivir River, there are even ruins in the river 🤯 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795934333/ffb2eynzive72twyhkpd.jpg)
+
+This is the Calahorra Tower, a medieval gatehouse to defend the southern approach of the city. It was built in the 12th century and has been used as a prison, a girl's school, and barracks — how versatile!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795934330%2Ftccoowqybnfgrelgwoac.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795934336%2Fw7075j8r2g1tcwoh3aem.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795934334%2Fnnexmtmevhjzdzvmhygh.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Looking back, this is quite a view of the historic city we just crossed the bridge from.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795934337/kb8ekh1pyaqcm2zxkcpg.jpg "Yes, that is a running path below, along the water!")
+
+No wonder Mike was enchanted enough to make this a stop in our Spain tour and I was enchanted when I spotted it from our bus ride 😄🤩
