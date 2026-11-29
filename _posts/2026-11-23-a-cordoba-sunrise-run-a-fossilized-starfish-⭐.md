@@ -121,7 +121,7 @@ The place was DECKED out and so has every Mexican restaurant we've passed here �
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795943454/mrgt1s6gkgfxcrv5z11t.jpg "It was REALLY good")
 
-Mike ordered the fajitas but the waiter accidentally brought their specialty: The Alambre
+Mike ordered the tacos but the waiter accidentally brought their specialty: The Alambre
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795943453/dibuqzpidknesoq1f3to.jpg)
 
@@ -133,4 +133,4 @@ I ordered the Chilaquiles which I thought only came with green sauce and eggs. T
 
 I was NOT disappointed, this was seriously delicious! I wonder how often Mike will be cool with coming back 🤣🤣
 
-Completely worn out from the day, we settled in for bed and were grateful for the AC. Mike is enjoying his book: [Sharpe's Revenge](https://www.goodreads.com/book/show/422567.Sharpe_s_Revenge) by Bernard Cornwell and I'm working on [Murder at the Grand Alpine Hotel](https://www.goodreads.com/en/book/show/228974086-murder-at-the-grand-alpine-hotel) by Lucy Foley. I don't usually like Agatha Christie, this is written as aa modern homage that picks up the torch of the Miss Marple Series!
+Completely worn out from the day, we settled in for bed and were grateful for the AC. Mike is enjoying his book: [Sharpe's Revenge](https://www.goodreads.com/book/show/422567.Sharpe_s_Revenge) by Bernard Cornwell and I'm working on [Murder at the Grand Alpine Hotel](https://www.goodreads.com/en/book/show/228974086-murder-at-the-grand-alpine-hotel) by Lucy Foley. I don't usually like Agatha Christie, this is written as a modern homage that picks up the torch of the Miss Marple Series!
