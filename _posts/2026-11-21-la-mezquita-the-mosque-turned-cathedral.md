@@ -47,7 +47,9 @@ The guard removed the rope and everyone fast-walked to the secondary entrance po
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795932360/qrxcmpj81nijd2zk5zpu.jpg "The bell chimes every 15 minutes... yes we can hear it from our hotel lol")
 
-Entering the main doors, we were struck by the lantern-lit hallways and how it reminded us of Istanbul's Basilica Cistern!
+You might be saying to yourself, wow, that's a lot of orange trees in one city, but especially in one courtyard! There are roughly 27,000 bitter orange trees in this city! They arrived here via Islamic trade from 8th to 10th century and originate from Asia. They didn't even get sweet oranges here until the 16th century! You'll probably notice them in many of our other photos from this city too 🍊 Mike had fun pointing them out everywhere we went. He was so enthused and interested in how they kept the areas beneath the trees so clean! We didn't see a single orange outside of the tree rings. He brought this to my attention again, in a new area of the city and right after saying so, an orange fell to the ground, about a foot away from us! They really are just very attentive in cleaning!
+
+Back to the mosque-cathedral — entering the main doors, we were struck by the lantern-lit hallways and how it reminded us of Istanbul's Basilica Cistern!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795894871%2Fheqxlcwoluodemqvkavq.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795932867%2Fyerxqldplhbwumvkqrxc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795932867%2Flqhy8eu4drnvpzqyoety.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
