@@ -15,6 +15,11 @@ tags:
   - Food
   - Dessert
   - Coffee
+  - Friends
+  - Trains
+  - VendingMachines
+  - Christmas
+new_tags: []
 location:
   name: Senso-ji Temple, Tokyo
   lat: 35.7148
