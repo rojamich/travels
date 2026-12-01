@@ -27,7 +27,7 @@ A Spanish poet visited Alhambra and after seeing a blind beggar, said, "Give him
 
 We bought his book, "[Rick Steves Snapshot Sevilla, Granada, & Adalucia](https://www.amazon.com/dp/B0GF1J6Z84?ref=yb_qv_ov_kndl_dp_rw)" so we could follow along as we self-toured through a few cities here in Spain (there are a few sections on Gibraltar and Morocco so we will get to use it there too!) We poured over the book and added each stop to our wanderlog of Spain — that's the website we use to keep planning easy. 
 
-Over breakfast, we enjoyed reading about the city of Granada before setting off to our first stop, , Plaza Isabel La Católica aka Queen Isabel the Catholic Square.
+Over breakfast, we enjoyed reading about the city of Granada before setting off to our first stop, Plaza Isabel La Católica aka Queen Isabel the Catholic Square.
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796132231/qnao3lbnqhnluxkq9lli.jpg)
 
