@@ -24,11 +24,11 @@ upcoming:
   - cover_focal_x: 50
     cover_focal_y: 50
     country: Kenya
-    why: Continuing on our pursuit of the Great Migration! This trip will take us
+    why: "Continuing on our pursuit of the Great Migration! This trip will take us
       through border crossings on a grand adventure to see the wildest animals
-      that Africa has to offer 🦏🦒🐘
+      that Africa has to offer 🦏🦒🐘 "
     when: July/Aug '27
-    cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/330px-Flag_of_Kenya.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail
+    cover: ""
 queue:
   - country: China
     why: The unreal landscapes, endless wonders, and amazing cities!
