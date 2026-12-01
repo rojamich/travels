@@ -6,7 +6,7 @@ categories:
 order: 16
 header:
   teaser_focal_x: 50
-  teaser_focal_y: 50
+  teaser_focal_y: 42
   overlay_focal_x: 50
   overlay_focal_y: 50
   overlay_filter: 0.4
@@ -65,7 +65,7 @@ When we learned this, I turned to Mike, finally understanding all the jewelry be
 
 One of my favorite parts of the tour was the Fountain of Neptune, our next stop!
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796140631%2Fvagdo3oaihmlrchjq6wi.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796140631%2Fgpxuaunnavkyidwgcy1e.jpg%22%7D%5D%2C%22caption%22%3A%22Between%20the%20weathering%20of%20the%20400%20years%20of%20existence%20and%20multiple%20relocations%2C%20Neptune%20is%20missing%20a%20hand%20%3A(%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2213%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796140631%2Fvagdo3oaihmlrchjq6wi.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796140631%2Fgpxuaunnavkyidwgcy1e.jpg%22%7D%5D%2C%22caption%22%3A%22Between%20the%20weathering%20of%20the%20400%20years%20of%20existence%20and%20multiple%20relocations%2C%20Neptune%20is%20missing%20a%20hand%20%3A(%22%7D %}
 
 This square used to be the main meeting place for the city! It was even smaller by then but was huge (100,000 pop!) for medieval times.
 
@@ -100,11 +100,11 @@ If this architecture feels imposing, its because it was designed to. After destr
 
 Directly around the corner we stood in the Chapel Square and admired the different architectural designs 🏦🏨🏤
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fy08kg2vcmxy8wasi0ujm.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fib7airkantx4rkbtfde4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fgdclauir7lpd1rj7tgf5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796130623%2Fjglbjhuf3bwbphdrdg1v.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2243%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fy08kg2vcmxy8wasi0ujm.jpg%22%7D%2C%7B%22x%22%3A%2273%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fib7airkantx4rkbtfde4.jpg%22%7D%2C%7B%22x%22%3A%2243%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fgdclauir7lpd1rj7tgf5.jpg%22%7D%2C%7B%22x%22%3A%2226%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796130623%2Fjglbjhuf3bwbphdrdg1v.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 As we faced the cathedral, we turned 180 degrees and spied the Palacio de la Madraza aka the Palace of the Madrasa. We were able to take in the prayer room which is from the 14th century!
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Fmy1kgxtbwlsie9m3cku4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Foxpontszyjf15tprt0xr.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Fpnjoq9foayb00sl0u4ly.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%229%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Fmy1kgxtbwlsie9m3cku4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2234%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Foxpontszyjf15tprt0xr.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%220%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Fpnjoq9foayb00sl0u4ly.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was originally part of a public university. After being used as a town hall, it was later given Historic Status and transferred to the care and conservation of the University of Granada! The university now uses the building for the Cultural Center. 
 
