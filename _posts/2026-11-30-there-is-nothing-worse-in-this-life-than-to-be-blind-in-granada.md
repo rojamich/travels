@@ -87,5 +87,44 @@ The small cone was WAY bigger than we were expecting. He ranked the fish in the 
 
 1. Dogfish
 2. Shrimp
-3. \
-   squid, anchovies
+3. Squid
+4. Anchovies
+
+He did not know what he was eating at the time aside from the fact that it was fried fish. I am both impressed and appalled by his bravery. 
+
+We turned the corner, past many department stores when the Granada Cathedral came outta no where! It was huge! It didn't really come out of nowhere. It actually took about 200 years to build. I'm starting to see a theme with the lengthy construction times in this country. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796142387/hdszfeoywivlon3lfxbm.jpg)
+
+If this architecture feels imposing, its because it was designed to. After destroying the mosque that once stood here, they built their Cathedral over it. We will come back to see the inside another day when Mike's hands aren't full of fried fish 😂🐟🦐🍤
+
+Directly around the corner we stood in the Chapel Square and admired the different architectural designs 🏦🏨🏤
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fy08kg2vcmxy8wasi0ujm.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fib7airkantx4rkbtfde4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796143592%2Fgdclauir7lpd1rj7tgf5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796130623%2Fjglbjhuf3bwbphdrdg1v.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+As we faced the cathedral, we turned 180 degrees and spied the Palacio de la Madraza aka the Palace of the Madrasa. We were able to take in the prayer room which is from the 14th century!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Fmy1kgxtbwlsie9m3cku4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Foxpontszyjf15tprt0xr.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796144157%2Fpnjoq9foayb00sl0u4ly.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+It was originally part of a public university. After being used as a town hall, it was later given Historic Status and transferred to the care and conservation of the University of Granada! The university now uses the building for the Cultural Center. 
+
+Walking to the next plaza, we were instructed to wave to Columbus as we passed our first stop of the tour 😂
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796144284/nj6sczd9rzgycizwzk3a.jpg "I think I've laughed more randomly with Mike on this trip (Granada) than we ever have before 😂💖")
+
+We decided to stop for a snack and it was time to try a local favorite: Pionono!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796144385/wewwx9m7aodbogeliv3o.jpg "We also got a backup Oreo croissant which topping portion was good! Mike says no. The filling was not good.")
+
+The pionono was actually created here in 1897! It is like a sponge cake soaked with sweet syrup with cinnamon filling and custard on top. I thought it would be good but its actually cold and not good at all. Mike didn't even finish it which tells you a lot. We were curious why this country likes cold foods that would usually taste much better hot (see gazpacho which is essentially a cold soup).
+
+My research says the following:
+
+1. Its often hot here regularly topping 40°C (104°F) so both of these foods are for cooling and don't heat up your kitchen.
+2. The soup still has necessary water, electrolytes, and vitamins without it being a hot soup and refreshes you when its cold. Plus the pastry is lighter being cold.
+3. Keeping these cold actually stems from a time before refrigeration so keeping everything in the cellar was an easy way for them to keep. Chilling the pastry helped to keep the cream stable. 
+4. They graze all day to prepare for dinner at 930/10pm so everyone relies on lighter and cold food to tide them over during the hot parts of the day. AND you can make it earlier and have it later, no problem, unlike hot food.
+
+I'm like ok, we have the technology to cool places and you don't HAVE to have dinner that late anymore. You're just choosing to have cold food that tastes worse 🤷🏻‍♀️ But, that's just one American's opinion. Sorry, I'm hungry as I write this and feel sad for them and their cold food but if they're happy then I'm happy for them 😀
+
+After a few hours of touring statues, squares, cathedrals, fountains, and alleyways, it was time to head home 🤗 We were happy to finally get a feel for the city while we still have three weeks here.
