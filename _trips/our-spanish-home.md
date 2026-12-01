@@ -1,7 +1,7 @@
 ---
 title: Our Spanish Home
 description: Zipping across the nation on famed railways, we are thrilled to
-  soak up tapas and take in castles & cathedrals alike!
+  soak up tapas and take in palaces & mosques-turned-cathedrals alike!
 cover: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1795294793/f8ys8hlzc1dcbpowgcjo.jpg
 cover_focal_x: 50
 cover_focal_y: 22
