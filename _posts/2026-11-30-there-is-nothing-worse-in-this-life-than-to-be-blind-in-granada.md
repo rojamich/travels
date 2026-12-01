@@ -25,7 +25,7 @@ toc: false
 ---
 A Spanish poet visited Alhambra and after seeing a blind beggar, said, "Give him a coin, for here is nothing worse in this life than to be blind in Granada." Way to set expectations high, Rick Steves! This was the start of our Granada walking tour today. 
 
-We bought his book, "[Rick Steves Snapshot Sevilla, Granada, & Adalucia](https://www.amazon.com/dp/B0GF1J6Z84?ref=yb_qv_ov_kndl_dp_rw)" so we could follow along as we self-toured through a few cities here in Spain (there are a few sections on Gibraltar and Morocco so we will get to use it there too!) We poured over the book and added each stop to our wanderlog of Spain — that's the website we use to keep planning easy. 
+We bought his book, "[Rick Steves Snapshot Sevilla, Granada, & Adalucia](https://www.amazon.com/dp/B0GF1J6Z84?ref=yb_qv_ov_kndl_dp_rw)" so we could follow along as we self-toured through a few cities here in Spain (there are a few sections on Gibraltar and Morocco so we will get to use it there too!) Plus, we love everything Rick Steves so it was a natural next step when he didn't have an audio tour for the area. We poured over the book and added each stop to our wanderlog of Spain — that's the website we use to keep planning easy. 
 
 Over breakfast, we enjoyed reading about the city of Granada before setting off to our first stop, Plaza Isabel La Católica aka Queen Isabel the Catholic Square.
 
