@@ -6,7 +6,7 @@ description: This trip began with pet-sitting and road-tripping across Germany,
   history and architecture. All of this before wrapping up in Italy with a Milan
   city walk and the best days ever paddleboarding, devouring gelato 🍦, and
   ferrying/riding trains across/along Lake Como.
-cover: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785573551/20230804_090411_tetqqf.jpg
+cover: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796151922/cih0ozuswgiohzdnsozm.jpg
 cover_focal_x: 50
 cover_focal_y: 28
 start_date: 2023-07-16
