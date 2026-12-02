@@ -24,4 +24,13 @@ tags:
   - PetSitting
   - Reading
   - EscapeRooms
+  - Adventure
+  - Parks
+  - Roadtrip
+  - DayTrip
+  - Nature
+  - Wildlife
+  - Dessert
+  - Mountains
+  - USA
 ---
