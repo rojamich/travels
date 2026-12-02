@@ -11,7 +11,7 @@ cover_focal_x: 50
 cover_focal_y: 0
 start_date: 2022-02-06
 end_date: 2022-03-18
-location: United Kingdom
+location: United Kingdom, Belgium, France, Italy, Germany, Netherlands, Vatican City
 lat: 51.507351
 lng: -0.127758
 countries:
@@ -48,6 +48,29 @@ tags:
   - EscapeRooms
   - History
   - Architecture
+  - Art
+  - Belgium
+  - Bucketlist
+  - Cityscapes
+  - DayTrip
+  - Dessert
+  - Dogs
+  - England
+  - Entertainment
+  - France
+  - Fun
+  - Germany
+  - Hiking
+  - Italy
+  - Paris
+  - Parks
+  - Reading
+  - Sight-Seeing
+  - Spa
+  - Tours
+  - Sunset
+  - Stairs
+  - Trains
 ---
 Our first trip overseas took us through six countries and a lifetime of memories: Shakespeare at the Globe and the ancient stones of Stonehenge in England, glittering nights beneath the Eiffel Tower and wandering the Louvre and Versailles in France, the best truffles of our lives (and an unsettling torture museum) in Belgium, dreamlike days in Bruges, gelato and cannoli through Italy's historic streets, escape rooms and unforgettable food in Berlin, and cheese, windmills, canals, and the Anne Frank House by bike in the Netherlands.
 
