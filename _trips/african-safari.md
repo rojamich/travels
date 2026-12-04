@@ -9,7 +9,7 @@ cover_focal_x: 50
 cover_focal_y: 39
 start_date: 2024-08-22
 end_date: 2024-09-14
-location: South Africa
+location: South Africa, Zimbabwe, Botswana
 lat: -33.9258
 lng: 18.4232
 countries:
@@ -31,6 +31,21 @@ tags:
   - Museums
   - Food
   - Waterfalls
+  - Adventure
+  - Bucketlist
+  - EscapeRooms
+  - Birds
+  - Botswana
+  - City
+  - DayTrip
+  - Diving
+  - Garden
+  - Mountains
+  - Markets
+  - Scuba
+  - RobbenIsland
+  - South Africa
+  - Zimbabwe
 ---
 
 <!-- Optional intro text appears here on the trip page; leave blank to skip. -->
