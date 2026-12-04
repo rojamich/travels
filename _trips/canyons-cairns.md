@@ -7,7 +7,7 @@ cover_focal_x: 50
 cover_focal_y: 50
 start_date: 2025-06-29
 end_date: 2025-07-26
-location: United States of America
+location: Utah, United States of America
 lat: 38.7331
 lng: -109
 states:
@@ -24,4 +24,13 @@ tags:
   - PetSitting
   - Reading
   - EscapeRooms
+  - Adventure
+  - Parks
+  - Roadtrip
+  - DayTrip
+  - Nature
+  - Wildlife
+  - Dessert
+  - Mountains
+  - USA
 ---
