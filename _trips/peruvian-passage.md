@@ -16,6 +16,27 @@ tags:
   - Swimming
   - Fishing
   - Rainforest
+  - Adventure
+  - Birds
+  - Books
+  - Bucketlist
+  - Coffee
+  - DayTrip
+  - Fun
+  - History
+  - Museums
+  - River
+  - Markets
+  - Mountains
+  - Peru
+  - PaddleBoarding
+  - Rain
+  - Reading
+  - Sight-Seeing
+  - Sunrise
+  - Sunset
+  - Tours
+  - Trains
 ---
 
 <!-- Optional intro text appears here on the trip page; leave blank to skip. -->
