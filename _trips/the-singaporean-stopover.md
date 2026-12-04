@@ -15,5 +15,12 @@ tags:
   - Cityscapes
   - Asia
   - City
+  - Architecture
+  - Art
+  - Birds
+  - Coffee
+  - Garden
+  - Sight-Seeing
+  - Views
 ---
 A whirlwind two-day stopover in Singapore, filled with the otherworldly Supertrees of Gardens by the Bay, the shimmering skyline views from Marina Bay, and a brief but dazzling taste of one of Southeast Asia's most futuristic cities!
