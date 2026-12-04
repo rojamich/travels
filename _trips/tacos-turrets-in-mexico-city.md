@@ -15,4 +15,13 @@ tags:
   - Diving
   - Food
   - Architecture
+  - Castles
+  - City
+  - Fun
+  - History
+  - Museums
+  - Markets
+  - Parks
+  - Reading
+  - Sight-Seeing
 ---
