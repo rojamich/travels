@@ -20,5 +20,29 @@ tags:
   - Kayaking
   - RockClimbing
   - Fjords
+  - Adventure
+  - Museums
+  - Sunrise
+  - Sunset
+  - Birds
+  - Books
+  - Bucketlist
+  - City
+  - Cityscapes
+  - Europe
+  - Ferry
+  - Flights
+  - Friends
+  - Fun
+  - History
+  - IceCream
+  - Mountains
+  - Ocean
+  - Rain
+  - Reading
+  - Roadtrip
+  - Running
+  - Tours
+  - Trains
 ---
 Jenna's Bucket List country for years! Ever since I read Jo Nesbo's Harry Hole Series, I've been dying to go here and adventure! From Oslo to Svalbard - we hope to see it all!
