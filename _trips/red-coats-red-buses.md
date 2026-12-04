@@ -12,5 +12,17 @@ tags:
   - Cityscapes
   - Tours
   - Europe
+  - Architecture
+  - Art
+  - Museums
+  - City
+  - Bridges
+  - Coffee
+  - History
+  - Landmarks
+  - Running
+  - Sight-Seeing
+  - Towers
+  - Sunrise
 ---
 This was our second trip to London (if you don't count our one day trip from NZ to get home in '22!) It was a great way to connect us from NYC to Norway (next up) and enable us to finish seeing parts of London we missed out on the first time!
