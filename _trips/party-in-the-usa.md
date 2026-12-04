@@ -40,6 +40,56 @@ tags:
   - Landmarks
   - Wildlife
   - Nature
+  - Adventure
+  - Architecture
+  - Beach
+  - Birds
+  - Bridges
+  - Bucketlist
+  - CentralPark
+  - Christmas
+  - City
+  - Cityscapes
+  - Coffee
+  - DayTrip
+  - Dancing
+  - Dessert
+  - Diving
+  - Dogs
+  - EscapeRooms
+  - Ferry
+  - Fireplace
+  - Books
+  - Fun
+  - Entertainment
+  - Friends
+  - Gym
+  - History
+  - IceCream
+  - Island
+  - Kayaking
+  - Lake
+  - Libraries
+  - Markets
+  - Mountains
+  - Movies
+  - Museums
+  - Parks
+  - Ocean
+  - NYC
+  - NorthernLights
+  - Rain
+  - PetSitting
+  - Reading
+  - Redwoods
+  - River
+  - Rainforest
+  - Roadtrip
+  - Sunrise
+  - Sunset
+  - Scuba
+  - Workout
+  - USA
 ---
 Mike & I grew up in California - roughly 45 minutes from each other! Jenna's family moved to Sacramento for college (Clark, Kathy, and Jenna were all attending colleges in the Sacramento area). We selected Natomas for our move and ended up about 6 blocks from Mike's family! 
 
