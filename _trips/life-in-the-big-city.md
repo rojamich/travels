@@ -5,7 +5,7 @@ description: Off to New York! A Three Day Adventure filled with Broadway, an
 cover: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1781264913/20260612_061812_xjimdt.jpg
 start_date: 2026-06-10
 end_date: 2026-06-13
-location: United States of America
+location: New York City, United States of America
 lat: 40.7601
 lng: -73.9845
 tags:
