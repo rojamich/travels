@@ -8,7 +8,7 @@ cover_focal_x: 50
 cover_focal_y: 43
 start_date: 2022-12-18
 end_date: 2022-12-23
-location: Cayman Islands
+location: Cayman Islands, Mexico
 lat: 19.3133
 lng: -81.2546
 countries:
@@ -21,4 +21,20 @@ states:
 tags:
   - Diving
   - Food
+  - Adventure
+  - Cruise
+  - Beach
+  - Ocean
+  - Fun
+  - DayTrip
+  - Dancing
+  - Entertainment
+  - Island
+  - Nature
+  - Wildlife
+  - Views
+  - Tours
+  - Scuba
+  - Sight-Seeing
+  - IceCream
 ---
