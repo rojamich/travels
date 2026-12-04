@@ -15,4 +15,39 @@ tags:
   - Asia
   - Nature
   - Food
+  - Adventure
+  - MotorcycleTrip
+  - Reading
+  - Books
+  - IceCream
+  - Tattoo
+  - Garden
+  - Sight-Seeing
+  - Tours
+  - Wildlife
+  - Cruise
+  - DayTrip
+  - Architecture
+  - Beach
+  - Bridges
+  - City
+  - Coffee
+  - Christmas
+  - Dancing
+  - Friends
+  - Ferry
+  - Fun
+  - Hiking
+  - Markets
+  - Mountains
+  - Ocean
+  - Parks
+  - Rain
+  - Running
+  - Trains
+  - Spa
+  - Sunrise
+  - Sunset
+  - Workout
+  - Winter
 ---
