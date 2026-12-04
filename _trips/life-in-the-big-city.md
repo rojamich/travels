@@ -12,6 +12,22 @@ tags:
   - Food
   - Cityscapes
   - Friends
+  - Adventure
+  - Art
+  - Books
+  - CentralPark
+  - City
+  - Coffee
+  - Dessert
+  - Entertainment
+  - EscapeRooms
+  - IceCream
+  - New York
+  - Running
+  - Sight-Seeing
+  - Sunrise
+  - USA
+  - Trains
 ---
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1781264906/20260610_080946_y59oop.jpg "Boarding our first flight in PDX :)")
 
