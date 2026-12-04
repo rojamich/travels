@@ -20,4 +20,11 @@ tags:
   - Lake
   - Hiking
   - Nature
+  - City
+  - DayTrip
+  - Food
+  - Gym
+  - Roadtrip
+  - Running
+  - Trains
 ---
