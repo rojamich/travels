@@ -20,4 +20,13 @@ tags:
   - Snowshoeing
   - MotorcycleTrip
   - Waterfalls
+  - Adventure
+  - Bucketlist
+  - Mountains
+  - EscapeRooms
+  - Fun
+  - PaddleBoarding
+  - Nature
+  - Ocean
+  - Winter
 ---
