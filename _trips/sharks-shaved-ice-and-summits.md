@@ -20,4 +20,22 @@ tags:
   - Hiking
   - Nature
   - Wildlife
+  - Adventure
+  - Beach
+  - Birds
+  - Books
+  - Bucketlist
+  - Coffee
+  - Island
+  - Mountains
+  - Roadtrip
+  - Scuba
+  - Views
+  - USA
+  - Tours
+  - Sunset
+  - Sunrise
+  - Running
+  - Reading
+  - Rain
 ---
