@@ -8,7 +8,7 @@ cover_focal_x: 50
 cover_focal_y: 23
 start_date: 2026-09-09
 end_date: 2026-11-03
-location: Buenos Aires, Argentina
+location: Argentina, Uruguay
 lat: -34.6037
 lng: -58.3816
 countries:
@@ -26,5 +26,18 @@ tags:
   - Cruise
   - City
   - SouthAmerica
+  - Art
+  - Cityscapes
+  - DayTrip
+  - Dogs
+  - Ferry
+  - Gym
+  - Dessert
+  - Markets
+  - Rain
+  - Reading
+  - Running
+  - Sunrise
+  - Sunset
 new_tags: []
 ---
