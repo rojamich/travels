@@ -21,4 +21,15 @@ tags:
   - Tattoo
   - Beach
   - CentralAmerica
+  - Adventure
+  - Bucketlist
+  - Ocean
+  - Scuba
+  - Books
+  - DayTrip
+  - Delays
+  - Rain
+  - Running
+  - Swimming
+  - Sunrise
 ---
