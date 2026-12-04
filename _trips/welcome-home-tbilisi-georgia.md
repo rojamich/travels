@@ -14,5 +14,22 @@ lng: 44.80162
 tags:
   - Hiking
   - Food
+  - Bathhouse
+  - DayTrip
+  - Europe
+  - Museums
+  - Running
+  - Workout
+  - Reading
+  - Books
+  - Dancing
+  - History
+  - Mountains
+  - IceCream
+  - Tours
+  - Sight-Seeing
+  - Rain
+  - Parks
+  - Lake
 ---
 Jenna's second trip to the country of Georgia where she absolutely fell in love with every part explored! Returning to expose Mike to its charm 🥟⛰️💒 Georgia was one of Jenna's first trips abroad and her only solo travel trip!
