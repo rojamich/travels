@@ -11,7 +11,7 @@ cover_focal_x: 50
 cover_focal_y: 28
 start_date: 2023-07-16
 end_date: 2023-08-13
-location: Bad homburg, Germany
+location: Germany, Greece, Croatia, Italy, Switzerland, United Kingdom
 lat: 50.22715
 lng: 8.61606
 countries:
