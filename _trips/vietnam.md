@@ -8,11 +8,46 @@ cover_focal_x: 50
 cover_focal_y: 1
 start_date: 2025-12-08
 end_date: 2026-01-02
-location: Vietnam
+location: Ho Chi Minh City, Vietnam
 lat: 10.823099
 lng: 106.629662
 tags:
   - Asia
   - Nature
   - Food
+  - Adventure
+  - MotorcycleTrip
+  - Reading
+  - Books
+  - IceCream
+  - Tattoo
+  - Garden
+  - Sight-Seeing
+  - Tours
+  - Wildlife
+  - Cruise
+  - DayTrip
+  - Architecture
+  - Beach
+  - Bridges
+  - City
+  - Coffee
+  - Christmas
+  - Dancing
+  - Friends
+  - Ferry
+  - Fun
+  - Hiking
+  - Markets
+  - Mountains
+  - Ocean
+  - Parks
+  - Rain
+  - Running
+  - Trains
+  - Spa
+  - Sunrise
+  - Sunset
+  - Workout
+  - Winter
 ---
