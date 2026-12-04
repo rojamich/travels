@@ -40,5 +40,12 @@ tags:
   - Rain
   - Running
   - Sight-Seeing
+  - Friends
+  - Hiking
+  - Gym
+  - Museums
+  - Sunrise
+  - Sunset
+  - Winter
 new_tags: []
 ---
