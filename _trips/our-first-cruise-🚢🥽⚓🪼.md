@@ -21,4 +21,20 @@ states:
 tags:
   - Diving
   - Food
+  - Adventure
+  - Cruise
+  - Beach
+  - Ocean
+  - Fun
+  - DayTrip
+  - Dancing
+  - Entertainment
+  - Island
+  - Nature
+  - Wildlife
+  - Views
+  - Tours
+  - Scuba
+  - Sight-Seeing
+  - IceCream
 ---
