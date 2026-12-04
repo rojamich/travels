@@ -9,7 +9,7 @@ cover_focal_x: 50
 cover_focal_y: 37
 start_date: 2024-12-10
 end_date: 2025-01-03
-location: Tokyo, Japan
+location: Japan, South Korea
 lat: 35.6762
 lng: 139.6503
 countries:
