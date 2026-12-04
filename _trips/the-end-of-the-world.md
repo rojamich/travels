@@ -21,5 +21,17 @@ tags:
   - Snowshoeing
   - Wildlife
   - Nature
+  - Bucketlist
+  - Birds
+  - Books
+  - Reading
+  - Friends
+  - Cruise
+  - Dessert
+  - IceCream
+  - Mountains
+  - Ocean
+  - Rain
+  - Sunset
 new_tags: []
 ---
