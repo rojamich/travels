@@ -19,6 +19,52 @@ tags:
   - Roadtrip
   - Nature
   - Hiking
+  - Adventure
+  - Beach
+  - Birds
+  - Campervan
+  - Books
+  - Bucketlist
+  - BungeeJumping
+  - Carving
+  - Christmas
+  - City
+  - Cruise
+  - Coffee
+  - DayTrip
+  - Entertainment
+  - Ferry
+  - Fireplace
+  - Fjords
+  - Food
+  - Fun
+  - Glacier
+  - GlowwormCaves
+  - GollumsPool
+  - Hobbiton
+  - Hobbits
+  - Island
+  - Lake
+  - Mountains
+  - MtDoom
+  - Ocean
+  - Queenstown
+  - Rain
+  - Rainforest
+  - Reading
+  - Jewelry-Making
+  - Redwoods
+  - Sound
+  - Running
+  - Sight-Seeing
+  - South Island
+  - North Island
+  - Sunrise
+  - TeKoha
+  - Views
+  - Wānaka
+  - Waterfalls
+  - Wildlife
 ---
 
 <!-- Optional intro text appears here on the trip page; leave blank to skip. -->
