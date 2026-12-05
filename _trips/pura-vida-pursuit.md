@@ -7,7 +7,7 @@ cover_focal_x: 50
 cover_focal_y: 44
 start_date: 2024-02-05
 end_date: 2024-02-12
-location: Tamarindo, Costa Rica
+location: Costa Rica
 lat: 10.29913
 lng: -85.84107
 states: []
