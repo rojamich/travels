@@ -59,3 +59,13 @@ There was this lovely view over the city to admire as the sun came up 🌄
 Looking back at the entry of the palace, we could see where we'd be lining up shortly. We had to keep moving to stay warm!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796494278/hjpshfcbgfwlorch1lm4.jpg)
+
+We were about third in line and had our tickets and passports out to be scanned for entry. The woman scanned our passports and we heard BEEP BEEP BEEP BEEP 🚨🔔...
+
+She looked at us helplessly and said, these tickets were for yesterday...
+
+...
+
+...
+
+We look at our online tickets... We look at our watches... She's totally right. Something happened on our trip planner that added an extra day and showed our tour for today... ***What have we done??***
