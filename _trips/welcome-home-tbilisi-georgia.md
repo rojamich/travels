@@ -8,7 +8,7 @@ cover_focal_x: 50
 cover_focal_y: 50
 start_date: 2026-07-14
 end_date: 2026-08-15
-location: Tbilisi, Georgia
+location: Georgia
 lat: 41.69363
 lng: 44.80162
 tags:
