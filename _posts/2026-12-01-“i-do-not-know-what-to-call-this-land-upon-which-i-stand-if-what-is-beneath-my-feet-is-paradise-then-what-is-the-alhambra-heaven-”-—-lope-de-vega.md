@@ -33,3 +33,5 @@ With a whopping 6,000-8,000 visitors per day, you know we booked tickets to tour
 The shop was warm and inviting, plus, look at all those choices!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796475768/rie747vqpjq41ftyj88e.jpg)
+
+Mike got an eclair which was surprisingly filled with chocolate and he said was good! He just asked me if I'd like to go back there... right now?? We split the sugar donut, easily one of my favorite pastries here.
