@@ -1,7 +1,6 @@
 ---
-title: “I do not know what to call this land upon which I stand. If what is
-  beneath my feet is paradise, then what is the Alhambra? Heaven?” — Lope de
-  Vega
+title: “If what is beneath my feet is paradise, then what is the Alhambra?
+  Heaven?” — Lope de Vega
 date: 2026-12-02
 categories:
   - our-spanish-home
