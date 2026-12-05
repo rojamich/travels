@@ -26,4 +26,10 @@ new_tags: []
 stay: night
 toc: false
 ---
-Draft
+With a whopping 6,000-8,000 visitors per day, you know we booked tickets to tour Alhambra six months in advance! We set two alarms the day before and made an effort to be in bed early (finally). We hopped out of bed at 630am and headed to Artesanos de Granada Plaza Nueva for a quick bite before setting off again to our tour time. It was a chilly 39°F (3.9°C) so we walked as quickly as humanly possible with as many clothing layers as we could reasonably put on 🧥🧤
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796475768%2Foacu3vqencxgmkk5fxoo.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796475768%2Fh4abwm2zrtufhpdknyjz.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The shop was warm and inviting, plus, look at all those choices!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796475768/rie747vqpjq41ftyj88e.jpg)
