@@ -34,4 +34,20 @@ The shop was warm and inviting, plus, look at all those choices!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796475768/rie747vqpjq41ftyj88e.jpg)
 
-Mike got an eclair which was surprisingly filled with chocolate and he said was good! He just asked me if I'd like to go back there... right now?? We split the sugar donut, easily one of my favorite pastries here.
+Mike got an eclair which was surprisingly filled with chocolate and he said was good! He just asked me if I'd like to go back there... right now?? We split the sugar donut, easily one of my favorite pastries here. It's really cakey! I had a slice of chocolate tart and it was really rich and filling! Not our most nutritious breakfast but it did help us on our way!
+
+We headed through the gateway and entered into a beautiful park!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796493488%2Fwllgdswe0b3tx4tl4afa.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796493485%2Fe6viga2edwjxchm7cwyh.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796493485%2Feq7d0xbouo66epf2unxc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796493486%2Ftgzna8yiiuokokrmdto7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+It is much more uphill than it looks! After a lil hike, we were treated to fall leaves and a gorgeous sunrise!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796493582%2Fkblcphfhimbfsv7ap9bt.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796493580%2Fryus9yqncyqnqngcs0ti.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Pastries, fall and a pink sunrise?! What more could I ask from the day?? There were a couple people milling about but we were able to enter the grounds and explore a bit before getting in line. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796493658%2Frwi9jp8gu3ime9puxbol.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796493660%2Fl6tev6z92rxajecmyexd.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+This shot is looking back the way we came and the morning view 😍
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796494088/eaon2qcf1gn60crngknf.jpg)
