@@ -9,7 +9,7 @@ cover_focal_x: 50
 cover_focal_y: 30
 start_date: 2024-07-02
 end_date: 2024-07-08
-location: Banff, Alberta, Canada
+location: Banff, Canada
 lat: 51.178364
 lng: -115.57077
 collection_trip: false
