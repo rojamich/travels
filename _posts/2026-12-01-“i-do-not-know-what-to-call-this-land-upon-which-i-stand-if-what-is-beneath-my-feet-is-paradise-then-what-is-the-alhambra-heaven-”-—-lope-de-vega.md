@@ -51,3 +51,11 @@ Pastries, fall and a pink sunrise?! What more could I ask from the day?? There w
 This shot is looking back the way we came and the morning view 😍
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796494088/eaon2qcf1gn60crngknf.jpg)
+
+There was this lovely view over the city to admire as the sun came up 🌄
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494241%2Fzcxbsnx5nmlcplezfzy7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494267%2Fxvgnostvcmgtc9ryga7f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494269%2Fojwosuwyqo5gvlf02h5n.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Looking back at the entry of the palace, we could see where we'd be lining up shortly. We had to keep moving to stay warm!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796494278/hjpshfcbgfwlorch1lm4.jpg)
