@@ -34,6 +34,39 @@ tags:
   - PetSitting
   - Food
   - Roadtrip
+  - Adventure
+  - Architecture
+  - Art
+  - Books
+  - Bridges
+  - Castles
+  - Coffee
+  - Cityscapes
+  - Cruise
+  - DayTrip
+  - Dessert
+  - Diving
+  - Scuba
+  - Fun
+  - Trains
+  - Germany
+  - England
+  - Greece
+  - Hiking
+  - Italy
+  - Switzerland
+  - Views
+  - Sight-Seeing
+  - Running
+  - Ocean
+  - Museums
+  - Tours
+  - History
+  - IceCream
+  - Lake
+  - Mountains
+  - PaddleBoarding
+  - Croatia
 ---
 
 <!-- Optional intro text appears here on the trip page; leave blank to skip. -->
