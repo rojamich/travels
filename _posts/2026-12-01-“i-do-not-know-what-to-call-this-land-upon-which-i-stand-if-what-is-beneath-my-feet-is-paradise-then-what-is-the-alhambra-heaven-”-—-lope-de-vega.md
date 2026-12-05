@@ -7,9 +7,9 @@ categories:
 order: 17
 header:
   teaser_focal_x: 50
-  teaser_focal_y: 50
+  teaser_focal_y: 32
   overlay_focal_x: 50
-  overlay_focal_y: 50
+  overlay_focal_y: 89
   overlay_filter: 0.4
   teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796401767/uzi1zyfxpjbnrvaph5iz.jpg
   overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796401773/dlu3nyoactgrxhpdqb17.jpg
