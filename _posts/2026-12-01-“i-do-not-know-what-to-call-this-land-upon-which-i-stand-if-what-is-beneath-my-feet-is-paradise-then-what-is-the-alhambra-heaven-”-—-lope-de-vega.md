@@ -69,3 +69,7 @@ She looked at us helplessly and said, these tickets were for yesterday...
 ...
 
 We look at our online tickets... We look at our watches... She's totally right. Something happened on our trip planner that added an extra day and showed our tour for today... ***What have we done??***
+
+Distraught, we got out of line and began walking the way we came, panic-searching the Alhambra website for a miracle that would let us enter today. The website was incredibly unhelpful on mobile and we couldn't find any open tickets for today but MAYBE tomorrow! We said ok, lets go home, regroup and try to book the tickets there. Sad and cold, we started towards the gate. Mike, in a hail mary attempt, asked a guard about getting tickets. He pointed us to a kiosk and shouted to a nearby employee. We did our best to explain the situation and use google translate. The kiosk didn't work either! He walked us to another kiosk up the hill that was (thankfully) indoors and began walking us through the steps for tickets. 
+
+Initially, nothing for today with general tickets — there are about 8 options of tickets 😵‍💫 He showed us one that was slightly more expensive (by €6 which is $6.50USD). This one even lets us into two other parts of the grounds 🏰🌷🗼 We said, ok, lets see what times we can do that one! UM RIGHT NOW?? What??
