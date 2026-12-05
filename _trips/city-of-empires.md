@@ -8,7 +8,7 @@ cover_focal_x: 50
 cover_focal_y: 39
 start_date: 2026-08-30
 end_date: 2026-09-03
-location: Istanbul, Turkey
+location: Turkey
 lat: 41.00824
 lng: 28.978359
 collection_trip: false
