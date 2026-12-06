@@ -256,7 +256,7 @@ We spotted the wind blowing flags from on top of Torre de la Vela in Alhambra fr
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2270%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574491%2Fo44ycpmxmxcoxpxcrwzv.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574488%2Frhmewppana8xsngdrf63.jpg%22%7D%5D%2C%22caption%22%3A%22The%20Granadian%2C%20Spanish%2C%20Andalusian%2C%20and%20European%20flags.%20%22%7D %}
 
-I noticed it would e cool to have a photo of us on ramparts in Alhambra! So Mike, in his genius, rigged this up to get our photos!
+I noticed it would be cool to have a photo of us on ramparts in Alhambra! So Mike, in his genius, rigged this up to get our photos!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%220%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574709%2Fcxgeinbqtqu7fhkkn5wb.jpg%22%7D%5D%2C%22caption%22%3A%22This%20is%20when%20we%20noticed%20Mike's%20phone%20is%20at%2014%25...%22%7D %}
 
