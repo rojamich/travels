@@ -39,3 +39,49 @@ We rushed over to where the crowd was watching and saw a projected numerical cou
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796579059%2Frxd157n2ubtuf67jyidk.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796579056%2Fojn3ewzsy18fd2p1zo0j.jpg%22%7D%5D%2C%22caption%22%3A%22I%20did%20the%20best%20I%20could%20with%20these%20photos%20but%20I%20was%20strapped%20for%20time!%22%7D %}
 
 When the countdown reached 0, the huge tree lit up and so did the square!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796577035%2Fd8dtvlbx9tajysldqwgf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587650%2Fkrzaxqmubvo3m0ypmig8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587659%2Fs3za68llv6piqoz9xcrw.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587677%2Fbcsazyfz2idssyfnkzvz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587666%2Fehwuso8znx1hjdvdc8lz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587671%2Fedcmzri7ynbmvaviuayz.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+We passed the Christmas markets and realized the major children's ride here even lights up!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587743%2Fhqanhu2vww2ckzpgk4o7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587653%2Fyonwssixmu3mbfean6bl.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The tapas bar offers a free tapa for every beer purchased! 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587819%2Fvgdatwapw6hndt8yp603.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587825%2Falr0egkv9s6zkduuwg1y.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Mike drank the beers for us so we could get free food and I appreciate his sacrifice! The bar was poppin!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587995%2Fo47czzsfztl9xbhbin1x.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796587926%2Fjdnxhrjy2xsojse5gcnx.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Yep, those are hams on the top 😂🐽
+
+The food and the beers were not great and I'm desperate for a single Spanish dish to like. 
+
+We reached for a sure-thing success for a real dinner and went with a restaurant I saw along my running path the other day!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796588220/s7zfe9bd4xonxsmxdkgx.jpg)
+
+I got the beef bulgogi bibimbap that I've been craving and Mike got their specialty: the Yang-yum fried chicken, glazed in sweet-spiciness. Both were delicious! I've missed Asian food so badly and can't wait to be back in Asia next year 🌏
+
+We've done a bit of shopping here for a thicker sweater — I'm cold even with the heater on in the apartment!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590141%2Feu3paiy62zphdwmmgegz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796589317%2Fgpstswllyptqng3uvfny.jpg%22%7D%5D%2C%22caption%22%3A%22Mike%20says%20this%20one%20makes%20me%20look%20like%20Santa's%20helper%20lol!%22%7D %}
+
+Our grocery store is also a high-end department store called El Corte Ingles and it's awesome. I was on my way there the other day when I suddenly heard music coming from the square next door...
+
+{% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutu.be%2FS2fCEXE4C08%22%7D %}
+
+I have no idea what this was for but neat! Thanks to that distraction, I came in the store from the wrong door and saw the beret section... I've been DYING for a new beret...
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796589588/ixmuv8rnn9lqrksftd1g.jpg)
+
+I couldn't do this one though because I immediately felt like this...
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590022/kgp4n2urw7mzuy2bapjl.jpg)
+
+I tried on a few others and found my keeper!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590064%2Fpycpvpgmg4rnamnestaz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590065%2Fkwpamsdhnz3lqtlguanu.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+I went with the white one!
