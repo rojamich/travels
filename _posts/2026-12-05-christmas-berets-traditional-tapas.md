@@ -32,7 +32,7 @@ Plus, there's this super handsome guy that always works out at the same time as 
 
 The other evening, we were on our way to try traditional tapas here in Granada when we heard:
 
-> "10, 9, 8, 7"!
+> "Diez, nueve, ocho, siete"!
 
 We rushed over to where the crowd was watching and saw a projected numerical countdown on the side of a building!
 
