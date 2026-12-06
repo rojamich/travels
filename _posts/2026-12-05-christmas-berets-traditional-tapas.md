@@ -82,6 +82,24 @@ I couldn't do this one though because I immediately felt like this...
 
 I tried on a few others and found my keeper!
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590064%2Fpycpvpgmg4rnamnestaz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590065%2Fkwpamsdhnz3lqtlguanu.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590064%2Fpycpvpgmg4rnamnestaz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590065%2Fkwpamsdhnz3lqtlguanu.jpg%22%7D%5D%2C%22caption%22%3A%22I%20went%20with%20the%20white%20one!%22%7D %}
 
-I went with the white one!
+Back to what I'm actually doing here, grocery shopping! Distracted again, I was cracking up at this brand of corn nuts. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590264/ep6ze7xn8pfdabwynctt.jpg "Please, Mr. Corn nuts is my father. ")
+
+I did end up actually getting groceries and we had an amazing dinner of Tomato Basil Soup with shredded chicken and extra-protein cheese with garlic baguettes!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590365%2Fvxxn5omfaj5x4coiubru.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590362%2Fyxonbx1xvpgmcefz4kpb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+We've also had some really good take-out meals! Mexican has still yet to let us down!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590453/xaeyzn3jfgvdkb2arscu.jpg "For the first time ever, I finished my meal before Mike!")
+
+The meal took awhile though so I kept looking at my watch and updating Mike on a meeting I had to get back to. Finally, I couldn't wait any longer and had to LITERALLY run home! People were looking at me very weird. Totally worth it for the amazing food and I made my meeting on time!
+
+There is an arepa/empanada spot across the street too!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590570/zvptvid3lx0puq3rwyix.jpg)
+
+The arepas were good, different from ones we've had before but still really good!
