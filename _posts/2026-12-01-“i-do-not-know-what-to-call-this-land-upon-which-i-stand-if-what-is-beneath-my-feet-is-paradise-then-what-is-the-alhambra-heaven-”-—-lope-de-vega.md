@@ -206,7 +206,7 @@ Again, more gorgeous detail!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796572282/ulbuue27gcoo9cqmvl39.jpg)
 
-It was time to walk through the Palace of Charles V
+It was time to walk through the Palace of Charles V 🏰
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572362%2Fkicz5ukus8wlcr08l0ov.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572365%2Fac14mxwtbhiuzpcainvf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572356%2Fhqupaepzqeuzphtiihqb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572359%2Fah4yj6jl1mtfrquoj2yf.jpg%22%7D%5D%2C%22caption%22%3A%22Unlike%20many%20other%20kings%2C%20he%20chose%20to%20preserve%20the%20palace%20grounds%20rather%20than%20destroy%20them.%20%22%7D %}
 
@@ -214,7 +214,7 @@ The inside reminds me of the Roman Colosseum!
 
 The lowest floor holds the Alhambra Museum where you can get a feel for what life was like here back then. 
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572542%2Fxervqccxpzjopxiutll9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572542%2Fxervqccxpzjopxiutll9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572591%2Fjs55lfirrgbkejv4evwb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This is actually a ***folding throne***! Can you imagine someone using this to reserve a space along a parade route for the King 😂 Oh, and these are the doors to the Hall of the Two Sisters in Alhambra.
 
@@ -255,3 +255,33 @@ It was understandably empty and we got to explore at our leisure. This is pretty
 We spotted the wind blowing flags from on top of Torre de la Vela in Alhambra from here!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574491%2Fo44ycpmxmxcoxpxcrwzv.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574488%2Frhmewppana8xsngdrf63.jpg%22%7D%5D%2C%22caption%22%3A%22The%20Granadian%2C%20Spanish%2C%20Andalusian%2C%20and%20European%20flags.%20%22%7D %}
+
+I noticed it would e cool to have a photo of us on ramparts in Alhambra! So Mike, in his genius, rigged this up to get our photos!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574709%2Fcxgeinbqtqu7fhkkn5wb.jpg%22%7D%5D%2C%22caption%22%3A%22This%20is%20when%20we%20noticed%20Mike's%20phone%20is%20at%2014%25...%22%7D %}
+
+We realize its very hard to see us so I've zoomed in. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574770%2Ffai0infxeta2tkv7ofxz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574778%2Fhjt6sdmujselrhhgka1e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574783%2Fprsfnojwcb7m0unveur4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574774%2Fif6dek5buz1xc1m27sxe.jpg%22%7D%5D%2C%22caption%22%3A%22Here%20is%20us%20pretending%20to%20look%20through%20our%20binoculars%20haha%22%7D %}
+
+Four hours later, it was time to head home 🏠 Mike hurried to memorize the route before his phone died 🪫
+
+Thankfully, it spared us a few moments more, because it was a beautiful walk home!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574995%2Fion2utqj43rwgdkcep8g.jpg%22%7D%5D%2C%22caption%22%3A%22Here%20I%20am%20rushing%20out%20of%20frame%20and%20Mike%20catches%20me%20lol%22%7D %}
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796575053%2Fkowuhxlzbgnuejulsxvv.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+And an even more beautiful view!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796575050/gzqsu2pl6itlo3jxugcf.jpg)
+
+The alleyways wound downhill and each turn was a more beautiful site. Mike's phone died after this photo!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796575115/ahrauxv2uwnzv2dedudx.jpg)
+
+My phone made a surprising comeback for this last shot before its final, dying breath.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796575117/nmb1eypkc6bkc6iwcfjk.jpg)
+
+We are baffled and relieved to have gotten to experience Alhambra during our time here. We cannot imagine the torture of being in Spain for two months and not getting to see its glory! Credit where credit is due, King Charles V managed not to destroy the place when he moved in. That is, however, the absolute ceiling of our praise for him— feel free to Google his war crimes on your own time.
