@@ -111,3 +111,29 @@ The arepas were good, different from ones we've had before but still really good
 The views on our walks haven't let us down either — it's still fall here!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590666/zmnar6ptpargwouxaeh8.jpg "I'm so grateful I didn't miss this, this year!")
+
+We stumbled upon a gatehouse that was built in the 11th century! 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590818/urzzeecgcc3sveukdeg7.jpg)
+
+Its just unbelievable that this is in our neighborhood AND we didn't even know about it! And we always know how to get home because Julia Roberts sits on on the corner to guide us 🤣😍
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796591134/kzr3slufq2ze5tse1wwn.jpg)
+
+Don't worry, we are keeping up with the Amazing Race still! This week, we also did a Lindt taste test too. They have a massive buffet bar of the different flavors at the grocery store haha 🍫
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590919/yt1uzvl2zxlsprzq9rus.jpg)
+
+Here is there order of our favorites:
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590919/zvzedvoxyoo1h0vcla9i.jpg)
+
+Mine are on the right and much shorter than Mike's list haha! Dark chocolate, white chocolate, and strawberry/white chocolate are easily the best! I think I like white chocolate now! Mike liked the white chocolate, pistachio, and strawberry ones best! He couldn't finish he tiramisu one which was amazing to see 🫨
+
+I got my nails done too! Can you see the cute little design?
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796591207%2Ftw6n6cdnpllcqsaaazkc.jpg%22%7D%5D%2C%22caption%22%3A%22Not%20posting%20my%20toes%2C%20I%20hear%20you're%20supposed%20to%20charge%20money%20for%20those%20types%20of%20photos%20%F0%9F%A4%A3%22%7D %}
+
+I've been enjoying running here despite having to wind through crowds and oblivious walkers. The running path at the park, views, and cold air have been totally worth it!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796591285%2Fcanlg0xzhbjgla2dkr0y.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796591289%2Fhivgacqqsjevayytzhhn.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
