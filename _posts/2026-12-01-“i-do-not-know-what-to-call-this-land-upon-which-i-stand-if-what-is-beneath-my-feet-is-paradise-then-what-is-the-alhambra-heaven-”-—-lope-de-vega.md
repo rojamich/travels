@@ -282,6 +282,6 @@ The alleyways wound downhill and each turn was a more beautiful site. Mike's pho
 
 My phone made a surprising comeback for this last shot before its final, dying breath.
 
-![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796575117/nmb1eypkc6bkc6iwcfjk.jpg)
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796575117/nmb1eypkc6bkc6iwcfjk.jpg "This is a good representation of the elevation we walked in the park this morning!")
 
 We are baffled and relieved to have gotten to experience Alhambra during our time here. We cannot imagine the torture of being in Spain for two months and not getting to see its glory! Credit where credit is due, King Charles V managed not to destroy the place when he moved in. That is, however, the absolute ceiling of our praise for him— feel free to Google his war crimes on your own time.
