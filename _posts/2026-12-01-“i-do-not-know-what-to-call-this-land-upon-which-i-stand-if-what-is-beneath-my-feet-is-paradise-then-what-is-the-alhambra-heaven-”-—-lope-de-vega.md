@@ -52,6 +52,8 @@ This shot is looking back the way we came and the morning view 😍
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796494088/eaon2qcf1gn60crngknf.jpg)
 
+Did you know that Alhambra means The Red Fortress in Arabic? It actually began as a castle in the 9th century! It was then fortified and became a self-contained city 😦
+
 There was this lovely view over the city to admire as the sun came up 🌄
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494241%2Fzcxbsnx5nmlcplezfzy7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494267%2Fxvgnostvcmgtc9ryga7f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494269%2Fojwosuwyqo5gvlf02h5n.jpg%22%7D%5D%2C%22caption%22%3A%22Looking%20back%20at%20the%20entry%20of%20the%20palace%2C%20we%20could%20see%20where%20we'd%20be%20lining%20up%20shortly.%20We%20had%20to%20keep%20moving%20to%20stay%20warm!%22%7D %}
@@ -90,4 +92,32 @@ We were able to get a feel for how each style is different in many of the rooms 
 
 To be completely fair, it does resemble the massage chairs in poker tournaments. This is actually an example of the many chairs they had for employees around the grounds 🪑
 
-We were told to look to the prayer room niche and could not figure out what Rick was referring to
+We were told to look to the prayer room niche and could not figure out what Rick was referring to so every time we entered a new part of the palace we said, "Ohhhh, this must be the prayer room!"
+
+Every time we entered a new building or courtyard, there was at least one highly detailed/decorated wall to fill our gaze with. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796563344/jmvmkyyhbql7sghxr0to.jpg)
+
+The Courtyard of the Myrtles was one of my favorite parts of the tour with it's massive reflecting pool. Rooms lined many sides of the courtyard and were for the sultan's women (wives and concubines). The windows had wooden screens that allowed them to look out without being seen. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796401767%2Fuzi1zyfxpjbnrvaph5iz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796565488%2Fhwvjjuj5p9jybkqcbed2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796565494%2Fupnak2owrbgbzs3n0b8q.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+From here, we were able to walk into the Ship Room. Though the ceiling does look like the hull shape of a ship:
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796565577/owhfmbpauda4qrxdcrbf.jpg)
+
+The name is actually from the Arab word baraka: "divine blessing and luck". This is actually where President Obama's name came from!
+
+The ceiling in the Palace's largest room next door was gorgeous and looked like a sky full of stars!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796565580/b98nkstudovzwi48d8kh.jpg)
+
+There are few depictions of living creatures in Muslim religious art (that was God's work), instead, they carved religious messages. Here, phrase—“only Allah is victorious”—is repeated 9,000 times throughout the palace! We found the character that means Allah:
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796565581/xruluf4ts9kpllq09vio.jpg)
+
+See the swoopy W with a nose on the left-hand side of it? That's it!
+
+Can you imagine the historic events that took place in this room?? One of them was Columbus's final offer to Queen Isabel and King Ferdinand to request their finance for a sea voyage to the Far East. While the King and professors laughed at him, Queen Isabel said yes. 
+
+We continued on to the Courtyard of the Lions. I bet you'll never guess why its called that 🦁
