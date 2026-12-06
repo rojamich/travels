@@ -92,6 +92,10 @@ We were able to get a feel for how each style is different in many of the rooms 
 
 To be completely fair, it does resemble the massage chairs in poker tournaments. This is actually an example of the many chairs they had for employees around the grounds 🪑
 
+The floor's tile work was incredible! I'm definitely adding "Alhambra tiles" to the tattoo idea 💉
+
+![]()
+
 We were told to look to the prayer room niche and could not figure out what Rick was referring to so every time we entered a new part of the palace we said, "Ohhhh, this must be the prayer room!"
 
 Every time we entered a new building or courtyard, there was at least one highly detailed/decorated wall to fill our gaze with. 
@@ -100,7 +104,7 @@ Every time we entered a new building or courtyard, there was at least one highly
 
 The Courtyard of the Myrtles was one of my favorite parts of the tour with it's massive reflecting pool. Rooms lined many sides of the courtyard and were for the sultan's women (wives and concubines). The windows had wooden screens that allowed them to look out without being seen. 
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796401767%2Fuzi1zyfxpjbnrvaph5iz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796565488%2Fhwvjjuj5p9jybkqcbed2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796565494%2Fupnak2owrbgbzs3n0b8q.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796401767%2Fuzi1zyfxpjbnrvaph5iz.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796565488%2Fhwvjjuj5p9jybkqcbed2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796565494%2Fupnak2owrbgbzs3n0b8q.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569639%2Fskma32krkuf1nxgufuj0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 From here, we were able to walk into the Ship Room. Though the ceiling does look like the hull shape of a ship:
 
@@ -120,4 +124,16 @@ See the swoopy W with a nose on the left-hand side of it? That's it!
 
 Can you imagine the historic events that took place in this room?? One of them was Columbus's final offer to Queen Isabel and King Ferdinand to request their finance for a sea voyage to the Far East. While the King and professors laughed at him, Queen Isabel said yes. 
 
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569715%2Fit55ebojs4l7tsgaljox.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569714%2Fj1non6xxdzfwjeq50lqe.jpg%22%7D%5D%2C%22caption%22%3A%22I%20love%20to%20see%20the%20light%20coming%20in%20through%20the%20slits!%22%7D %}
+
 We continued on to the Courtyard of the Lions. I bet you'll never guess why its called that 🦁
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796568562%2Fggsi52r68nlwehyvvsma.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796568561%2Fgngge0g2oatodu1oav0n.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796568561%2Fmmj70q3smg9jvl2qmliu.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569007%2Ftvzvy1bbdeid1cklw6lj.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569008%2Fi61rjvnvalxqprcrywmw.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The original doors are still here to the Hall of the Abencerrajes. They are well protected from tourists behind the glass and an employees are carefully guarding them. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796568864%2Fygghkro6yihvzlsl2six.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569053%2Ft1gmulgu5cofop0ql0g6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+I was enthralled once more with the tile work here in the hall 🤩
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569720%2Fhojdqujk55rdimvqwzto.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569705%2Fmituvcrwz6f6vspaltfo.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569746%2Ffejyipov2hiy0dejaivl.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
