@@ -94,7 +94,7 @@ To be completely fair, it does resemble the massage chairs in poker tournaments.
 
 The floor's tile work was incredible! I'm definitely adding "Alhambra tiles" to the tattoo idea 💉
 
-![]()
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796569712/mqdy1jbt5vipcetfdgpf.jpg)
 
 We were told to look to the prayer room niche and could not figure out what Rick was referring to so every time we entered a new part of the palace we said, "Ohhhh, this must be the prayer room!"
 
