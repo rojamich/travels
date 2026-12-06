@@ -217,3 +217,11 @@ The lowest floor holds the Alhambra Museum where you can get a feel for what lif
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572542%2Fxervqccxpzjopxiutll9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This is actually a ***folding throne***! Can you imagine someone using this to reserve a space along a parade route for the King 😂 Oh, and these are the doors to the Hall of the Two Sisters in Alhambra.
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572582%2Fuifyt7qb3x9n6js00pkj.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572585%2Fwtlwie9t1ntjdywwvx3a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Who doesn't need lion fountains, am I right? But on a real note, these symbolize power, protection and vigilance. It also highlights how much water was actually on palace grounds. It was a rare and precious commodity back then in many Islamic areas. It was also the purest symbol of life for Moors. We saw it running everywhere here! Not just the free water fountains for drinking either (though that was a huge bonus.)
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572588%2Fkm3vrcll0n0m9tnfhevx.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572579%2Fguiu6td7hhe3qm6iwcfh.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+This was originally on top of an 11th century mosque and later moved to the chapel here in the plaza within Alhambra. It was out in the open and therefore had many stray shots at it and used for target practice during conflicts and unrest.
