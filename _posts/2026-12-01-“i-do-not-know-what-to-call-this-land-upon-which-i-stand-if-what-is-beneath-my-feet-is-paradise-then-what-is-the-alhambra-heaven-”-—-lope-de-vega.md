@@ -56,6 +56,8 @@ There was this lovely view over the city to admire as the sun came up 🌄
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494241%2Fzcxbsnx5nmlcplezfzy7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494267%2Fxvgnostvcmgtc9ryga7f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494269%2Fojwosuwyqo5gvlf02h5n.jpg%22%7D%5D%2C%22caption%22%3A%22Looking%20back%20at%20the%20entry%20of%20the%20palace%2C%20we%20could%20see%20where%20we'd%20be%20lining%20up%20shortly.%20We%20had%20to%20keep%20moving%20to%20stay%20warm!%22%7D %}
 
+Before getting in line, we stopped to read our Rick Steves guide. He doesn't have an audio tour here, unfortunately. So we used the kindle book we got of his to walk through some of the information about Alhambra! Its really handy and helps us to understand what we're seeing. 
+
 We were about third in line and had our tickets and passports out to be scanned for entry. The woman scanned our passports and we heard BEEP BEEP BEEP BEEP 🚨🔔...
 
 She looked at us helplessly and said, these tickets were for yesterday...
@@ -86,4 +88,6 @@ We were able to get a feel for how each style is different in many of the rooms 
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796563821/zyhxcfaes5b3a56jkd1e.jpg)
 
-To be completely fair, it does resemble the massage chairs in poker tournaments.
+To be completely fair, it does resemble the massage chairs in poker tournaments. This is actually an example of the many chairs they had for employees around the grounds 🪑
+
+We were told to look to the prayer room niche and could not figure out what Rick was referring to
