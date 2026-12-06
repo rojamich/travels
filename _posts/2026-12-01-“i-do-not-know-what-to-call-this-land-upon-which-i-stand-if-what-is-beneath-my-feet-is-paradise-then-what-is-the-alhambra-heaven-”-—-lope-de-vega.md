@@ -137,3 +137,79 @@ The original doors are still here to the Hall of the Abencerrajes. They are well
 I was enthralled once more with the tile work here in the hall 🤩
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569720%2Fhojdqujk55rdimvqwzto.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569705%2Fmituvcrwz6f6vspaltfo.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569746%2Ffejyipov2hiy0dejaivl.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Peeking upwards, we could see the eight-sided Muslim star and stalactites coming down from it.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796569751/m4lsgyhsbaacjg1kxbmf.jpg)
+
+In this room in the 16th century, there was a massacre and 36 beheadings. The offender stacked the heads in the shallow pool in the center of the room. 
+
+Onto our next stop, we passed by several gorgeous tiles and designs.
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796569755%2Fhvk2mcw0k55px26o83ur.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796570333%2Fli64otna6duvxue5t5dj.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796570334%2Fujff8prt4w5lxq3tozif.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+As well as a lovely view of the fall colors!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796570339%2Fdyxesdz166piyrjhmamx.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796570343%2Fulwopqzbunfk7jxdqmm8.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Once again, Mike is a bit tall for ancient times.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796570411/titjjynne8uvbitjxph6.jpg)
+
+Passing through a hallway, we could take a peek of the garden in the middle of the palace. It smelled beautiful!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796570445%2Fodxovmd3zx5c1xd5j0yn.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796570441%2Fm88wcyrewrhbnujurz5j.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796570443%2Fqjddczr3agtmbunghtpd.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Mike asks if I want a photo here and then stops, oh no! It'll probably look like you're in jail 😂
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796570576/mh0wyy0svnlbbo8i3oa6.jpg)
+
+Even their stairs had tile!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796570700/hvusyobsd9rpm6gylxev.jpg)
+
+We were able to spot this wall on the outside of the city...
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796570721/japq7sfpitcl2hna0top.jpg)
+
+Apparently, it was ordered by Sultan Yusuf I in the mid-14th century and was built to protect the suburbs of the Albaicín during the Nasrid dynasty. Wow! Looks like a mini Great Wall of China! I can't wait to see how wrong I am about this statement when we eventually go to China 😂
+
+It was time to head to Generalife Palace and Gardens - this was their summer palace. Before reaching Generalife, we were treated to multiple pre-gardens and beautiful scenery. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796571030%2Fyl1lrsrr9wrcnqtkgkgx.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796571030%2Fyl1lrsrr9wrcnqtkgkgx.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796401773%2Fdlu3nyoactgrxhpdqb17.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Mike shows us how delightful it would be to read here 📖
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796571107/ndm9gw4qmukwgnuv5llk.jpg)
+
+Agreed, if it weren't so cold I'd find a bench in the sunshine and park it with my book. 
+
+Climbing up a short set of stairs (yay) we took another beautiful walkway on our way to Generalife. It was actually a 15 minute walk which reminds us that these walls once held a city of 1,000 people!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796571846%2Fj1yz6jza3gf4pn1ujd7z.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796571846%2Fyjtz6csqhgdeh8ugdmw8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796571843%2Fggkki3l0qarhumfjsl7e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796571848%2Fz0an63thfzlbllnovm3r.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Wow, they know how to landscape here!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572011%2Fo4tfg4rmnx2hp4szhbq8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572005%2Fsvbxlgy2rkdc6zyrguve.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572002%2Fvv4zi6gyimdnjhnh1bda.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572137%2Fsefiyr0mjskzfizlqdkt.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+This garden has survived 600 years — a remarkably long time for a European garden!
+
+The view of the Palace from here was exquisite!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572107%2Fh9zxzq2eh5pyhhs1cwjd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572100%2Feri27217aczuhd1j40hd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572104%2Flathyjyrbb0n2it0x9tp.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572103%2Fjf2bxg6eoillomv31jig.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+On our way back to the main palace courtyard now, I imagined what this garden looks like in the middle of spring!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796572224/nym15giq9b8v1bqjj5sc.jpg)
+
+Again, more gorgeous detail!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796572282/ulbuue27gcoo9cqmvl39.jpg)
+
+It was time to walk through the Palace of Charles V
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572362%2Fkicz5ukus8wlcr08l0ov.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572365%2Fac14mxwtbhiuzpcainvf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572356%2Fhqupaepzqeuzphtiihqb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572359%2Fah4yj6jl1mtfrquoj2yf.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The inside reminds me of the Roman Colosseum!
+
+Unlike many other kings, he chose to preserve the palace grounds rather than destroy them.
