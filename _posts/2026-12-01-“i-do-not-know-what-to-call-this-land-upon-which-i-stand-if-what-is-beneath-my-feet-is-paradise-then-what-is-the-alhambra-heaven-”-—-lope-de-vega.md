@@ -54,11 +54,7 @@ This shot is looking back the way we came and the morning view 😍
 
 There was this lovely view over the city to admire as the sun came up 🌄
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494241%2Fzcxbsnx5nmlcplezfzy7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494267%2Fxvgnostvcmgtc9ryga7f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494269%2Fojwosuwyqo5gvlf02h5n.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
-
-Looking back at the entry of the palace, we could see where we'd be lining up shortly. We had to keep moving to stay warm!
-
-![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796494278/hjpshfcbgfwlorch1lm4.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494241%2Fzcxbsnx5nmlcplezfzy7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494267%2Fxvgnostvcmgtc9ryga7f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796494269%2Fojwosuwyqo5gvlf02h5n.jpg%22%7D%5D%2C%22caption%22%3A%22Looking%20back%20at%20the%20entry%20of%20the%20palace%2C%20we%20could%20see%20where%20we'd%20be%20lining%20up%20shortly.%20We%20had%20to%20keep%20moving%20to%20stay%20warm!%22%7D %}
 
 We were about third in line and had our tickets and passports out to be scanned for entry. The woman scanned our passports and we heard BEEP BEEP BEEP BEEP 🚨🔔...
 
@@ -72,4 +68,22 @@ We look at our online tickets... We look at our watches... She's totally right. 
 
 Distraught, we got out of line and began walking the way we came, panic-searching the Alhambra website for a miracle that would let us enter today. The website was incredibly unhelpful on mobile and we couldn't find any open tickets for today but MAYBE tomorrow! We said ok, lets go home, regroup and try to book the tickets there. Sad and cold, we started towards the gate. Mike, in a hail mary attempt, asked a guard about getting tickets. He pointed us to a kiosk and shouted to a nearby employee. We did our best to explain the situation and use google translate. The kiosk didn't work either! He walked us to another kiosk up the hill that was (thankfully) indoors and began walking us through the steps for tickets. 
 
-Initially, nothing for today with general tickets — there are about 8 options of tickets 😵‍💫 He showed us one that was slightly more expensive (by €6 which is $6.50USD). This one even lets us into two other parts of the grounds 🏰🌷🗼 We said, ok, lets see what times we can do that one! UM RIGHT NOW?? What??
+Initially, nothing for today with general tickets — there are about 8 options of tickets 😵‍💫 He showed us one that was slightly more expensive (by €6 which is $6.50USD). This one even lets us into two other parts of the grounds 🏰🌷🗼 We said, ok, lets see what times we can do that one! UM RIGHT NOW?? What?? 
+
+We walked in disbelief back over to our line and walked right into the Nazaries Palace.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796494278/hjpshfcbgfwlorch1lm4.jpg)
+
+The room was filled with people gazing at the ornate tile work 😮
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796563345/x5tpkrjnpq3btyxthy6c.jpg)
+
+The minute details were unbelievable. You couldn't touch the actual tiles because the oils in your hands can destroy and/or degrade them so they had a genius idea!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796563345/tyt2jzmatg4f2a3pswzn.jpg)
+
+We were able to get a feel for how each style is different in many of the rooms in Alhambra and we watched the employees come by and clean them often! Speaking of employees, Mike was amazed they have massage chairs here!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796563821/zyhxcfaes5b3a56jkd1e.jpg)
+
+To be completely fair, it does resemble the massage chairs in poker tournaments.
