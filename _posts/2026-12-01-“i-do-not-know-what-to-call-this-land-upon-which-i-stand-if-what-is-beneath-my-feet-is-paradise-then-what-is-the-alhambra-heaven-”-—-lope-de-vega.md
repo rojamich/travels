@@ -224,4 +224,34 @@ Who doesn't need lion fountains, am I right? But on a real note, these symbolize
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572588%2Fkm3vrcll0n0m9tnfhevx.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796572579%2Fguiu6td7hhe3qm6iwcfh.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-This was originally on top of an 11th century mosque and later moved to the chapel here in the plaza within Alhambra. It was out in the open and therefore had many stray shots at it and used for target practice during conflicts and unrest.
+This was originally on top of an 11th century mosque and later moved to the chapel here in the plaza within Alhambra. It was out in the open and therefore had many stray shots at it and used for target practice during conflicts and unrest. 
+
+I love that they added this piece so you could admire the artwork without straining your neck!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796572544/vz8dx228dgddbo07ygff.jpg)
+
+Up next was the Alcazaba, a fort and original Alhambra before all the additions! Understandably it's also the most ruined area. On the way, Mike found another low doorway and a group of Asian tourists stared at us trying to understand why we were taking a photo lol. They spotted Mike's height relative to the doorway and said "Ohhhhhh!" collectively haha!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796573587/v5npv1jxnlydfcbc9hzo.jpg)
+
+The views of the city were really impressive. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796573957%2Fnk9feb3u8c4oqykgumqk.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796573954%2Fptyczfdnnlz5ea1wt1rh.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796573958%2Fbgrnfyrxnmtwymdbdf2y.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796573962%2Fbfc2ruemdipkycwfvmju.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+We were now able to head off to explore the added bonus of our new tickets! The tower and ramparts! This is actually a newly restored area of the grounds and was labeled as closed today... we took a risk and headed there anyways. 
+
+This hotel looks like a castle!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796574232/vlodxdy4i9t8vrwlnt8a.jpg)
+
+To our utter surprise, it was open! We weren't even sure we were going the right way since we had to go through a neighborhood! We turned the corner and an elderly gentleman was sitting at the entry, startled to see us! He hurriedly led us to the gate and scanned our passports in a small panic. We imagine most people don't make it over here or even know of it's existence!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574387%2Fxjdrzwrqndon7jwxu2yg.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+It was understandably empty and we got to explore at our leisure. This is pretty cool! The view is nice too.
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796574429/mhtc2bvozwglb06euup3.jpg "This is the moment my phone finally died. I'd used it for rain sounds last night and hadn't fully charged it!")
+
+We spotted the wind blowing flags from on top of Torre de la Vela in Alhambra from here!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574491%2Fo44ycpmxmxcoxpxcrwzv.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796574488%2Frhmewppana8xsngdrf63.jpg%22%7D%5D%2C%22caption%22%3A%22The%20Granadian%2C%20Spanish%2C%20Andalusian%2C%20and%20European%20flags.%20%22%7D %}
