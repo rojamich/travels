@@ -88,6 +88,10 @@ Back to what I'm actually doing here, grocery shopping! Distracted again, I was 
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590264/ep6ze7xn8pfdabwynctt.jpg "Please, Mr. Corn nuts is my father. ")
 
+Just next door to the grocery store, there is a pizza vending machine. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590745/q5o386bjx6pgs0xstatk.jpg "Yes, you read that right. ")
+
 I did end up actually getting groceries and we had an amazing dinner of Tomato Basil Soup with shredded chicken and extra-protein cheese with garlic baguettes!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590365%2Fvxxn5omfaj5x4coiubru.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1796590362%2Fyxonbx1xvpgmcefz4kpb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
@@ -102,4 +106,8 @@ There is an arepa/empanada spot across the street too!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590570/zvptvid3lx0puq3rwyix.jpg)
 
-The arepas were good, different from ones we've had before but still really good!
+The arepas were good, different from ones we've had before but still really good! 
+
+The views on our walks haven't let us down either — it's still fall here!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1796590666/zmnar6ptpargwouxaeh8.jpg "I'm so grateful I didn't miss this, this year!")
