@@ -7,7 +7,7 @@ cover_focal_x: 50
 cover_focal_y: 24
 start_date: 2025-05-03
 end_date: 2025-05-05
-location: Mexico City, Mexico
+location: Mexico
 lat: 19
 lng: -100
 states: []
