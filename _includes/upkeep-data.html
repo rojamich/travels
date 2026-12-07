@@ -56,6 +56,13 @@ these where they help:
   data-upkeep-group          a heading — a trip, say — that should disappear
                              once every row underneath it has gone quiet.
 
+And give every alert a way to the fix. `editor_link` (_plugins/editor_link.rb)
+turns a post, a trip or a data file into a "✏️ …" button that opens that entry
+in the editor — `{{ post | editor_link: "Edit post" }}`, or
+`{{ "_data/records.yml" | editor_link: "Open Records & leaderboard" }}` — so
+the sentence never has to give directions through the editor's menus. A file
+the editor doesn't edit gets no button, so it is safe to use anywhere.
+
 An alert that is one fact rather than a list, like the status bar, wraps its
 sentence in a <span data-upkeep-key="…"> and is set aside whole. There is no
 special case for it: it is a one-row alert.
@@ -95,7 +102,7 @@ knows — a reminder that drifts is worse than no reminder.
   {%- capture upkeep_fp -%}status|{{ here }}|{{ site.data.status.next_destination }}|{{ site.data.freshness.status.date }}{%- endcapture -%}
   {%- assign upkeep_k = upkeep_fp | upkeep_key -%}
   {%- capture row -%}
-<span data-upkeep-key="{{ upkeep_k }}">The bar on every page still says <strong>{{ here }}</strong>{% if site.data.status.next_destination and site.data.status.next_destination != "" %}, next stop {{ site.data.status.next_destination }}{% endif %}. Last changed {{ site.data.freshness.status.days }} days ago, on {{ site.data.freshness.status.date }} — worth a look if you've moved since. <em>Editor → Site Settings → Status bar.</em></span>
+<span data-upkeep-key="{{ upkeep_k }}">The bar on every page still says <strong>{{ here }}</strong>{% if site.data.status.next_destination and site.data.status.next_destination != "" %}, next stop {{ site.data.status.next_destination }}{% endif %}. Last changed {{ site.data.freshness.status.days }} days ago, on {{ site.data.freshness.status.date }} — worth a look if you've moved since. {{ "_data/status.yml" | editor_link: "Open Status bar" }}</span>
   {%- endcapture -%}
   {%- assign upkeep = upkeep | push: row -%}
   {%- assign upkeep_keys = upkeep_keys | push: upkeep_k -%}
@@ -127,7 +134,7 @@ knows — a reminder that drifts is worse than no reminder.
     {%- endfor -%}
   {%- endcapture -%}
   {%- capture row -%}
-<strong data-upkeep-n>{{ row_keys.size }}</strong> <span data-upkeep-plural="personal best has|personal bests have">personal bests have</span> no number yet, and a record with no number doesn't appear on /stats/ at all — the page only shows one once it has both a title and a value. Fill it in, delete the row, or set it aside if it's waiting on something. <em>Editor → Site Settings → Leaderboard.</em>
+<strong data-upkeep-n>{{ row_keys.size }}</strong> <span data-upkeep-plural="personal best has|personal bests have">personal bests have</span> no number yet, and a record with no number doesn't appear on /stats/ at all — the page only shows one once it has both a title and a value. Fill it in, delete the row, or set it aside if it's waiting on something. {{ "_data/records.yml" | editor_link: "Open Records & leaderboard" }}
 <ul class="upkeep-rows">{{ upkeep_rows }}</ul>
   {%- endcapture -%}
   {%- assign upkeep = upkeep | push: row -%}
@@ -152,7 +159,7 @@ knows — a reminder that drifts is worse than no reminder.
       {%- capture upkeep_fp -%}daytrip|{{ s.url }}|{{ s.country }}{%- endcapture -%}
       {%- assign upkeep_k = upkeep_fp | upkeep_key -%}
       {%- assign row_keys = row_keys | push: upkeep_k -%}
-<li data-upkeep-key="{{ upkeep_k }}"><a href="{{ s.url | relative_url }}">{{ s.post }}</a> is a day trip to <strong>{{ s.country }}</strong>, but <strong>{{ s.trip }}</strong> doesn't list {{ s.country }}</li>
+<li data-upkeep-key="{{ upkeep_k }}"><a href="{{ s.url | relative_url }}">{{ s.post }}</a> is a day trip to <strong>{{ s.country }}</strong>, but <strong>{{ s.trip }}</strong> doesn't list {{ s.country }} {{ s.trip_path | editor_link: "Edit trip" }} {{ s.post_path | editor_link: "Edit post" }}</li>
     {%- endfor -%}
   {%- endcapture -%}
   {%- capture row -%}
@@ -189,7 +196,7 @@ knows — a reminder that drifts is worse than no reminder.
     {%- endfor -%}
   {%- endcapture -%}
   {%- capture row -%}
-<strong data-upkeep-n>{{ row_keys.size }}</strong> visited <span data-upkeep-plural="country has|countries have">countries have</span> no flag on /stats/ — the chip just shows the name. <em>Editor → Site Settings → Country flag images.</em>
+<strong data-upkeep-n>{{ row_keys.size }}</strong> visited <span data-upkeep-plural="country has|countries have">countries have</span> no flag on /stats/ — the chip just shows the name. {{ "_data/country_images.yml" | editor_link: "Open Country flag images" }}
 <ul class="upkeep-rows">{{ upkeep_rows }}</ul>
   {%- endcapture -%}
   {%- assign upkeep = upkeep | push: row -%}
@@ -223,7 +230,7 @@ knows — a reminder that drifts is worse than no reminder.
     {%- endfor -%}
   {%- endcapture -%}
   {%- capture row -%}
-<strong data-upkeep-n>{{ row_keys.size }}</strong> flag <span data-upkeep-plural="image is|images are">images are</span> filed under a name no country resolves to, so <span data-upkeep-plural="it|they">they</span> can never show. Check the spelling against <code>_data/countries.yml</code>.
+<strong data-upkeep-n>{{ row_keys.size }}</strong> flag <span data-upkeep-plural="image is|images are">images are</span> filed under a name no country resolves to, so <span data-upkeep-plural="it|they">they</span> can never show. Check the spelling against <code>_data/countries.yml</code>. {{ "_data/country_images.yml" | editor_link: "Open Country flag images" }}
 <ul class="upkeep-rows">{{ upkeep_rows }}</ul>
   {%- endcapture -%}
   {%- assign upkeep = upkeep | push: row -%}
@@ -266,7 +273,7 @@ knows — a reminder that drifts is worse than no reminder.
           {%- assign upkeep_k = upkeep_fp | upkeep_key -%}
           {%- assign row_keys = row_keys | push: upkeep_k -%}
           {%- assign no_loc_seen = no_loc_seen | push: post.url -%}
-<li data-upkeep-key="{{ upkeep_k }}"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+<li data-upkeep-key="{{ upkeep_k }}"><a href="{{ post.url | relative_url }}">{{ post.title }}</a> {{ post | editor_link: "Edit post" }}</li>
         {%- endunless -%}
       {%- endfor -%}
     {%- endcapture -%}
@@ -290,7 +297,7 @@ knows — a reminder that drifts is worse than no reminder.
           {%- capture upkeep_fp -%}location|{{ post.url }}{%- endcapture -%}
           {%- assign upkeep_k = upkeep_fp | upkeep_key -%}
           {%- assign row_keys = row_keys | push: upkeep_k -%}
-<li data-upkeep-key="{{ upkeep_k }}"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+<li data-upkeep-key="{{ upkeep_k }}"><a href="{{ post.url | relative_url }}">{{ post.title }}</a> {{ post | editor_link: "Edit post" }}</li>
         {%- endunless -%}
       {%- endunless -%}
     {%- endfor -%}

@@ -22,6 +22,12 @@
 # Nothing here fails the build. A dangling reference should be fixed, but it
 # is never a reason to take the site down.
 #
+# Each row is "where||what||buttons". The buttons are "✏️ Edit …" links that
+# open the thing to fix in the editor (see editor_link.rb), so the row is
+# something she can act on from where she is reading it. A problem that can't
+# be fixed in the editor — a field the editor doesn't show — gets no button,
+# rather than one that opens a form with nothing on it to change.
+#
 # Runs at priority :low so country_data.rb has already built the alias table.
 # =============================================================================
 module TravelBlog
@@ -30,6 +36,7 @@ module TravelBlog
     priority :low
 
     def generate(site)
+      @site = site
       @problems = []
 
       trips = collect_trips(site)
@@ -49,14 +56,23 @@ module TravelBlog
         Jekyll.logger.info "Content audit:", "all cross-references resolve"
       else
         Jekyll.logger.warn "Content audit:", "#{@problems.size} problem(s):"
-        @problems.each { |p| Jekyll.logger.warn "  -", p }
+        # The buttons are for the page, not the log.
+        @problems.each { |p| Jekyll.logger.warn "  -", p.split("||")[0, 2].join(": ") }
       end
     end
 
     private
 
-    def flag(where, message)
-      @problems << "#{where}||#{message}"
+    def flag(where, message, buttons = [])
+      @problems << "#{where}||#{message}||#{Array(buttons).reject(&:empty?).join(' ')}"
+    end
+
+    def edit(thing, label)
+      EditorLink.html(@site, thing, label)
+    end
+
+    def title_of(doc)
+      doc.data["title"] || doc.basename
     end
 
     # A trip's identity is its `slug:` if it has one, else its filename. That
@@ -88,15 +104,18 @@ module TravelBlog
       site.posts.docs.each do |post|
         cats = Array(post.data["categories"])
         if cats.empty?
-          flag(post.data["title"] || post.basename,
-               "has no trip in categories: — it won't appear on any trip page")
+          flag(title_of(post),
+               "has no trip in categories: — it won't appear on any trip page. " \
+               "Pick one under Trip.",
+               edit(post, "Edit post"))
           next
         end
         cats.each do |c|
           next if trips.key?(c)
-          flag(post.data["title"] || post.basename,
+          flag(title_of(post),
                "is filed under trip #{c.inspect}, which doesn't exist. " \
-               "Check the spelling against the trip's slug.")
+               "Pick the right one under Trip.",
+               edit(post, "Edit post"))
         end
       end
     end
@@ -122,38 +141,44 @@ module TravelBlog
           o = post.data["order"]
           if o.nil?
             flag(trips[slug].data["title"] || slug,
-                 "#{(post.data['title'] || post.basename).inspect} has no order: — " \
-                 "it sorts last and shows no day number")
+                 "#{title_of(post).inspect} has no order: — " \
+                 "it sorts last and shows no day number. Fill in Day order in trip.",
+                 edit(post, "Edit post"))
           else
-            seen[o] << (post.data["title"] || post.basename)
+            seen[o] << post
           end
         end
-        seen.each do |o, titles|
-          next if titles.size < 2
+        seen.each do |o, clash|
+          next if clash.size < 2
+          titles = clash.map { |p| title_of(p) }
           flag(trips[slug].data["title"] || slug,
                "order: #{o} is used by #{titles.size} posts — #{titles.map(&:inspect).join(', ')}. " \
-               "They'll both show the same day number and their order is arbitrary.")
+               "They'll both show the same day number and their order is arbitrary. " \
+               "Give each its own Day order in trip (#{o}.1, #{o}.2 for the same day).",
+               clash.map { |p| edit(p, title_of(p)) })
         end
       end
     end
 
     # ---- data files point at trips that exist --------------------------------
     def check_trip_slugs(site, trips)
-      walk_trip_slugs(site.data["favorites"], "favorites.yml", trips)
-      walk_trip_slugs(site.data["records"],   "records.yml",   trips)
+      walk_trip_slugs(site.data["favorites"], "favorites.yml", trips,
+                      edit("_data/favorites.yml", "Open Favorites page"))
+      walk_trip_slugs(site.data["records"],   "records.yml",   trips,
+                      edit("_data/records.yml", "Open Records & leaderboard"))
     end
 
-    def walk_trip_slugs(node, where, trips)
+    def walk_trip_slugs(node, where, trips, button)
       case node
       when Hash
         s = node["trip_slug"]
         if s.is_a?(String) && !s.empty? && !trips.key?(s)
           flag(where, "points at trip #{s.inspect}, which doesn't exist — " \
-                      "that entry won't link anywhere")
+                      "that entry won't link anywhere", button)
         end
-        node.each_value { |v| walk_trip_slugs(v, where, trips) }
+        node.each_value { |v| walk_trip_slugs(v, where, trips, button) }
       when Array
-        node.each { |v| walk_trip_slugs(v, where, trips) }
+        node.each { |v| walk_trip_slugs(v, where, trips, button) }
       end
     end
 
@@ -162,13 +187,15 @@ module TravelBlog
     # It just won't shade on the map or count toward continents — the silent
     # failure this whole file exists to make loud.
     def check_country_names(site, known)
-      each_named_country(site) do |raw, where, label|
+      each_named_country(site) do |raw, where, label, button|
         name = raw.to_s.split(",").last.to_s.strip
         next if name.empty? || known.key?(name)
         flag(where, "#{label} names #{name.inspect}, which has no record in " \
                     "_data/countries.yml — it won't shade on the map or count " \
-                    "toward continents. Add a record, or add it as an alias " \
-                    "of an existing country if it's another spelling.")
+                    "toward continents. If it's a misspelling, fix it in the editor; " \
+                    "if it's a real country the site doesn't know yet, it needs " \
+                    "a record in _data/countries.yml, which is outside the editor.",
+             button)
       end
     end
 
@@ -215,14 +242,14 @@ module TravelBlog
             end
           next if drift <= GRACE_DAYS
 
-          drift_by_trip[slug] << [drift, post.data["title"] || post.basename, on]
+          drift_by_trip[slug] << [drift, title_of(post), on, post]
         end
       end
 
       drift_by_trip.each do |slug, entries|
         trip  = trips[slug]
-        worst = entries.sort_by { |d, _, _| -d }
-        names = worst.first(3).map { |d, title, on| "#{title.inspect} (#{on}, #{d}d)" }
+        worst = entries.sort_by { |d, _, _, _| -d }
+        names = worst.first(3).map { |d, title, on, _| "#{title.inspect} (#{on}, #{d}d)" }
         more  = entries.size > 3 ? ", and #{entries.size - 3} more" : ""
 
         flag(trip.data["title"] || slug,
@@ -231,7 +258,10 @@ module TravelBlog
              "#{as_date(trip.data['end_date'])}): #{names.join(', ')}#{more}. " \
              "If those are publish dates rather than the day each thing " \
              "happened, the posts show up on the wrong day in 'On this day' " \
-             "and can land in the wrong year's review.")
+             "and can land in the wrong year's review. Fix each post's Date, " \
+             "or the trip's Start date / End date if those are what's off.",
+             worst.first(3).map { |_, title, _, post| edit(post, title) } +
+               [edit(trip, "Edit trip")])
       end
     end
 
@@ -267,11 +297,12 @@ module TravelBlog
         Array(doc.data["tags"]).each do |tag|
           t = tag.to_s.strip
           next if t.empty? || known.key?(t)
-          stray[t] << (doc.data["title"] || doc.basename)
+          stray[t] << doc
         end
       end
 
-      stray.each do |tag, users|
+      stray.each do |tag, docs|
+        users = docs.map { |d| title_of(d) }
         shown = users.first(3).map(&:inspect).join(", ")
         more = users.size > 3 ? ", and #{users.size - 3} more" : ""
         flag("tags.yml",
@@ -282,7 +313,9 @@ module TravelBlog
              "under Tags, which is what puts it in the dropdown next time. " \
              "Usually it came from the \"New tag(s)\" box on a post. " \
              "If it was meant to be an existing tag, fix the post instead — left " \
-             "alone it stays a separate filter.")
+             "alone it stays a separate filter.",
+             [edit("_data/tags.yml", "Open the Tags list")] +
+               docs.first(3).map { |d| edit(d, title_of(d)) })
       end
     end
 
@@ -306,6 +339,8 @@ module TravelBlog
 
     def check_shadowed_keys(site)
       docs = (site.collections["trips"]&.docs || []) + site.posts.docs
+      # No editor button: these fields aren't on the editor's form, so the
+      # entry it opened would have nothing on it to change.
       docs.each do |doc|
         (doc.data.keys & SHADOWED).each do |key|
           flag(doc.data["title"] || doc.basename,
@@ -317,26 +352,29 @@ module TravelBlog
     end
 
     def each_named_country(site)
+      favorites = edit("_data/favorites.yml", "Open Favorites page")
       Array(site.data.dig("favorites", "categories")).each do |cat|
         Array(cat["entries"]).each do |e|
-          yield e["country"], "favorites.yml", (e["name"] || "an entry").to_s
+          yield e["country"], "favorites.yml", (e["name"] || "an entry").to_s, favorites
         end
       end
 
+      daydream = edit("_data/daydream.yml", "Open Daydreaming page")
       %w[upcoming queue].each do |section|
         Array(site.data.dig("daydream", section)).each do |e|
-          yield e["country"], "daydream.yml", "the #{section} list"
+          yield e["country"], "daydream.yml", "the #{section} list", daydream
         end
       end
 
+      flags = edit("_data/country_images.yml", "Open Country flag images")
       Array(site.data.dig("country_images", "entries")).each do |e|
-        yield e["name"], "country_images.yml", "a flag image"
+        yield e["name"], "country_images.yml", "a flag image", flags
       end
 
       (site.collections["trips"]&.docs || []).each do |doc|
-        where = doc.data["title"] || doc.basename
+        where = title_of(doc)
         Array(doc.data["countries"]).each do |c|
-          yield(c.is_a?(Hash) ? c["name"] : c, where, "countries:")
+          yield(c.is_a?(Hash) ? c["name"] : c, where, "countries:", edit(doc, "Edit trip"))
         end
       end
     end
