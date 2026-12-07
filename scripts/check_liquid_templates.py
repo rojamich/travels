@@ -76,6 +76,11 @@ def build_env():
     # filter" from the day it was added, which made this check useless — it
     # cried wolf on every template, so nobody could hear a real failure.
     env.filters["upkeep_key"] = upkeep_key
+    # _plugins/editor_link.rb. The real one reads admin/config.yml; this only
+    # has to prove the templates call it with something that renders.
+    env.filters["editor_link"] = lambda v=None, label="Edit", *a, **k: (
+        "" if v is None or isinstance(v, Undefined) else f'<a class="edit-link">✏️ {label}</a>')
+    env.filters["editor_url"] = lambda v=None, *a, **k: ""
     env.filters["push"] = lambda arr, item: list(arr) + [item]
     env.filters["relative_url"] = lambda v="", *a, **k: v
     env.filters["absolute_url"] = lambda v="", *a, **k: v
@@ -120,7 +125,9 @@ FIXTURES = {
                  "country_aliases": {"Iceland": "Iceland"},
                  "status": {"current_location": "Yerevan, Armenia", "next_destination": "Istanbul"},
                  "nights": {"stray_day_trips": [{"post": "A Day Trip", "url": "/d/",
-                                                 "trip": "Iceland", "country": "Botswana"}]},
+                                                 "post_path": "_posts/2026-01-01-d.md",
+                                                 "trip": "Iceland", "trip_path": "_trips/iceland.md",
+                                                 "country": "Botswana"}]},
                  "freshness": {"status": {"days": 90, "date": "1 May 2026"}}},
     },
 }

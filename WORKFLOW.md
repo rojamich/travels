@@ -122,6 +122,11 @@ can't be right, tags not on the master list, and nights credited to a country
 the trip never declared. That last one is usually a layover that needs the
 passing-through tick, or a country genuinely missing from the trip.
 
+Each problem has a **✏️ Edit** button beside it that opens the right post,
+trip or settings page in the editor, in a new tab — fix it there, and the list
+is still open where you left it. A problem with no button is one the editor
+can't fix (it lives in the site's code files), and the row says so.
+
 A country can quite legitimately show under Countries but not under Nights —
 Botswana, Switzerland, Vatican City and Zimbabwe were all day trips. `/stats/`
 says so under the country list rather than leaving the two counts looking like

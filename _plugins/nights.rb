@@ -110,9 +110,11 @@ module TravelBlog
       return if @aliases.empty?
 
       by_country  = Hash.new(0)
-      # Keyed by [trip title, country] so a fortnight in an undeclared country
-      # is one finding rather than fourteen identical ones.
+      # Keyed by [trip, country] so a fortnight in an undeclared country is
+      # one finding rather than fourteen identical ones. The posts that put
+      # the nights there ride along, for /admin-stats/ to link to.
       @undeclared = Hash.new(0)
+      @undeclared_posts = Hash.new { |h, k| h[k] = [] }
       # Day trips whose country the trip never declares. Those count nowhere:
       # no night, by design, and no entry in the Countries tile either, which
       # reads from the trip. The post looks perfectly correct while doing it.
@@ -137,7 +139,15 @@ module TravelBlog
         "total"      => by_country.values.sum,
         "stray_day_trips" => @stray_day_trips,
         "undeclared" => @undeclared.map { |(trip, country), n|
-          { "trip" => trip, "country" => country, "nights" => n }
+          {
+            "trip"      => trip.data["title"] || trip_slug(trip),
+            "trip_path" => trip.relative_path,
+            "country"   => country,
+            "nights"    => n,
+            "posts"     => @undeclared_posts[[trip, country]].map { |p|
+              { "title" => p.data["title"] || p.basename, "path" => p.relative_path }
+            }
+          }
         }.sort_by { |r| -r["nights"] }
       }
 
@@ -212,12 +222,17 @@ module TravelBlog
       # hands a country a night it never had. The pin still shows on the map;
       # only the night is withheld.
       by_date = {}
+      # Which post set each day's country, so an undeclared one can name the
+      # post to open rather than only the trip.
+      by_post = {}
       Array(posts).each do |post|
         next unless stay_kind(post) == :night
         c = canon(post.data.dig("location", "name"))
         next unless c
         d = post.date.to_date
-        by_date[d] ||= c
+        next if by_date.key?(d)
+        by_date[d] = c
+        by_post[d] = post
       end
 
       fallback = canon(trip.data["location"])
@@ -232,17 +247,23 @@ module TravelBlog
         next unless c
         next if declared.include?(c)
         @stray_day_trips << {
-          "post"    => post.data["title"] || post.basename,
-          "url"     => post.url,
-          "trip"    => trip.data["title"] || trip_slug(trip),
-          "country" => c
+          "post"      => post.data["title"] || post.basename,
+          "url"       => post.url,
+          "post_path" => post.relative_path,
+          "trip"      => trip.data["title"] || trip_slug(trip),
+          "trip_path" => trip.relative_path,
+          "country"   => c
         }
       end
 
       current = nil
+      current_post = nil
       nights.times do |i|
         day = start_on + i
-        current = by_date[day] if by_date.key?(day)
+        if by_date.key?(day)
+          current = by_date[day]
+          current_post = by_post[day]
+        end
         country = current || fallback
         next unless country
         by_country[country] += 1
@@ -250,7 +271,11 @@ module TravelBlog
         # Nothing to exempt here any more: a day that claims no night never
         # reaches this line, so a layover cannot produce an undeclared country.
         next if declared.empty? || declared.include?(country)
-        @undeclared[[trip.data["title"] || trip_slug(trip), country]] += 1
+        key = [trip, country]
+        @undeclared[key] += 1
+        if current_post && !@undeclared_posts[key].include?(current_post)
+          @undeclared_posts[key] << current_post
+        end
       end
     end
 

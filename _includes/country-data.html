@@ -10,8 +10,9 @@
       { % for c in visited_countries % }    <- the list, sorted
 
   It also exposes, for diagnostics:
-      country_audit   — "Trip Title||resolved,countries||raw location" rows
-      skipped_trips   — trips excluded, with the reason
+      country_audit   — "Trip Title||resolved,countries||raw location||trip file" rows
+      skipped_trips   — "Trip Title||reason||trip file", trips excluded
+      (the trip file is for /admin-stats/'s editor buttons)
 
   ---------------------------------------------------------------------------
   THE RULE
@@ -68,11 +69,11 @@
       lands on the ARRAY rather than the title — collapsing skipped_trips
       into a string and stopping the Excluded list from ever rendering.
     {%- endcomment -%}
-    {%- assign skip_row = t_title | append: "||template" -%}
+    {%- assign skip_row = t_title | append: "||template||" | append: trip.relative_path -%}
     {%- assign skipped_trips = skipped_trips | push: skip_row -%}
   {%- else -%}
     {%- if trip_multi_location != "" -%}
-      {%- assign skip_row = t_title | append: "||multi-country location: " | append: trip_multi_location -%}
+      {%- assign skip_row = t_title | append: "||multi-country location: " | append: trip_multi_location | append: "||" | append: trip.relative_path -%}
       {%- assign skipped_trips = skipped_trips | push: skip_row -%}
     {%- endif -%}
     {%- assign resolved = trip_countries -%}
@@ -85,7 +86,7 @@
     {%- endfor -%}
 
     {%- assign joined = resolved | join: ", " -%}
-    {%- assign audit_row = t_title | append: "||" | append: joined | append: "||" | append: trip.location -%}
+    {%- assign audit_row = t_title | append: "||" | append: joined | append: "||" | append: trip.location | append: "||" | append: trip.relative_path -%}
     {%- assign country_audit = country_audit | push: audit_row -%}
   {%- endif -%}
 {%- endfor -%}

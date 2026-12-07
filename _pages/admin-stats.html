@@ -296,7 +296,7 @@ sitemap: false
       {% for row in country_audit %}
         {%- assign r = row | split: "||" -%}
         <tr{% if r[1] == "" %} class="row-warn"{% endif %}>
-          <td>{{ r[0] }}</td>
+          <td>{{ r[0] }}{% if r[1] == "" %} {{ r[3] | editor_link: "Edit trip" }}{% endif %}</td>
           <td>{% if r[1] == "" %}<em>nothing — check this trip</em>{% else %}{{ r[1] }}{% endif %}</td>
           <td class="raw">{{ r[2] }}</td>
         </tr>
@@ -309,7 +309,7 @@ sitemap: false
   <ul class="audit-skipped">
     {% for row in skipped_trips %}
       {%- assign s = row | split: "||" -%}
-      <li><strong>{{ s[0] }}</strong> — {{ s[1] }}</li>
+      <li><strong>{{ s[0] }}</strong> — {{ s[1] }}{% unless s[1] == "template" %} {{ s[2] | editor_link: "Edit trip" }}{% endunless %}</li>
     {% endfor %}
   </ul>
   {% endif %}
@@ -389,6 +389,10 @@ sitemap: false
 
     The plugin checks all of them on every build and lists what didn't
     resolve. It never guesses at a fix; the rows below say what to change.
+
+    Every row is "where||what||buttons". The buttons — "✏️ Edit trip" and so
+    on, from _plugins/editor_link.rb — open the thing to change in the editor,
+    in a new tab, so she can fix a row and come straight back to the list.
   {%- endcomment -%}
   {%- comment -%}
     Place problems come from _plugins/places.rb and take the same
@@ -414,8 +418,9 @@ sitemap: false
   {%- assign night_rows = "" | split: "," -%}
   {%- if site.data.nights and site.data.nights.undeclared -%}
     {%- for u in site.data.nights.undeclared -%}
+      {%- capture night_buttons -%}{{ u.trip_path | editor_link: "Edit trip" }}{% for p in u.posts %} {{ p.path | editor_link: p.title }}{% endfor %}{%- endcapture -%}
       {%- capture row -%}
-{{ u.trip }}||spends {{ u.nights }} night{% if u.nights != 1 %}s{% endif %} in {{ u.country }}, which the trip itself doesn't list in its location or countries. The nights count, but {{ u.country }} won't appear in the Countries tile. Add it to the trip, fix the post's location, or set that day's post to <strong>Day trip</strong> (visited, no night) or <strong>Layover</strong> (only passing through) under \"How this day counted\".
+{{ u.trip }}||spends {{ u.nights }} night{% if u.nights != 1 %}s{% endif %} in {{ u.country }}, which the trip itself doesn't list in its location or countries. The nights count, but {{ u.country }} won't appear in the Countries tile. Add it to the trip under <em>Additional countries</em>, fix the post's <em>Place name</em>, or set that day's post to <strong>Day trip</strong> (visited, no night) or <strong>Layover</strong> (only passing through) under <em>How this day counted</em>.||{{ night_buttons }}
       {%- endcapture -%}
       {%- assign night_rows = night_rows | push: row -%}
     {%- endfor -%}
@@ -442,7 +447,7 @@ sitemap: false
       <tbody>
         {% for row in xref %}
           {%- assign x = row | split: "||" -%}
-          <tr class="row-warn"><td>{{ x[0] }}</td><td>{{ x[1] }}</td></tr>
+          <tr class="row-warn"><td>{{ x[0] }}</td><td>{{ x[1] }}{% if x[2] and x[2] != "" %}<div class="edit-links">{{ x[2] }}</div>{% endif %}</td></tr>
         {% endfor %}
       </tbody>
     </table>
@@ -466,7 +471,7 @@ sitemap: false
   {% if tag_list and tag_list.size > 0 %}
   <h3>Tags ({{ tag_list | size }})</h3>
   <p class="audit-note" style="margin-top:0;">
-    Edit this list at <strong>Site Settings → Tags</strong> in the editor.
+    Edit this list in the editor: {{ "_data/tags.yml" | editor_link: "Open the Tags list" }}
     Renaming one here does <em>not</em> rewrite posts already using the old
     name — they’ll show up as unresolved in Cross-references above.
   </p>
@@ -551,6 +556,29 @@ sitemap: false
     cursor: pointer;
   }
   .upkeep-where-list { margin: 0.35em 0 0; padding-left: 1.1em; font-size: 0.92em; }
+
+  /* "✏️ Edit trip" — opens the thing to fix in the editor (new tab). A
+     button-shaped link rather than a plain one, so it reads as "do this"
+     next to the post titles that link to the live page. Colours are set
+     outright because these sit inside the red warning rows, which would
+     otherwise turn them red too. */
+  .edit-link {
+    display: inline-block;
+    margin: 0.15em 0.3em 0.15em 0;
+    padding: 0.05em 0.65em;
+    border: 1px solid #b9cfdb;
+    border-radius: 999px;
+    background: #fff;
+    color: #1F4858 !important;
+    font-size: 0.85em;
+    font-weight: 600;
+    line-height: 1.6;
+    text-decoration: none !important;
+    white-space: nowrap;
+  }
+  .edit-link:hover,
+  .edit-link:focus { background: #1F4858; border-color: #1F4858; color: #fff !important; }
+  .edit-links { margin-top: 0.45em; }
   .upkeep-where-list li { margin-bottom: 0.25em; line-height: 1.45; }
   .audit-note { color: #666; font-size: 0.85em; line-height: 1.5; margin-top: 1.2em; }
 
