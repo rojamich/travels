@@ -8,7 +8,7 @@ cover_focal_x: 50
 cover_focal_y: 1
 start_date: 2025-12-08
 end_date: 2026-01-02
-location: Ho Chi Minh City, Vietnam
+location: Vietnam
 lat: 10.823099
 lng: 106.629662
 tags:
