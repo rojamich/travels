@@ -8,7 +8,7 @@ cover_focal_x: 53
 cover_focal_y: 50
 start_date: 2026-08-15
 end_date: 2026-08-30
-location: Yerevan, Armenia
+location: Armenia
 lat: 40.1772
 lng: 44.50349
 collection_trip: false
