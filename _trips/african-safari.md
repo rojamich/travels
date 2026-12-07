@@ -9,19 +9,19 @@ cover_focal_x: 50
 cover_focal_y: 39
 start_date: 2024-08-22
 end_date: 2024-09-14
-location: South Africa, Zimbabwe, Botswana
+location: South Africa
 lat: -33.9258
 lng: 18.4232
 countries:
-  - name: United States of America
-    lat: 40.7128
-    lng: -74.006
-  - name: Botswana
-    lat: -22.3285
-    lng: 24.6849
   - name: Zimbabwe
     lat: -19.0154
     lng: 29.1549
+  - name: Botswana
+    lat: -22.3285
+    lng: 24.6849
+  - name: United States of America
+    lat: 40.7128
+    lng: -74.006
 tags:
   - Africa
   - Safari

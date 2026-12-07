@@ -8,16 +8,16 @@ cover_focal_x: 50
 cover_focal_y: 23
 start_date: 2026-09-09
 end_date: 2026-11-03
-location: Argentina, Uruguay
+location: Argentina
 lat: -34.6037
 lng: -58.3816
 countries:
+  - name: Uruguay
+    lat: -34.4626
+    lng: -57.8398
   - name: Canada
     lat: 43.65
     lng: -79.35
-  - lat: -34.4626
-    lng: -57.8398
-    name: Uruguay
 collection_trip: false
 states: []
 tags:

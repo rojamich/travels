@@ -8,7 +8,7 @@ cover_focal_x: 50
 cover_focal_y: 43
 start_date: 2022-12-18
 end_date: 2022-12-23
-location: Cayman Islands, Mexico
+location: Cayman Islands
 lat: 19.3133
 lng: -81.2546
 countries:
