@@ -7,7 +7,7 @@ cover_focal_x: 50
 cover_focal_y: 17
 start_date: 2026-01-02
 end_date: 2026-01-05
-location: Singapore, Singapore
+location: Singapore
 lat: 1.352083
 lng: 103.819839
 tags:
