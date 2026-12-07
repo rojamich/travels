@@ -7,7 +7,7 @@ cover_focal_x: 50
 cover_focal_y: 22
 start_date: 2026-11-16
 end_date: 2027-01-24
-location: Madrid, Spain
+location: Spain
 lat: 40.416782
 lng: -3.703507
 collection_trip: false
