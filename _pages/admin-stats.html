@@ -418,7 +418,13 @@ sitemap: false
   {%- assign night_rows = "" | split: "," -%}
   {%- if site.data.nights and site.data.nights.undeclared -%}
     {%- for u in site.data.nights.undeclared -%}
-      {%- capture night_buttons -%}{{ u.trip_path | editor_link: "Edit trip" }}{% for p in u.posts %} {{ p.path | editor_link: p.title }}{% endfor %}{%- endcapture -%}
+      {%- comment -%}
+        The trip first: adding the country there is the usual fix. Then the
+        first three posts that put nights there — a fortnight in Japan is a
+        dozen posts, and a dozen buttons is a wall nobody reads.
+      {%- endcomment -%}
+      {%- assign more_posts = u.posts | size | minus: 3 -%}
+      {%- capture night_buttons -%}{{ u.trip_path | editor_link: "Edit trip" }}{% for p in u.posts limit: 3 %} {{ p.path | editor_link: p.title }}{% endfor %}{% if more_posts > 0 %} <span class="edit-more">and {{ more_posts }} more post{% if more_posts != 1 %}s{% endif %}</span>{% endif %}{%- endcapture -%}
       {%- capture row -%}
 {{ u.trip }}||spends {{ u.nights }} night{% if u.nights != 1 %}s{% endif %} in {{ u.country }}, which the trip itself doesn't list in its location or countries. The nights count, but {{ u.country }} won't appear in the Countries tile. Add it to the trip under <em>Additional countries</em>, fix the post's <em>Place name</em>, or set that day's post to <strong>Day trip</strong> (visited, no night) or <strong>Layover</strong> (only passing through) under <em>How this day counted</em>.||{{ night_buttons }}
       {%- endcapture -%}
@@ -579,6 +585,7 @@ sitemap: false
   .edit-link:hover,
   .edit-link:focus { background: #1F4858; border-color: #1F4858; color: #fff !important; }
   .edit-links { margin-top: 0.45em; }
+  .edit-more { color: #6B7E85; font-size: 0.85em; white-space: nowrap; }
   .upkeep-where-list li { margin-bottom: 0.25em; line-height: 1.45; }
   .audit-note { color: #666; font-size: 0.85em; line-height: 1.5; margin-top: 1.2em; }
 
