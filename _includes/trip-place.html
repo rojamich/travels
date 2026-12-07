@@ -1,0 +1,60 @@
+{%- comment -%}
+  ===========================================================================
+  trip-place.html — the "where" line under a trip, with every country in it
+  ===========================================================================
+  Braces spaced out so nothing in this comment looks like a real tag:
+
+      { % include trip-place.html trip=t % }
+      { { trip_place } }       "Argentina, Uruguay & Canada"
+
+  A trip keeps its countries in two fields: Location (the main one, which can
+  carry a city — "Banff, Canada") and Additional countries. Only Location was
+  ever shown, so a trip through three countries read as one, and the natural
+  fix was to type all three into Location — which the counting rule reads as
+  the LAST one only ("Argentina, Uruguay" counted Uruguay and lost
+  Argentina). Showing both fields here means Location can hold just the main
+  place and still say the whole trip.
+
+  The line is Location exactly as typed, then each Additional country the
+  Location doesn't already cover, in the order they were entered. "Covered"
+  is decided by _includes/trip-countries.html, the same rule that counts
+  countries for /stats/ — so the line names exactly what the trip counts as,
+  no more and no less, and an "England" under Additional countries on a trip
+  whose Location is the United Kingdom isn't said twice.
+
+  Used by the trip page header, the trip cards on the home page and /trips/,
+  the year pages, the trip list on /stats/ and the search index.
+  ===========================================================================
+{%- endcomment -%}
+{%- assign tp_trip = include.trip -%}
+{%- assign tp_location = tp_trip.location | default: "" | strip -%}
+{%- include trip-countries.html trip=tp_trip -%}
+
+{%- comment -%} The country Location already names, so it isn't repeated. {%- endcomment -%}
+{%- assign tp_covered = "" -%}
+{%- if tp_location != "" and trip_multi_location == "" -%}
+  {%- include canon-country.html raw=tp_location -%}
+  {%- assign tp_covered = canon_country -%}
+{%- endif -%}
+
+{%- assign tp_parts = "" | split: "" -%}
+{%- if tp_location != "" -%}
+  {%- assign tp_parts = tp_parts | push: tp_location -%}
+{%- endif -%}
+{%- for tp_c in trip_countries -%}
+  {%- if tp_c == tp_covered -%}{%- continue -%}{%- endif -%}
+  {%- comment -%} An old "A & B" Location already spells its countries out. {%- endcomment -%}
+  {%- if trip_multi_location != "" and tp_location contains tp_c -%}{%- continue -%}{%- endif -%}
+  {%- assign tp_parts = tp_parts | push: tp_c -%}
+{%- endfor -%}
+
+{%- comment -%}
+  A bare "&", not "&amp;": the search index puts this in JSON and its page
+  escapes it on the way out, and an "&" with a space after it is valid HTML.
+{%- endcomment -%}
+{%- capture trip_place -%}
+  {%- for tp_p in tp_parts -%}
+    {%- if forloop.index > 1 -%}{%- if forloop.last %} & {% else %}, {% endif -%}{%- endif -%}
+    {{- tp_p -}}
+  {%- endfor -%}
+{%- endcapture -%}

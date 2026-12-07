@@ -79,7 +79,7 @@ layout: single
         <div class="year-trip-body">
           <h3>{{ t.title }}</h3>
           <p class="year-trip-meta">
-            {{ t.location }} &middot; {{ t.start_date | date: "%b %-d" }} – {{ t.end_date | date: "%b %-d" }} &middot;
+            {% include trip-place.html trip=t %}{{ trip_place }} &middot; {{ t.start_date | date: "%b %-d" }} – {{ t.end_date | date: "%b %-d" }} &middot;
             {{ trip_year_posts | size }} post{% if trip_year_posts.size != 1 %}s{% endif %}
           </p>
         </div>

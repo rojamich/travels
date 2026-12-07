@@ -402,7 +402,7 @@ classes: wide
       <div class="trip-card-body">
         <h3>{{ trip.title }}</h3>
         <p class="trip-card-meta">
-          {{ trip.location }} &middot;
+          {% include trip-place.html trip=trip %}{{ trip_place }} &middot;
           {{ trip.start_date | date: "%b %Y" }}
         </p>
         <p>{{ trip.description }}</p>

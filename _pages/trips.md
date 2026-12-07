@@ -33,7 +33,7 @@ classes: wide
         <a href="{{ trip.url | relative_url }}">{{ trip.title }}</a>
       </h2>
       <p class="trip-card-meta">
-        {{ trip.location }} &middot;
+        {% include trip-place.html trip=trip %}{{ trip_place }} &middot;
         {{ trip.start_date | date: "%B %-d, %Y" }} &mdash;
         {{ trip.end_date | date: "%B %-d, %Y" }}
       </p>

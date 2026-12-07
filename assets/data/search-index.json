@@ -47,7 +47,8 @@ sitemap: false
     "url": {{ t.url | relative_url | jsonify }},
     "date": {{ t.start_date | date: "%Y-%m-%d" | jsonify }},
     "trip": {{ t.title | jsonify }},
-    "location": {{ t.location | default: "" | jsonify }},
+    {%- include trip-place.html trip=t %}
+    "location": {{ trip_place | jsonify }},
     "tags": {{ t.tags | join: " " | default: "" | jsonify }},
     "excerpt": {{ t.description | default: "" | jsonify }},
     "body": {{ t.description | default: "" | jsonify }}
