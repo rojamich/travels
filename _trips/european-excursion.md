@@ -11,7 +11,7 @@ cover_focal_x: 50
 cover_focal_y: 0
 start_date: 2022-02-06
 end_date: 2022-03-18
-location: United Kingdom, Belgium, France, Italy, Germany, Netherlands, Vatican City
+location: United Kingdom
 lat: 51.507351
 lng: -0.127758
 countries:

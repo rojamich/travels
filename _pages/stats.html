@@ -781,7 +781,7 @@ classes: wide
     <a href="{{ t.url | relative_url }}" class="stats-trip-row">
       <span class="stats-trip-name">{{ t.title }}</span>
       <span class="stats-trip-meta">
-        {{ t.location }} &middot;
+        {% include trip-place.html trip=t %}{{ trip_place }} &middot;
         {% if t.collection_trip == true and trip_days > 0 %}{{ t.start_date | date: "%Y" }}–{{ t.end_date | date: "%Y" }} &middot;
         {% elsif trip_days > 0 %}{{ trip_days }} days &middot; {% endif %}
         {{ trip_post_count }} post{% if trip_post_count != 1 %}s{% endif %}

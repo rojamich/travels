@@ -12,7 +12,7 @@ layout: single
 
 <!-- Header strip with location + dates -->
 <p style="color:#888; font-size:0.95em;">
-  {{ page.location }} &middot;
+  {% include trip-place.html trip=page %}{{ trip_place }} &middot;
   {{ page.start_date | date: "%B %-d, %Y" }} &mdash;
   {{ page.end_date | date: "%B %-d, %Y" }}
 </p>

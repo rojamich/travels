@@ -573,7 +573,7 @@ collections:
       - { label: "Location (region/country)",
           name: "location",
           widget: "string",
-          hint: "e.g. 'Iceland', 'Tokyo, Japan'. Shown on the card and used by the 'sort by location' option." }
+          hint: "The trip's MAIN country — e.g. 'Iceland', or 'Tokyo, Japan'. One country only: if the trip visited more, add the others under 'Additional countries' below. They're shown right after this on the trip card and page ('Argentina, Uruguay & Canada') and all of them count on Stats. Typing several here ('Argentina, Uruguay') counts only the last one." }
 
       - { label: "Map pin — Latitude",
           name: "lat",

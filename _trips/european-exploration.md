@@ -11,7 +11,7 @@ cover_focal_x: 50
 cover_focal_y: 28
 start_date: 2023-07-16
 end_date: 2023-08-13
-location: Germany, Greece, Croatia, Italy, Switzerland, United Kingdom
+location: Germany
 lat: 50.22715
 lng: 8.61606
 countries:
@@ -27,6 +27,9 @@ countries:
   - name: Switzerland
     lat: 45.9833
     lng: 8.9667
+  - name: United Kingdom
+    lat: 51.5074
+    lng: -0.1278
 tags:
   - Europe
   - City
