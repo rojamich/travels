@@ -32,7 +32,7 @@ toc: false
 ---
 It is CHILLY here and we are fully soaking that up as long as we possibly can. Its supposed to be warmer in Seville, Spain and Morocco!
 
-
+{% table_block %7B%22title%22%3A%22%22%2C%22rows%22%3A%22%7C%20Location%20%7C%20Month%20%7C%20Avg%20High%20(%C2%B0C%20%2F%20%C2%B0F)%20%7C%20Avg%20Low%20(%C2%B0C%20%2F%20%C2%B0F)%20%5Cn%7C%20**Granada%2C%20Spain**%20%7C%20December%20(Now)%20%7C%2013%C2%B0C%20%2F%2055%C2%B0F%20%7C%203%C2%B0C%20%2F%2037%C2%B0F%5Cn%7C%20**Seville%2C%20Spain**%20%7C%20January%20(Next%20Month)%20%7C%2016%C2%B0C%20%2F%2061%C2%B0F%20%7C%206%C2%B0C%20%2F%2043%C2%B0F%20%5Cn%7C%20**Marrakech%2C%20Morocco**%20%7C%20February%20%7C%2021%C2%B0C%20%2F%2070%C2%B0F%20%7C%208%C2%B0C%20%2F%2046%C2%B0F%20%22%2C%22note%22%3A%22%22%7D %}
 
 \| Location | Month | Avg High (°C / °F) | Avg Low (°C / °F) | Overall Vibe |
 
