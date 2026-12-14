@@ -1233,6 +1233,116 @@ a {
 }
 
 // -----------------------------------------------------------------------------
+// POST TABLES — rendered by the table_block Liquid tag (_plugins/table_block.rb),
+// which the "📊 Table" button in the editor inserts.
+//
+// The whole thing is one card, like the trip and post cards elsewhere: white,
+// rounded, a soft navy shadow. The title sits inside it in the serif headings
+// font with a sea-glass bar, the column headings are a navy band, rows
+// alternate with the page's sand, and the first column is bold navy because
+// it names the row ("Madrid", "Steps"). Numbers line up on the right.
+// On a phone a wide table slides sideways inside the card instead of
+// squeezing every column or widening the page.
+// -----------------------------------------------------------------------------
+.page__content .post-table {
+  display: block;           // the theme lays figures out as a flex row
+  margin: 1.8em 0;
+  max-width: 100%;
+  background: #fff;
+  border: 1px solid $border-color;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba($navy-deep, 0.10);
+  overflow: hidden;         // keeps the navy band inside the rounded corners
+}
+
+.page__content .post-table-title {
+  display: block;
+  margin: 0;
+  padding: 0.85em 1.1em 0.75em;
+  border-left: 4px solid $seaglass;
+  font-family: $serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.05em;
+  color: $navy-deep;
+  text-align: left;
+  background: linear-gradient(135deg, #fbf7ef 0%, #f2f6f4 100%);
+}
+
+.post-table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+
+  &:focus-visible { outline: 2px solid $seaglass; outline-offset: -2px; }
+}
+
+.page__content .post-table table {
+  display: table;           // the theme makes tables display:block; undo that
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  font-size: 0.85em;
+  line-height: 1.4;
+  overflow: visible;
+
+  thead { border-bottom: 0; }   // the theme draws a tan rule under headings
+
+  th, td {
+    padding: 0.7em 1.1em;
+    border: 0;
+    border-bottom: 1px solid rgba($sand-warm, 0.7);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  // Short values never break in half ("13°C / 55°F", "Día 3"); longer text
+  // may wrap, which is what lets a wide table fit a laptop screen. The
+  // plugin marks the short cells (nw) and the columns with sentences in them
+  // (long), which keep a readable width instead of becoming a thin strip.
+  .nw, .num { white-space: nowrap; }
+  .long { min-width: 10em; }
+
+  thead th {
+    background: $navy-deep;
+    color: $sand-light;
+    border-bottom: 0;
+    font-weight: 600;
+    font-size: 0.8em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  tbody th { font-weight: 700; color: $navy-deep; }
+  tbody td { color: $ink; }
+  tbody tr:nth-child(even) { background: $sand-light; }
+  tbody tr { transition: background 0.15s ease; }
+  tbody tr:hover { background: rgba($seaglass, 0.14); }
+  tbody tr:last-child th,
+  tbody tr:last-child td { border-bottom: 0; }
+
+  .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (max-width: 600px) {
+    font-size: 0.8em;
+    th, td { padding: 0.6em 0.75em; }
+  }
+}
+
+.page__content .post-table-note {
+  margin: 0;
+  padding: 0.6em 1.1em;
+  border-top: 1px solid rgba($sand-warm, 0.7);
+  background: #fbf7ef;
+  color: $muted;
+  font-size: 0.78em;
+  font-style: italic;
+}
+
+// -----------------------------------------------------------------------------
 // INLINE GALLERY — rendered by the {% gallery_block ... %} Liquid tag,
 // which the Decap "Photo Gallery" editor component inserts into post body.
 // -----------------------------------------------------------------------------

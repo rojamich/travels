@@ -2664,6 +2664,557 @@
       }
     });
 
+    // ----- "📊 Table" -----
+    // Paired with _plugins/table_block.rb, which turns the block into the
+    // table on the page.
+    //
+    // She gets a grid of boxes, like a spreadsheet. The top row is the
+    // headings; Enter moves down a row (adding one at the bottom); + Row and
+    // + Column add more, and the little ✕ buttons take them away. Pasting a
+    // whole table into a box fills the grid from there: cells copied from
+    // Google Sheets, Excel or Numbers, a table copied off a web page, or a
+    // markdown table from ChatGPT.
+    //
+    // The grid is its own widget, "table-grid", used as the Table field of
+    // the editor component. It saves the cells as the JSON text of an array
+    // of rows — every box, blank ones included, so a row she has just added
+    // doesn't vanish before she types in it. The plugin drops empty rows and
+    // columns on the page. A block written before the grid existed holds
+    // plain text (| or tab between cells) and opens in the grid just the same.
+    //
+    // Pasting a table straight into the body text used to leave rows of |
+    // characters on the page. The paste watcher at the end of this section
+    // catches that and puts the pasted cells into a new Table block instead.
+    (function () {
+      var DIVIDER_CELL = /^:?-{2,}:?$/;
+      var NUMERIC_CELL = /^[~≈+\-−]?\d[\d.,]*\s?[^\s\d]{0,5}$/;
+      var ROW_LINE = /^[ \t]{0,3}\\?\|.*\|[ \t]*$/;
+
+      // ---------- reading a table from whatever was pasted ----------
+
+      function unescapeMd(s) {
+        return s.replace(/\\([\\`*_{}\[\]()#+\-.!|<>~])/g, "$1");
+      }
+
+      // "| a | b |" -> ["a", "b"]. A \| inside a cell is a literal pipe; a \|
+      // at the very start is how the rich-text editor saves a leading pipe.
+      // Same rules as split_pipes in the plugin.
+      function splitPipes(line) {
+        var s = line.trim();
+        if (s.slice(0, 2) === "\\|") s = s.slice(2);
+        else if (s.charAt(0) === "|") s = s.slice(1);
+        if (s.charAt(s.length - 1) === "|" && s.charAt(s.length - 2) !== "\\") s = s.slice(0, -1);
+        var cells = [], cur = "";
+        for (var i = 0; i < s.length; i++) {
+          var ch = s.charAt(i);
+          if (ch === "\\" && i + 1 < s.length) { cur += ch + s.charAt(i + 1); i++; continue; }
+          if (ch === "|") { cells.push(cur); cur = ""; continue; }
+          cur += ch;
+        }
+        cells.push(cur);
+        return cells.map(unescapeMd);
+      }
+
+      // One row per line. Tabs win if any line has one (a spreadsheet);
+      // otherwise cells are split on |. Never on commas: "12,400" is one cell.
+      function parseText(text) {
+        var lines = String(text || "").replace(/\r/g, "").split("\n");
+        var tabbed = lines.some(function (l) { return l.indexOf("\t") !== -1; });
+        return lines.map(function (l) { return tabbed ? l.split("\t") : splitPipes(l); });
+      }
+
+      function parseHtmlTable(html) {
+        try {
+          var doc = new DOMParser().parseFromString(html, "text/html");
+          var table = doc.querySelector("table");
+          if (!table) return null;
+          return Array.prototype.map.call(table.querySelectorAll("tr"), function (tr) {
+            return Array.prototype.map.call(tr.querySelectorAll("th,td"), function (td) {
+              return td.textContent;
+            });
+          });
+        } catch (e) { return null; }
+      }
+
+      // Tidy cells, drop markdown divider rows and empty rows, pad to one
+      // width. **bold** loses its stars: the first column is bold anyway,
+      // and the stars would only clutter the boxes.
+      function tidy(rows) {
+        rows = (rows || []).map(function (r) {
+          return (r || []).map(function (c) {
+            return String(c == null ? "" : c).replace(/\s+/g, " ").trim()
+              .replace(/^\*\*(.*)\*\*$/, "$1").replace(/^__(.*)__$/, "$1");
+          });
+        }).filter(function (r) {
+          return r.some(function (c) { return c !== ""; }) &&
+            !r.every(function (c) { return c === "" || DIVIDER_CELL.test(c); });
+        });
+        return pad(rows);
+      }
+
+      function pad(rows) {
+        var width = rows.reduce(function (m, r) { return Math.max(m, r.length); }, 1);
+        return rows.map(function (r) {
+          r = r.slice();
+          while (r.length < width) r.push("");
+          return r;
+        });
+      }
+
+      function width(rows) { return rows.length ? rows[0].length : 0; }
+
+      // What was pasted, as rows — or null if it isn't a table. `strict` is
+      // for the body text, where ordinary writing must never be mistaken for
+      // a table: two rows and two columns at least, and lines with pipes only
+      // count with a markdown divider row or every row the same width (the
+      // plugin's table? test). Pasting into a grid box is looser: any copied
+      // cells or several lines fill the grid from that box.
+      function tableFromClipboard(dt, strict) {
+        if (!dt) return null;
+        var html = dt.getData("text/html");
+        if (html && /<table[\s>]/i.test(html)) {
+          var fromHtml = parseHtmlTable(html);
+          if (fromHtml) {
+            fromHtml = tidy(fromHtml);
+            if (fromHtml.length >= 2 && width(fromHtml) >= 2) return fromHtml;
+            if (!strict && (fromHtml.length > 1 || width(fromHtml) > 1)) return fromHtml;
+          }
+        }
+        var text = (dt.getData("text/plain") || "").replace(/\r/g, "").replace(/\n+$/, "");
+        if (!text) return null;
+        var lines = text.split("\n").filter(function (l) { return l.trim() !== ""; });
+        var tabbed = /\t/.test(text);
+        var piped = lines.filter(function (l) { return ROW_LINE.test(l); });
+
+        if (strict) {
+          if (tabbed) {
+            var tabLines = lines.filter(function (l) { return l.indexOf("\t") !== -1; });
+            var w = tabLines.map(function (l) { return l.split("\t").length; });
+            if (tabLines.length < 2 || tabLines.length !== lines.length) return null;
+            if (w.some(function (n) { return n !== w[0]; })) return null;
+          } else {
+            if (piped.length < 2 || piped.length !== lines.length) return null;
+            var split = piped.map(splitPipes);
+            var divider = split.some(function (r) {
+              return r.every(function (c) { return DIVIDER_CELL.test(c.trim()); });
+            });
+            var same = split.every(function (r) { return r.length === split[0].length; });
+            if (!divider && !(same && split[0].length >= 2)) return null;
+          }
+        } else if (!tabbed && lines.length < 2 && piped.length === 0) {
+          return null;   // one ordinary line of text: let it paste into the box
+        }
+
+        var rows = tidy(parseText(lines.join("\n")));
+        if (!rows.length) return null;
+        if (strict && (rows.length < 2 || width(rows) < 2)) return null;
+        if (rows.length === 1 && width(rows) === 1) return null;
+        return rows;
+      }
+
+      // What the block holds -> rows for the grid. The grid's own JSON, an
+      // older block's plain text, or nothing yet.
+      function toGrid(value) {
+        if (value && typeof value.toJS === "function") value = value.toJS();
+        var rows = null;
+        if (Array.isArray(value)) {
+          rows = value;
+        } else {
+          var text = String(value == null ? "" : value);
+          if (/^\s*\[/.test(text)) {
+            try { var parsed = JSON.parse(text); if (Array.isArray(parsed)) rows = parsed; } catch (e) {}
+          }
+          if (!rows && text.trim()) rows = tidy(parseText(text));
+        }
+        if (!rows || !rows.length) return blankGrid();
+        rows = pad(rows.map(function (r) {
+          return (Array.isArray(r) ? r : [r]).map(function (c) { return String(c == null ? "" : c); });
+        }));
+        while (rows.length < 2) rows.push(rows[0].map(function () { return ""; }));
+        return rows;
+      }
+
+      function blankGrid() { return [["", "", ""], ["", "", ""], ["", "", ""]]; }
+
+      function isBlank(rows) {
+        return rows.every(function (r) { return r.every(function (c) { return c.trim() === ""; }); });
+      }
+
+      // ---------- the grid ----------
+
+      function addStyles() {
+        if (document.getElementById("table-grid-styles")) return;
+        var css =
+          ".tg{font:14px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;color:#1A2B33;}" +
+          ".tg-tip{font-size:12.5px;color:#4a5c63;background:#FAF7F2;border:1px solid #E8DCC4;border-radius:6px;padding:7px 10px;margin-bottom:8px;}" +
+          ".tg-scroll{overflow-x:auto;padding-bottom:2px;}" +
+          ".tg-table{width:100%;border-collapse:separate;border-spacing:0;}" +
+          ".tg-table td{padding:0;border:0;vertical-align:middle;}" +
+          ".tg-table input{box-sizing:border-box;width:100%;min-width:7.5em;margin:0;padding:7px 9px;" +
+            "border:1px solid #d9cfbd;border-radius:0;font:inherit;color:#1A2B33;background:#fff;outline:none;}" +
+          ".tg-table input:focus{border-color:#7FB3A2;box-shadow:inset 0 0 0 2px #7FB3A2;position:relative;z-index:1;}" +
+          ".tg-table tr.tg-head input{background:#1F4858;color:#FAF7F2;font-weight:600;border-color:#1F4858;}" +
+          ".tg-table tr.tg-head input::placeholder{color:#9db3bb;font-weight:400;}" +
+          ".tg-table tr.tg-body:nth-child(odd) input{background:#FAF7F2;}" +
+          ".tg-table tr.tg-body td.tg-c0 input{font-weight:600;color:#1F4858;}" +
+          ".tg-x{display:inline-block;border:0;background:none;color:#a89c88;cursor:pointer;font-size:12px;line-height:1;padding:4px 6px;border-radius:4px;}" +
+          ".tg-x:hover{background:#f6e3df;color:#b3412e;}" +
+          ".tg-colx{text-align:center;height:20px;}" +
+          ".tg-rowx{width:1%;white-space:nowrap;}" +
+          ".tg-actions{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;}" +
+          ".tg-actions button{border:1px solid #d9cfbd;background:#fff;color:#1F4858;border-radius:6px;padding:5px 12px;font:600 13px system-ui,sans-serif;cursor:pointer;}" +
+          ".tg-actions button:hover{background:#EFE6D6;}";
+        var el = document.createElement("style");
+        el.id = "table-grid-styles";
+        el.textContent = css;
+        document.head.appendChild(el);
+      }
+
+      // A table pasted into the body text waits here for the Table block the
+      // paste watcher is about to add. Anything older than a few seconds is
+      // stale: the block never arrived, and a later empty grid must not
+      // pick it up out of nowhere.
+      var pendingPaste = null;
+      function takePendingPaste() {
+        var p = pendingPaste;
+        pendingPaste = null;
+        return (p && Date.now() - p.at < 8000) ? p.rows : null;
+      }
+
+      var TableGridControl = createClass({
+        componentDidMount: function () {
+          addStyles();
+          this.grid = toGrid(this.props.value);
+          if (isBlank(this.grid)) {
+            var pasted = takePendingPaste();
+            if (pasted) { this.grid = toGrid(pasted); this.emit(); }
+          }
+          this.draw();
+        },
+
+        // Decap hands back what we sent. Only redraw for a value that came
+        // from somewhere else — redrawing while she types would steal focus.
+        componentDidUpdate: function () {
+          var v = this.props.value;
+          if (typeof v === "string" && v === this.sent) return;
+          var incoming = toGrid(v);
+          if (JSON.stringify(incoming) === JSON.stringify(this.grid)) return;
+          this.grid = incoming;
+          this.draw();
+        },
+
+        emit: function () {
+          this.sent = JSON.stringify(this.grid);
+          this.props.onChange(this.sent);
+        },
+
+        // Pasted cells land from the box she pasted into, growing the grid
+        // as needed. Into the top-left box (or an empty grid) they replace
+        // the whole table, which is what pasting a complete table means.
+        pasteAt: function (r, c, rows) {
+          if ((r === 0 && c === 0) || isBlank(this.grid)) {
+            this.grid = toGrid(rows);
+          } else {
+            var g = this.grid;
+            var needW = Math.max(width(g), c + width(rows));
+            var needH = Math.max(g.length, r + rows.length);
+            while (g.length < needH) g.push([]);
+            g = pad(g.map(function (row) { while (row.length < needW) row.push(""); return row; }));
+            rows.forEach(function (row, i) {
+              row.forEach(function (cell, j) { g[r + i][c + j] = cell; });
+            });
+            this.grid = g;
+          }
+          this.emit();
+          this.draw(r, c);
+        },
+
+        addRow: function (focusCol) {
+          this.grid.push(this.grid[0].map(function () { return ""; }));
+          this.emit();
+          this.draw(this.grid.length - 1, focusCol || 0);
+        },
+
+        addColumn: function () {
+          this.grid.forEach(function (row) { row.push(""); });
+          this.emit();
+          this.draw(0, width(this.grid) - 1);
+        },
+
+        deleteRow: function (r) {
+          if (this.grid.length <= 2) return;
+          var filled = this.grid[r].some(function (c) { return c.trim() !== ""; });
+          if (filled && !window.confirm("Delete this row?")) return;
+          this.grid.splice(r, 1);
+          this.emit();
+          this.draw();
+        },
+
+        deleteColumn: function (c) {
+          if (width(this.grid) <= 1) return;
+          var filled = this.grid.some(function (row) { return row[c].trim() !== ""; });
+          if (filled && !window.confirm("Delete this column?")) return;
+          this.grid.forEach(function (row) { row.splice(c, 1); });
+          this.emit();
+          this.draw();
+        },
+
+        draw: function (focusRow, focusCol) {
+          var self = this, root = this.root;
+          if (!root) return;
+          var g = this.grid, w = width(g);
+          root.innerHTML = "";
+
+          var wrap = document.createElement("div");
+          wrap.className = "tg";
+          var tip = document.createElement("div");
+          tip.className = "tg-tip";
+          tip.textContent = "Type in the boxes — the dark top row is the headings. " +
+            "Or copy a table from a website, ChatGPT, Google Sheets or Excel and " +
+            "paste it into the top-left box: it fills in the whole grid.";
+          wrap.appendChild(tip);
+
+          var scroll = document.createElement("div");
+          scroll.className = "tg-scroll";
+          var table = document.createElement("table");
+          table.className = "tg-table";
+
+          // The ✕ above each column
+          var bar = document.createElement("tr");
+          for (var c0 = 0; c0 < w; c0++) {
+            var td0 = document.createElement("td");
+            td0.className = "tg-colx";
+            if (w > 1) td0.appendChild(xButton("Delete this column", self.deleteColumn.bind(self, c0)));
+            bar.appendChild(td0);
+          }
+          bar.appendChild(document.createElement("td"));
+          table.appendChild(bar);
+
+          g.forEach(function (row, r) {
+            var tr = document.createElement("tr");
+            tr.className = r === 0 ? "tg-head" : "tg-body";
+            row.forEach(function (cell, c) {
+              var td = document.createElement("td");
+              td.className = "tg-c" + c;
+              var input = document.createElement("input");
+              input.type = "text";
+              input.value = cell;
+              input.setAttribute("data-r", r);
+              input.setAttribute("data-c", c);
+              input.setAttribute("aria-label", r === 0 ? "Heading " + (c + 1) : "Row " + r + ", column " + (c + 1));
+              if (r === 0) input.placeholder = "Heading";
+              input.addEventListener("input", function () {
+                self.grid[r][c] = input.value;
+                self.emit();
+              });
+              input.addEventListener("keydown", function (e) {
+                e.stopPropagation();   // keep Enter etc. away from the body editor
+                if (e.key !== "Enter") return;
+                e.preventDefault();
+                if (r + 1 < self.grid.length) focusCell(table, r + 1, c);
+                else self.addRow(c);
+              });
+              input.addEventListener("paste", function (e) {
+                var rows = tableFromClipboard(e.clipboardData, false);
+                if (!rows) return;   // plain words: paste them into this box
+                e.preventDefault();
+                e.stopPropagation();
+                self.pasteAt(r, c, rows);
+              });
+              td.appendChild(input);
+              tr.appendChild(td);
+            });
+            var tdx = document.createElement("td");
+            tdx.className = "tg-rowx";
+            if (r > 0 && g.length > 2) tdx.appendChild(xButton("Delete this row", self.deleteRow.bind(self, r)));
+            tr.appendChild(tdx);
+            table.appendChild(tr);
+          });
+          scroll.appendChild(table);
+          wrap.appendChild(scroll);
+
+          var actions = document.createElement("div");
+          actions.className = "tg-actions";
+          actions.appendChild(button("+ Row", function () { self.addRow(0); }));
+          actions.appendChild(button("+ Column", function () { self.addColumn(); }));
+          wrap.appendChild(actions);
+
+          root.appendChild(wrap);
+          if (focusRow != null) focusCell(table, focusRow, focusCol || 0);
+        },
+
+        render: function () {
+          var self = this;
+          // An empty box React never touches again; draw() fills it by hand.
+          return h("div", { ref: function (el) { self.root = el; } });
+        }
+      });
+
+      function focusCell(table, r, c) {
+        var input = table.querySelector('input[data-r="' + r + '"][data-c="' + c + '"]');
+        if (input) { input.focus(); input.select(); }
+      }
+
+      function xButton(title, onClick) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "tg-x";
+        b.textContent = "✕";
+        b.title = title;
+        b.tabIndex = -1;   // Tab goes box to box, not via the ✕s
+        b.addEventListener("click", function (e) { e.preventDefault(); onClick(); });
+        return b;
+      }
+
+      function button(label, onClick) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = label;
+        b.addEventListener("click", function (e) { e.preventDefault(); onClick(); });
+        return b;
+      }
+
+      CMS.registerWidget("table-grid", TableGridControl);
+
+      // ---------- the editor component ----------
+
+      function esc(s) {
+        return String(s == null ? "" : s)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+
+      // Empty rows and columns dropped, as the plugin does on the page.
+      function forPage(value) {
+        var rows = toGrid(value).filter(function (r) {
+          return r.some(function (c) { return c.trim() !== ""; });
+        });
+        if (!rows.length) return [];
+        var keep = rows[0].map(function (_, i) { return i; }).filter(function (i) {
+          return rows.some(function (r) { return r[i].trim() !== ""; });
+        });
+        return rows.map(function (r) { return keep.map(function (i) { return r[i].trim(); }); });
+      }
+
+      CMS.registerEditorComponent({
+        id: "table",
+        label: "📊 Table",
+        fields: [
+          {
+            name: "title",
+            label: "Title",
+            widget: "string",
+            required: false,
+            hint: "Shown above the table, e.g. 'How the weather changes' or 'The trip in numbers'."
+          },
+          {
+            name: "rows",
+            label: "Table",
+            widget: "table-grid"
+          },
+          {
+            name: "note",
+            label: "Note under the table",
+            widget: "string",
+            required: false,
+            hint: "Small print below the table, e.g. 'Average temperatures, from the weather app.'"
+          }
+        ],
+        pattern: /\{%\s*table_block\s+(\S+)\s*%\}/,
+        fromBlock: function (match) {
+          try { return JSON.parse(decodeURIComponent(match[1])); }
+          catch (e) { return { title: "", rows: "", note: "" }; }
+        },
+        toBlock: function (data) {
+          return "{% table_block " + encodeURIComponent(JSON.stringify(data || {})) + " %}";
+        },
+        toPreview: function (data) {
+          var rows = forPage(data && data.rows);
+          var title = data && data.title ? String(data.title).trim() : "";
+          var note = data && data.note ? String(data.note).trim() : "";
+          if (!rows.length) {
+            return '<div style="border:1px dashed #aaa;padding:0.8em;border-radius:8px;color:#999;">📊 Table (empty so far)</div>';
+          }
+          var head = rows[0], body = rows.slice(1);
+          var numeric = head.map(function (_, i) {
+            if (i === 0) return false;   // row names stay left, as on the page
+            var cells = body.map(function (r) { return r[i]; }).filter(Boolean);
+            return cells.length > 0 && cells.every(function (c) { return NUMERIC_CELL.test(c); });
+          });
+          function align(i) { return numeric[i] ? "text-align:right;" : "text-align:left;"; }
+          var pad = "padding:0.55em 0.9em;";
+          var html =
+            '<div style="margin:1.4em 0;border:1px solid #E8DCC4;border-radius:12px;overflow:hidden;background:#fff;' +
+              'box-shadow:0 4px 14px rgba(31,72,88,0.10);">' +
+            (title ? '<div style="padding:0.7em 1em;border-left:4px solid #7FB3A2;background:#fbf7ef;' +
+                     'font:700 1em Georgia,serif;color:#1F4858;">' + esc(title) + "</div>" : "") +
+            '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:0.85em;margin:0;">' +
+            "<tr>" + head.map(function (c, i) {
+              return '<th style="' + pad + align(i) + 'background:#1F4858;color:#FAF7F2;font-size:0.8em;' +
+                     'letter-spacing:0.06em;text-transform:uppercase;font-weight:600;border:0;">' + esc(c) + "</th>";
+            }).join("") + "</tr>" +
+            body.map(function (r, n) {
+              return '<tr style="background:' + (n % 2 ? "#FAF7F2" : "#fff") + ';">' + r.map(function (c, i) {
+                return '<td style="' + pad + align(i) + 'border:0;border-bottom:1px solid #efe6d6;' +
+                       (i === 0 ? "font-weight:700;color:#1F4858;" : "color:#1A2B33;") + '">' + esc(c) + "</td>";
+              }).join("") + "</tr>";
+            }).join("") +
+            "</table></div>" +
+            (note ? '<div style="padding:0.5em 1em;border-top:1px solid #efe6d6;background:#fbf7ef;color:#6B7E85;' +
+                    'font-size:0.78em;font-style:italic;">' + esc(note) + "</div>" : "") +
+            "</div>";
+          return html;
+        }
+      });
+
+      // ---------- a table pasted straight into the body text ----------
+      // The rich-text editor has no tables: it would keep the words and lose
+      // the grid, or keep the |s and show them. So when what she pastes there
+      // is plainly a table, this adds a Table block at the cursor instead,
+      // through the editor's own + menu, and the new grid picks up the cells.
+      // If the menu can't be found (Markdown mode has none) the paste goes
+      // ahead untouched, and the plugin still tidies a pasted markdown table
+      // on the page.
+      document.addEventListener("paste", function (e) {
+        var t = e.target;
+        if (!t || t.nodeType !== 1) t = t && t.parentElement;
+        if (!t || !t.closest) return;
+        if (t.tagName === "INPUT" || t.tagName === "TEXTAREA") return;
+        var editable = t.closest('[data-slate-editor="true"]');
+        if (!editable) return;
+        var rows = tableFromClipboard(e.clipboardData, true);
+        if (!rows) return;
+
+        var plus = findAddComponentButton(editable);
+        if (!plus) return;
+        e.preventDefault();
+        e.stopPropagation();
+        pendingPaste = { rows: rows, at: Date.now() };
+        plus.click();
+        clickTableItem(0);
+      }, true);
+
+      // The + ("Add Component") button of the toolbar that belongs to this
+      // editor: the nearest one walking up from the text.
+      function findAddComponentButton(editable) {
+        for (var el = editable.parentElement; el && el !== document.body; el = el.parentElement) {
+          var btn = el.querySelector('[title="Add Component"], [aria-label="Add Component"]');
+          if (btn) return btn.closest('[role="button"], button') || btn;
+        }
+        return null;
+      }
+
+      // The menu opens a moment after the click.
+      function clickTableItem(tries) {
+        var items = document.querySelectorAll('[role="menuitem"]');
+        for (var i = 0; i < items.length; i++) {
+          if (/📊\s*Table/.test(items[i].textContent)) { items[i].click(); return; }
+        }
+        if (tries < 20) setTimeout(function () { clickTableItem(tries + 1); }, 25);
+        else pendingPaste = null;
+      }
+    })();
+
     // ----- "📷 Photo Gallery" -----
     CMS.registerEditorComponent({
       id: "gallery",

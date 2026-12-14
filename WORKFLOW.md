@@ -423,14 +423,32 @@ This trip was unforgettable.[^1]
 
 ## Tables
 
-```
-| Day | Where | Highlight |
-|-----|-------|-----------|
-| 1   | Reykjavik | Coffee, walking |
-| 2   | Golden Circle | Geysir + Gullfoss |
-```
+**The easy way: paste it.** Copy a table from anywhere (a website,
+ChatGPT, Google Sheets, Excel, Numbers) and paste it into the post where you
+want it. The editor turns it into a **📊 Table** block with every cell
+filled in, and that is how it will look on the page.
 
-Renders as a clean little table on the page.
+**Making one from scratch:** click **+** in the Body toolbar and choose
+**📊 Table**. You get a grid of boxes, like a spreadsheet:
+
+- The dark top row is the **headings**. The first column is shown in bold,
+  because it names each row.
+- Type in a box, press **Tab** for the next box, **Enter** for the box
+  below. Enter on the last row adds a new row.
+- **+ Row** and **+ Column** add more; the little **✕** next to a row or
+  above a column removes it.
+- Pasting into the top-left box replaces the whole grid. Pasting into any
+  other box fills in from there, so you can paste a column of numbers too.
+- **Title** (optional) shows above the table, e.g. *How the weather changes*.
+  **Note** (optional) is small print below it, e.g. *Average temperatures*.
+
+Empty rows and columns are left out on the page, so a spare row does no
+harm. Numbers line up on the right, longer text wraps, and on a phone a wide
+table slides sideways inside its own box instead of squashing. To change a
+table later, just edit the grid. It stays a grid when you open the post again.
+
+(A markdown table typed by hand in Markdown mode works too, and comes out
+looking the same.)
 
 ## Embedding videos
 
