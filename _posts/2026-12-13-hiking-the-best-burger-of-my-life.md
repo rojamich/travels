@@ -45,3 +45,13 @@ It is CHILLY here and we are fully soaking that up as long as we possibly can. I
 \| \*\*Marrakech, Morocco\*\* | February | 21°C / 70°F | 8°C / 46°F | Warm and sunny days, cool desert nights |
 
 \| \*\*Casablanca, Morocco\*\* | February | 18°C / 64°F | 9°C / 48°F | Mild coastal breeze, comfortable days |
+
+
+
+I was able to get all my grading done! I got to Starbucks when they opened and secured my spot right next to the window so I could see the beautiful fall leaves as the sun came up!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797253445/wvzhtwpjrnyjdh9ibdqc.jpg "True joy is when they make my coffee perfectly and I've got my favorite playlist on 😍 Ps. I'm completely done with work for the term!")
+
+On a late night grocery run, we stumbled past ANOTHER parade! This time it was for the Feast of the Immaculate Conception.
+
+{% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutube.com%2Fshorts%2Fdb2fKgqYY74%3Ffeature%3Dshare%22%7D %}
