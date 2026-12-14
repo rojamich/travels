@@ -1234,35 +1234,46 @@ a {
 
 // -----------------------------------------------------------------------------
 // POST TABLES — rendered by the table_block Liquid tag (_plugins/table_block.rb),
-// which the "📊 Table" button in the editor inserts. Sand header, row lines
-// rather than a grid, numbers lined up on the right, the first column bold
-// because it names the row. On a phone a wide table slides sideways inside
-// its own box instead of squeezing every column or widening the page.
+// which the "📊 Table" button in the editor inserts.
+//
+// The whole thing is one card, like the trip and post cards elsewhere: white,
+// rounded, a soft navy shadow. The title sits inside it in the serif headings
+// font with a sea-glass bar, the column headings are a navy band, rows
+// alternate with the page's sand, and the first column is bold navy because
+// it names the row ("Madrid", "Steps"). Numbers line up on the right.
+// On a phone a wide table slides sideways inside the card instead of
+// squeezing every column or widening the page.
 // -----------------------------------------------------------------------------
 .page__content .post-table {
   display: block;           // the theme lays figures out as a flex row
-  margin: 1.6em 0;
+  margin: 1.8em 0;
   max-width: 100%;
+  background: #fff;
+  border: 1px solid $border-color;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba($navy-deep, 0.10);
+  overflow: hidden;         // keeps the navy band inside the rounded corners
 }
 
 .page__content .post-table-title {
   display: block;
-  margin: 0 0 0.5em;
-  font-weight: 600;
+  margin: 0;
+  padding: 0.85em 1.1em 0.75em;
+  border-left: 4px solid $seaglass;
+  font-family: $serif;
+  font-weight: 700;
   font-style: normal;
+  font-size: 1.05em;
   color: $navy-deep;
-  font-size: 1em;
   text-align: left;
+  background: linear-gradient(135deg, #fbf7ef 0%, #f2f6f4 100%);
 }
 
 .post-table-scroll {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
-  background: #fff;
-  border: 1px solid $border-color;
-  border-radius: 12px;
 
-  &:focus-visible { outline: 2px solid $seaglass; outline-offset: 2px; }
+  &:focus-visible { outline: 2px solid $seaglass; outline-offset: -2px; }
 }
 
 .page__content .post-table table {
@@ -1275,27 +1286,32 @@ a {
   line-height: 1.4;
   overflow: visible;
 
+  thead { border-bottom: 0; }   // the theme draws a tan rule under headings
+
   th, td {
-    padding: 0.6em 0.9em;
+    padding: 0.7em 1.1em;
     border: 0;
-    border-bottom: 1px solid $border-color;
+    border-bottom: 1px solid rgba($sand-warm, 0.7);
     text-align: left;
     vertical-align: top;
     white-space: nowrap;    // "14°C" or "Día 3" never breaks mid-value
   }
 
   thead th {
-    border-bottom: 1px solid darken($sand-warm, 8%);
-    background: $sand-medium;
-    color: $navy-deep;
-    font-weight: 700;
-    font-size: 0.85em;
-    letter-spacing: 0.03em;
+    background: $navy-deep;
+    color: $sand-light;
+    border-bottom: 0;
+    font-weight: 600;
+    font-size: 0.8em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
   }
 
-  tbody th { font-weight: 600; color: $ink; }
-  tbody tr:nth-child(even) { background: rgba($sand-light, 0.9); }
+  tbody th { font-weight: 700; color: $navy-deep; }
+  tbody td { color: $ink; }
+  tbody tr:nth-child(even) { background: $sand-light; }
+  tbody tr { transition: background 0.15s ease; }
+  tbody tr:hover { background: rgba($seaglass, 0.14); }
   tbody tr:last-child th,
   tbody tr:last-child td { border-bottom: 0; }
 
@@ -1306,14 +1322,18 @@ a {
 
   @media (max-width: 600px) {
     font-size: 0.8em;
-    th, td { padding: 0.5em 0.65em; }
+    th, td { padding: 0.6em 0.75em; }
   }
 }
 
 .page__content .post-table-note {
-  margin: 0.5em 0 0;
+  margin: 0;
+  padding: 0.6em 1.1em;
+  border-top: 1px solid rgba($sand-warm, 0.7);
+  background: #fbf7ef;
   color: $muted;
-  font-size: 0.8em;
+  font-size: 0.78em;
+  font-style: italic;
 }
 
 // -----------------------------------------------------------------------------
