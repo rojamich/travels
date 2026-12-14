@@ -55,3 +55,11 @@ I was able to get all my grading done! I got to Starbucks when they opened and s
 On a late night grocery run, we stumbled past ANOTHER parade! This time it was for the Feast of the Immaculate Conception.
 
 {% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutube.com%2Fshorts%2Fdb2fKgqYY74%3Ffeature%3Dshare%22%7D %}
+
+It was late and we were hungry but on the weekend evenings it can be hard to find food without a reservation! We gave a smash burger place a try (our first smash burgers)!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797250630/k64dsrsuqi8zhl1prpr2.jpg)
+
+HOLY flavor! It was AMAZING and I'm actually salivating thinking about the next time I can get this again. I got the picante flavor and it was really spicy and delicious! Mike got the classic cheeseburger and really enjoyed it too! With only a week left here in Granada, we will have to get that again before we go!
+
+We tried our hand at the public transportation this week as well — the buses are cash-only and the stop was near our gym for a straight-shot to the hike start! We walked over and hopped on right as the bus pulled up. Mike listened to his current Dungeon Crawler Carl book and I made myself queasy reading my kindle but I couldn't put down the When in Rome series by Sarah Adams!
