@@ -83,3 +83,11 @@ I didn't consider how it would be to try and get back up!
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797257087/fxcbb5s2gzz0sumye21i.jpg "Thankfully it was no challenge for 6-foot Michael so he gave me a hand 😂")
 
 It was pretty steep for awhile after that but the sun was out to warm us up! It was no surprise that a family had asked me if I was cold?
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257224%2Fokoeyeflyqttclhre4po.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257226%2Fzdf00vc8siiblgyulexe.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257225%2Fcufm8j0vji7cf3sd2en4.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+I was so grateful to get to bask in the sunshine🌞
+
+Winding down to the end of the trail, we came upon a few farms and one had a tiny horse (pony?)!!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257435%2Freudm7csb9i7j7yfu3rg.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257436%2Fenwjybcduwnqszqwse6q.jpg%22%7D%5D%2C%22caption%22%3A%22If%20you%20haven't%20seen%20parks%20and%20recreation%2C%20I%20need%20to%20you%20make%20that%20your%20homework%20for%20the%20week.%22%7D %}
