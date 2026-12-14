@@ -1,5 +1,5 @@
 ---
-title: Hiking & the Best Burger of My Life!
+title: Hiking & the Best Burger of My Life 🍔
 date: 2026-12-14
 categories:
   - our-spanish-home
