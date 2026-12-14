@@ -91,3 +91,21 @@ I was so grateful to get to bask in the sunshine🌞
 Winding down to the end of the trail, we came upon a few farms and one had a tiny horse (pony?)!!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257435%2Freudm7csb9i7j7yfu3rg.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257436%2Fenwjybcduwnqszqwse6q.jpg%22%7D%5D%2C%22caption%22%3A%22If%20you%20haven't%20seen%20parks%20and%20recreation%2C%20I%20need%20to%20you%20make%20that%20your%20homework%20for%20the%20week.%22%7D %}
+
+The bus wouldn't be back for another 45 minutes so we found a park near the station and enjoyed our books while we waited 📖☀️
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257553%2Fczcxjxvrwlt4afcz6vk8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257553%2Fx4j0qo5wn4hi6pdmiehk.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The bus ride back was an easy one and we were absorbed in our books again 💚
+
+Our workouts have still been really fun — even though its real cold in the mornings! I also ran around Alhambra the other morning which isn't something I'd ever thought I'd say!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257718%2Fsycl45w03dqiirnxobzj.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257714%2Fjpyid6booayukcizt0kq.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257715%2Fjyigrftfcckcm7vee95m.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257712%2Fpj5rs82il1ysg9pob0nu.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Oh! And we tried a new recipe this week!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797257790/zrza8ukqgbj9ge0xnaab.jpg)
+
+It's Ginger-soy Ground Pork Rice Bowls! It was actually good, we'll make some minor tweaks but its in the rotation now! Mike has been busy with our apps too! He updated the menu app so we can use it like a dating app and  "swipe right" on meals we want for the week and we can see what we both feel like eating that week 🍜🥪The other app is an adventure one where we determine which bucket list item should come next — it has rankings and is styled like the UP movie 🎈😍 I LOVE IT!
+
+With only one week left here we are preparing food-wise and making sure we've done everything we'd like to before moving on. I'm definitely going to try and read as much as possible before Winter term starts, too!
