@@ -423,14 +423,42 @@ This trip was unforgettable.[^1]
 
 ## Tables
 
+In the Body editor, click the **+** button in the toolbar and choose
+**📊 Table**. A small form opens:
+
+- **Title** (optional) — shown above the table, e.g. *How the weather changed*.
+- **Table** — one row per line, with a `|` between columns. The first line is
+  the column headings. The first column is shown in bold, because it names the
+  row.
+- **Note** (optional) — small print under the table, e.g. *Daily highs, °C*.
+
 ```
-| Day | Where | Highlight |
-|-----|-------|-----------|
-| 1   | Reykjavik | Coffee, walking |
-| 2   | Golden Circle | Geysir + Gullfoss |
+City | High | Low
+Madrid | 14°C | 3°C
+Sevilla | 19°C | 8°C
+Granada | 12°C | -1°C
 ```
 
-Renders as a clean little table on the page.
+Already have the numbers in Google Sheets, Excel or Numbers? Select the cells,
+copy, and paste them straight into the Table box — that works too.
+
+Numbers line up on the right automatically, and on a phone a wide table
+slides sideways instead of squashing. To change a table later, click it in
+the editor and the same form opens again.
+
+A wrap-up post might use one like this:
+
+```
+Stat | Total
+Steps | 412,380
+Kilometres walked | 298 km
+Flights | 4
+Countries | 3
+```
+
+(Typing a markdown table by hand still works in Markdown mode, but the rich
+text editor has no table support and can scramble one, so the 📊 Table
+button is the safer way.)
 
 ## Embedding videos
 

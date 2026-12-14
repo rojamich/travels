@@ -2664,6 +2664,110 @@
       }
     });
 
+    // ----- "📊 Table" -----
+    // Paired with _plugins/table_block.rb, which turns the block into the
+    // table on the page. She types one row per line with | between columns,
+    // or pastes cells straight from a spreadsheet (they arrive tab-separated).
+    // parseTableRows must follow the same rules as parse_rows in the plugin,
+    // or this preview and the real page will disagree.
+    (function () {
+      var DIVIDER_CELL = /^:?-{2,}:?$/;
+      var NUMERIC_CELL = /^[~≈+\-−]?\d[\d.,]*\s?[^\s\d]{0,5}$/;
+
+      function parseTableRows(text) {
+        var rows = String(text || "").split(/\r?\n/).map(function (line) {
+          if (!line.trim()) return null;
+          var tabbed = line.indexOf("\t") !== -1;
+          var cells = line.split(tabbed ? "\t" : "|").map(function (c) { return c.trim(); });
+          if (!tabbed) {
+            var t = line.trim();
+            if (t.charAt(0) === "|") cells.shift();
+            if (t.charAt(t.length - 1) === "|" && cells.length) cells.pop();
+          }
+          if (!cells.length) return null;
+          if (cells.every(function (c) { return DIVIDER_CELL.test(c); })) return null;
+          return cells;
+        }).filter(Boolean);
+        var width = rows.reduce(function (m, r) { return Math.max(m, r.length); }, 0);
+        return rows.map(function (r) {
+          while (r.length < width) r.push("");
+          return r;
+        });
+      }
+
+      function esc(s) {
+        return String(s == null ? "" : s)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+
+      CMS.registerEditorComponent({
+        id: "table",
+        label: "📊 Table",
+        fields: [
+          {
+            name: "title",
+            label: "Title (optional)",
+            widget: "string",
+            required: false,
+            hint: "Shown above the table. e.g. 'How the weather changed' or 'The trip in numbers'."
+          },
+          {
+            name: "rows",
+            label: "Table",
+            widget: "text",
+            hint: "One row per line, with a | between columns. The first line is the column headings. " +
+                  "Example:  City | High | Low   then   Madrid | 14°C | 3°C   on the next line. " +
+                  "Or copy the cells from Google Sheets, Excel or Numbers and paste them here — that works too."
+          },
+          {
+            name: "note",
+            label: "Note under the table (optional)",
+            widget: "string",
+            required: false,
+            hint: "Small print below the table. e.g. 'Daily averages from our weather app.'"
+          }
+        ],
+        pattern: /\{%\s*table_block\s+(\S+)\s*%\}/,
+        fromBlock: function (match) {
+          try { return JSON.parse(decodeURIComponent(match[1])); }
+          catch (e) { return { title: "", rows: "", note: "" }; }
+        },
+        toBlock: function (data) {
+          return "{% table_block " + encodeURIComponent(JSON.stringify(data || {})) + " %}";
+        },
+        toPreview: function (data) {
+          var rows = parseTableRows(data && data.rows);
+          var box = '<div style="border:1px dashed #aaa;padding:0.6em;background:#fafafa;border-radius:6px;overflow-x:auto;">';
+          var label = '<div style="font-size:0.85em;color:#555;margin-bottom:0.3em;">📊 ' +
+                      esc((data && data.title) || "Table") + "</div>";
+          if (!rows.length) {
+            return box + label + '<div style="color:#aaa;">(type the table rows)</div></div>';
+          }
+          var head = rows[0], body = rows.slice(1);
+          var numeric = head.map(function (_, i) {
+            var cells = body.map(function (r) { return r[i]; }).filter(Boolean);
+            return cells.length > 0 && cells.every(function (c) { return NUMERIC_CELL.test(c); });
+          });
+          var cell = "padding:4px 10px;border-bottom:1px solid #e2d8c6;";
+          function align(i) { return numeric[i] ? "text-align:right;" : "text-align:left;"; }
+          var html = '<table style="border-collapse:collapse;font-size:0.9em;"><tr>' +
+            head.map(function (c, i) {
+              return '<th style="' + cell + align(i) + 'background:#EFE6D6;color:#1F4858;">' + esc(c) + "</th>";
+            }).join("") + "</tr>" +
+            body.map(function (r) {
+              return "<tr>" + r.map(function (c, i) {
+                return '<td style="' + cell + align(i) + (i === 0 ? "font-weight:600;" : "") + '">' + esc(c) + "</td>";
+              }).join("") + "</tr>";
+            }).join("") + "</table>";
+          var note = data && data.note
+            ? '<div style="color:#666;font-size:0.85em;margin-top:0.3em;">' + esc(data.note) + "</div>"
+            : "";
+          return box + label + html + note + "</div>";
+        }
+      });
+    })();
+
     // ----- "📷 Photo Gallery" -----
     CMS.registerEditorComponent({
       id: "gallery",
