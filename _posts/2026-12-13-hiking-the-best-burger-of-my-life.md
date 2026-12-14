@@ -30,4 +30,18 @@ location:
 stay: day_trip
 toc: false
 ---
-draft
+It is CHILLY here and we are fully soaking that up as long as we possibly can. Its supposed to be warmer in Seville, Spain and Morocco!
+
+
+
+\| Location | Month | Avg High (°C / °F) | Avg Low (°C / °F) | Overall Vibe |
+
+\| :--- | :--- | :--- | :--- | :--- |
+
+\| \*\*Granada, Spain\*\* | December (Now) | 13°C / 55°F | 3°C / 37°F | Crisp sunny days, near-freezing nights |
+
+\| \*\*Seville, Spain\*\* | January (Next Month) | 16°C / 61°F | 6°C / 43°F | Mild afternoons, chilly evenings |
+
+\| \*\*Marrakech, Morocco\*\* | February | 21°C / 70°F | 8°C / 46°F | Warm and sunny days, cool desert nights |
+
+\| \*\*Casablanca, Morocco\*\* | February | 18°C / 64°F | 9°C / 48°F | Mild coastal breeze, comfortable days |
