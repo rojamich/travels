@@ -52,7 +52,7 @@ We tried our hand at the public transportation this week as well 🚍 — the bu
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797255862/j4du2xla7lgwrwsyonhn.jpg)
 
-The bus dropped us off a few blocks away from the trailhead and we started our hike through the Sierra Nevada. You may be thinking, why are there two Sierra Nevada's, like we did. Its because, 1) Sierra Nevada simply means "snowy mountain range" in Spanish and 2)  Spanish explorers brought the phrase to the Americas and used it for snow-covered peaks they saw there so there are more in South America too!
+The bus dropped us off a few blocks away from the trailhead and we started our hike through the Sierra Nevada. You may be thinking, why are there two Sierra Nevada's, like we did. Its because, 1) Sierra Nevada simply means "snowy mountain range" in Spanish and 2)  Spanish explorers brought the phrase to the Americas and used it for snow-covered peaks they saw there, so there are more in South America too!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2276%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256199%2Fw3lkeehxtpxjmbjcbpdt.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2256%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256197%2Fnlakuzqksc9l0kzacbui.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
