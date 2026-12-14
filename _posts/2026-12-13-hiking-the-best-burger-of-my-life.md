@@ -34,20 +34,6 @@ It is CHILLY here and we are fully soaking that up as long as we possibly can. I
 
 {% table_block %7B%22title%22%3A%22%22%2C%22rows%22%3A%22%7C%20Location%20%7C%20Month%20%7C%20Avg%20High%20(%C2%B0C%20%2F%20%C2%B0F)%20%7C%20Avg%20Low%20(%C2%B0C%20%2F%20%C2%B0F)%20%5Cn%7C%20**Granada%2C%20Spain**%20%7C%20December%20(Now)%20%7C%2013%C2%B0C%20%2F%2055%C2%B0F%20%7C%203%C2%B0C%20%2F%2037%C2%B0F%5Cn%7C%20**Seville%2C%20Spain**%20%7C%20January%20(Next%20Month)%20%7C%2016%C2%B0C%20%2F%2061%C2%B0F%20%7C%206%C2%B0C%20%2F%2043%C2%B0F%20%5Cn%7C%20**Marrakech%2C%20Morocco**%20%7C%20February%20%7C%2021%C2%B0C%20%2F%2070%C2%B0F%20%7C%208%C2%B0C%20%2F%2046%C2%B0F%20%22%2C%22note%22%3A%22%22%7D %}
 
-\| Location | Month | Avg High (°C / °F) | Avg Low (°C / °F) | Overall Vibe |
-
-\| :--- | :--- | :--- | :--- | :--- |
-
-\| \*\*Granada, Spain\*\* | December (Now) | 13°C / 55°F | 3°C / 37°F | Crisp sunny days, near-freezing nights |
-
-\| \*\*Seville, Spain\*\* | January (Next Month) | 16°C / 61°F | 6°C / 43°F | Mild afternoons, chilly evenings |
-
-\| \*\*Marrakech, Morocco\*\* | February | 21°C / 70°F | 8°C / 46°F | Warm and sunny days, cool desert nights |
-
-\| \*\*Casablanca, Morocco\*\* | February | 18°C / 64°F | 9°C / 48°F | Mild coastal breeze, comfortable days |
-
-
-
 I was able to get all my grading done! I got to Starbucks when they opened and secured my spot right next to the window so I could see the beautiful fall leaves as the sun came up!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797253445/wvzhtwpjrnyjdh9ibdqc.jpg "True joy is when they make my coffee perfectly and I've got my favorite playlist on 😍 Ps. I'm completely done with work for the term!")
@@ -62,4 +48,38 @@ It was late and we were hungry but on the weekend evenings it can be hard to fin
 
 HOLY flavor! It was AMAZING and I'm actually salivating thinking about the next time I can get this again. I got the picante flavor and it was really spicy and delicious! Mike got the classic cheeseburger and really enjoyed it too! With only a week left here in Granada, we will have to get that again before we go!
 
-We tried our hand at the public transportation this week as well — the buses are cash-only and the stop was near our gym for a straight-shot to the hike start! We walked over and hopped on right as the bus pulled up. Mike listened to his current Dungeon Crawler Carl book and I made myself queasy reading my kindle but I couldn't put down the When in Rome series by Sarah Adams!
+We tried our hand at the public transportation this week as well 🚍 — the buses are cash-only and the stop was near our gym for a straight-shot to the hike start! We walked over and hopped on right as the bus pulled up. Mike listened to his current Dungeon Crawler Carl book and I made myself queasy reading my kindle but I couldn't put down the [When in Rome](https://www.goodreads.com/en/book/show/60092579-when-in-rome) series by Sarah Adams! Unfortunately, and for what feels like the 20th time, I have started a series in the middle without realizing it was a series. So I was halfway through the second one when I realized it and now I've read 2, 3, and 4 because the library won't have the first one ready for a few weeks. DARN IT! I'm reading [Into Thin Air: A Personal Account of the Mount Everest Disaster](https://www.goodreads.com/book/show/57121732-into-thin-air) by Jon Krakauer while I wait for the first in that series 😂
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797255862/j4du2xla7lgwrwsyonhn.jpg)
+
+The bus dropped us off a few blocks away from the trailhead and we started our hike through the Sierra Nevada. You may be thinking, why are there two Sierra Nevada's, like we did. Its because, 1) Sierra Nevada simply means "snowy mountain range" in Spanish and 2)  Spanish explorers brought the phrase to the Americas and used it for snow-covered peaks the saw there so there are more in South America too!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256199%2Fw3lkeehxtpxjmbjcbpdt.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256197%2Fnlakuzqksc9l0kzacbui.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The trail started off pretty mild as we followed this lovely stream! Just a little nature walk with almost no one else around even though it was 11am! 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256656%2Fxkzqt4jrva0rmh0lwykf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256585%2Ftj770glqynylunfyfpjr.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256586%2Fntxiwxturlom7yv3l2sj.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Mid-December and fall is still in full-swing up here! Down in the city, the leaves have fallen quite a bit! This rocky outlook reminds us of our Southwest road trip!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797256756/ysrzwkqoyd1ilxjt4dgw.jpg)
+
+There were several suspension bridges to cross here and they swung wildly if more than one person crossed at a time! I'm not sure how people had strollers up here!
+
+Pretty soon we came to a fun aspect of the trail where boulders had taken over so there were hand-holds installed to get around them!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256859%2Fn6diqarqmiyn1nh1orai.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256865%2Fkaqqkyavwbjvukd1s3ql.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256860%2Fwral6z83k2rtibgsgmm9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256857%2Fcvyr1e4ywt7ggvw0ffy7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256857%2Fy1vder7yaeha66id1zmp.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Some of them were so enormous it was intimidating to think about how they ended up there...
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256949%2Fpwoy0xyvnqlu4ruw3vf0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256946%2Fvdvmb2idove2llcfn9lt.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256950%2Fcv7xsrm2fqxl6h28zk7y.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256949%2Fheskoqpox1jy0scg7t09.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797256945%2Fecqeuvc1zr1xsol7ad0u.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+This ledge seems iffy to go around so we just hopped down to go around...
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257041%2Fbu76av3jydgsxmtzcrlc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257042%2Fxkhajvgvre8b7x909qb2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797257047%2Fynd5tmwlgolti9rnorhm.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+I didn't consider how it would be to try and get back up!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797257087/fxcbb5s2gzz0sumye21i.jpg "Thankfully it was no challenge for 6-foot Michael so he gave me a hand 😂")
+
+It was pretty steep for awhile after that but the sun was out to warm us up! It was no surprise that a family had asked me if I was cold?
