@@ -25,6 +25,8 @@
  *       new-post slot must go and the per-post ones must not
  *     - that the version RECOVERY_LIST names is the version RECOVERY_FORM
  *       hands back, which is the whole of getting a lost draft home
+ *     - when unsaved work is put back after Decap reloads a post over it,
+ *       and when it must be left alone
  *
  *     The functions are pulled out of admin/index.html as it is on disk, so
  *     this cannot drift away from what actually ships.
@@ -477,6 +479,62 @@ async function hit(url, method, status, opts = {}) {
         { ok: false, log: [] });
   check("and if Decap ignores it, it says it didn't work",
         putBack({ here: "posts:a", version: old, key: "editor-form:posts:a", decapObeys: false }).ok, false);
+
+  // ------------------------------------------ the draft keeper
+  // December 2026: she accepted Decap's "use the local backup?" on an old
+  // post, and seconds later Decap's own slow load of that post replaced it,
+  // photos and all. keepDraft decides, on every store change, whether a
+  // fresh copy just swallowed work that is not on GitHub. Each step below is
+  // what the store holds after one of Decap's actions.
+  {
+    const M = (o) => ({ get: (k) => o[k] });
+    const stateOf = (s) => ({ entryDraft: M({ key: s.key, hasChanged: !!s.changed,
+      entry: M({ collection: s.collection || "posts", slug: s.slug || "a", data: s.data,
+                 isPersisting: !!s.persisting }) }) });
+    function keeper(steps, deleteClickedUntil) {
+      let cur = null;
+      const putBacks = [];
+      const store = { getState: () => (cur ? stateOf(cur) : { entryDraft: M({ entry: M({}) }) }) };
+      const keepDraft = new Function("Date", "setTimeout", "putBack", "deleteUntil",
+        "var prev = null, savedFrom = null, revertOkUntil = deleteUntil;\n" +
+        grab("sameData", "          ") + "\n" + grab("draftNow", "          ") + "\n" +
+        grab("keepDraft", "          ") + "\nreturn keepDraft;")(
+        { now: () => 50000 }, (fn) => fn(), (st, lost) => putBacks.push(lost.data.photo),
+        deleteClickedUntil || 0);
+      steps.forEach((s) => { cur = s; keepDraft(store); });
+      return putBacks;
+    }
+    const published = { photo: "none yet" };
+    const herWork = { photo: "her new photo" };
+    check("backup accepted, then Decap's slow load lands on top: her work goes back",
+          keeper([{ key: 1, data: published },
+                  { key: 2, data: herWork, changed: true },
+                  { key: 3, data: published }]), ["her new photo"]);
+    check("an ordinary open, nothing unsaved: left alone",
+          keeper([{ key: 1, data: published }, { key: 2, data: published }]), []);
+    check("an ordinary save, then Decap reloads what it saved: left alone",
+          keeper([{ key: 1, data: herWork, changed: true },
+                  { key: 1, data: herWork, changed: true, persisting: true },
+                  { key: 1, data: herWork },
+                  { key: 2, data: { photo: "her new photo", tidied: true } }]), []);
+    check("a photo added while it said Saving…, then the reload: the photo goes back",
+          keeper([{ key: 1, data: published, changed: true },
+                  { key: 1, data: published, changed: true, persisting: true },
+                  { key: 1, data: herWork, changed: true, persisting: true },
+                  { key: 1, data: herWork },
+                  { key: 2, data: published }]), ["her new photo"]);
+    check("she pressed Delete unpublished changes: the reload is what she asked for",
+          keeper([{ key: 1, data: herWork, changed: true },
+                  { key: 2, data: published }], 80000), []);
+    check("a different post opening is never filled with this one's work",
+          keeper([{ key: 1, data: herWork, changed: true },
+                  { key: 2, data: published, slug: "b" }]), []);
+    check("a fresh copy that already holds her work: nothing was lost",
+          keeper([{ key: 1, data: herWork, changed: true }, { key: 2, data: herWork }]), []);
+    check("work put back by Decap's own backup prompt is not mistaken for a loss",
+          keeper([{ key: 1, data: published },
+                  { key: 2, data: herWork, changed: true }]), []);
+  }
 
   // ------------------------------------------ the names she remembers
   check("RECOVERY_HISTORY and RECOVERY_COPY, the names the doc taught, still exist",
