@@ -182,9 +182,11 @@ async function hit(url, method, status, opts = {}) {
     new Function("window", "setTimeout", "console", "saveState", "showSaveFailBar",
                  "Date",
       "var SAVE_GRACE_MS = 30 * 1000;\n" +
+      grab("fieldErrorsNow") + "\n" +
       grab("watchThisSaveLands") + "\n" +
       "watchThisSaveLands();"
-    )({ __SAVE_WATCH: opts.watch },
+    )({ __SAVE_WATCH: opts.watch,
+        __FIELD_ERRORS: opts.fieldErrors ? () => opts.fieldErrors : undefined },
       fakeSetTimeout,
       { warn: (m) => log.push("warn:" + m), log: () => {} },
       () => opts.state,
@@ -224,6 +226,18 @@ async function hit(url, method, status, opts = {}) {
         ["bar:it never completed"]);
   check("and leaves a line in the console for you",
         caught.log.some((l) => /nothing has reached GitHub/.test(l)), true);
+
+  // 2026-12-17: tags added to an old post with no cover, Save pressed,
+  // Decap refused over the empty Teaser and Banner without asking GitHub
+  // anything -- and this told her GitHub never got it and to sign in again.
+  check("stays quiet when Decap refused the save over a missing field",
+        barred(saveWatch({ watch: { seenAny: true, lastOkMs: CLICK - 5000 },
+                           state: "unsaved", now: CLICK,
+                           fieldErrors: ["Teaser (small thumbnail in listings) is required."] })),
+        false);
+  check("but still speaks up when no field is wrong",
+        barred(saveWatch({ watch: { seenAny: true, lastOkMs: CLICK - 5000 },
+                           state: "unsaved", now: CLICK, fieldErrors: [] })), true);
 
   // ------------------------------------ Decap's shared new-post backup
   // Decap names a new post's backup after its collection alone, because it
