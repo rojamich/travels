@@ -87,17 +87,25 @@ There's even a garden above this park with gorgeous flowers still blooming this 
 
 We began our walk to the Rainbow Bridge and spotted this cute underground fire hydrant access cover! HOW ADORABLE IS THIS?!
 
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787511294%2Fblogger-import%2F67c94d09e7e6691ebaab.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787495740%2Fblogger-import%2F2a791a29ef512595dfe9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
 We made it to the waterfront! We spotted the Rainbow Bridge and ... it does look like a bridge, can confirm. Underwhelmed but you're probably thinking, well, Jenna it's probably because you went during the day when it's not lit up. And you, dear reader, would be correct. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787507262/blogger-import/c69d6f2570055ba6297e.jpg)
 
 On our way from the bridge to our next destination, I spotted this neat clock at the train station! Did we have a very tight two minutes to make our connection? Yes. Did I make sure to take a good photo despite this? Also yes. Risky business I tell you.
 
 It was FINALLY time to try out.... a Japanese escape room! What is the difference between this escape room and other escape rooms we have done in the past? Well, this one was nine escape rooms in order to escape. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787506529/blogger-import/b1a0b82e2b4c91568840.jpg)
 
 We chose our "weapons", Mike had fire and time while I had lightening and space. We went through each room trying to pick apart the clues, use our wands, moving photo frames you think are mounted onto the walls, dodging "cats", and entering hidden rooms disguised as wardrobes! We were also at the mercy of an impatient "magical" ipad that urged us if we were taking too long. All nine rooms were supposed to take 50 minutes total...impossible! Thankfully, there was an add on option which we utilized in rooms 7 & 8. We got to the final room with 5:18 min to spare. We had to ward off the evil witch with her menicing cat...only to find out she was helping an all-powerful ice giant all along! 
 
 She double-crossed him and we, her cat, and the witch struggled against his powers and.... lost. We could not figure out how to get out of there lol. It was a fun experience nevertheless!
 
 Another fun aspect was that the music sounded like a cross between the Harry Potter soundtrack and the hocus pocus soundtrack!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507355%2Fblogger-import%2F52c51d9d2af7c5cb6763.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787501375%2Fblogger-import%2F6d539d9613d901851a3b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509508%2Fblogger-import%2F1696ba31b093062fe515.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We ended our day at Starbucks! More specifically, at the Shibuya Station Crossing Starbucks! This gives us a bird's eye view of the insane cross street here. Mike got the iced matcha latte (a drink that seems to be flying off the "shelves" here - he did not enjoy it) and we were able to take in the madness.
 
