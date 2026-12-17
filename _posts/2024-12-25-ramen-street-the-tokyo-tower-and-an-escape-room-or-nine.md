@@ -27,19 +27,15 @@ Boy howdy, we should have woken up earlier. This is what we would say to ourselv
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505968%2Fblogger-import%2F14fbfd23b7472f5265fd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506792%2Fblogger-import%2F17d851a17669a2bf402b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504035%2Fblogger-import%2F3afec8914deca7df8668.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700104/blogger-import/14fbfd23b7472f5265fd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700108/blogger-import/eddae0c701bc77655883.jpg) 
+ After snacking on our 7/11 breakfast near this lovely Christmas tree, we set off for our first stop of the day, the Imperial Palace! Mike tried a curry, pork, and mushroom rice ball and I had the egg yolk which was good!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700112/blogger-import/66068f39af9b5e00704a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700115/blogger-import/17d851a17669a2bf402b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700119/blogger-import/3afec8914deca7df8668.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700122/blogger-import/57d9eae0a56d489b309c.jpg)
-
-After snacking on our 7/11 breakfast near this lovely Christmas tree, we set off for our first stop of the day, the Imperial Palace! Mike tried a curry, pork, and mushroom rice ball and I had the egg yolk which was good!
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700126/blogger-import/e55a4092216e4c97021c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700130/blogger-import/b5d0bad26d64778a55e4.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700135/blogger-import/6b75e2424edc28f19237.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700145/blogger-import/254222a02fb685820eea.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506955%2Fblogger-import%2Fe55a4092216e4c97021c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497989%2Fblogger-import%2F6b75e2424edc28f19237.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We made it to the palace in time for the tour...to find out we missed the window for tickets, whoops! We weren't sure if we could walk the grounds without them (the employees didn't have time for questions) so we grabbed a map and headed to the east gate.
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700155/blogger-import/9838d4e056b243af5896.jpg)
+
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 [](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700155/blogger-import/9838d4e056b243af5896.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700164/blogger-import/3cb557f23e1a2a99776b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700174/blogger-import/f72a9fef2997a6c340ef.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700183/blogger-import/c912aeee8f1a47888c2f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700155/blogger-import/9838d4e056b243af5896.jpg)
 
@@ -107,17 +103,17 @@ There's even a garden above this park with gorgeous flowers still blooming this 
 
 We began our walk to the Rainbow Bridge and spotted this cute underground fire hydrant access cover! HOW ADORABLE IS THIS?!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700589/blogger-import/1d004f2110abd3343f44.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700598/blogger-import/67c94d09e7e6691ebaab.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700608/blogger-import/2a791a29ef512595dfe9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700619/blogger-import/f50facfaa5b751a9024d.jpg)
+
 
 We made it to the waterfront! We spotted the Rainbow Bridge and ... it does look like a bridge, can confirm. Underwhelmed but you're probably thinking, well, Jenna it's probably because you went during the day when it's not lit up. And you, dear reader, would be correct. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700628/blogger-import/c69d6f2570055ba6297e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700638/blogger-import/96c81776bdb2510280e6.jpg)
+
 
 On our way from the bridge to our next destination, I spotted this neat clock at the train station! Did we have a very tight two minutes to make our connection? Yes. Did I make sure to take a good photo despite this? Also yes. Risky business I tell you.
 
 It was FINALLY time to try out.... a Japanese escape room! What is the difference between this escape room and other escape rooms we have done in the past? Well, this one was nine escape rooms in order to escape. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700647/blogger-import/0da20d5351e1e562259c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700655/blogger-import/b1a0b82e2b4c91568840.jpg)
+
 
 We chose our "weapons", Mike had fire and time while I had lightening and space. We went through each room trying to pick apart the clues, use our wands, moving photo frames you think are mounted onto the walls, dodging "cats", and entering hidden rooms disguised as wardrobes! We were also at the mercy of an impatient "magical" ipad that urged us if we were taking too long. All nine rooms were supposed to take 50 minutes total...impossible! Thankfully, there was an add on option which we utilized in rooms 7 & 8. We got to the final room with 5:18 min to spare. We had to ward off the evil witch with her menicing cat...only to find out she was helping an all-powerful ice giant all along! 
 
@@ -125,14 +121,14 @@ She double-crossed him and we, her cat, and the witch struggled against his powe
 
 Another fun aspect was that the music sounded like a cross between the Harry Potter soundtrack and the hocus pocus soundtrack!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700663/blogger-import/52c51d9d2af7c5cb6763.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700672/blogger-import/7082f77fd9c08bdbfdb5.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700686/blogger-import/6d539d9613d901851a3b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700695/blogger-import/6559429fa1f12b9776c4.jpg)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700702/blogger-import/1696ba31b093062fe515.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700712/blogger-import/427c25c228165e54077e.jpg)
+
+
 
 We ended our day at Starbucks! More specifically, at the Shibuya Station Crossing Starbucks! This gives us a bird's eye view of the insane cross street here. Mike got the iced matcha latte (a drink that seems to be flying off the "shelves" here - he did not enjoy it) and we were able to take in the madness.
 
 Here in the first photo, we can see everyone's respectfully obeying the rules by waiting for the crosswalk signs and then, it begins. Diagonal, horizontal, and vertical crossings all at once were really neat to watch! I wish I could successfully show you the videos! 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700717/blogger-import/631c23737e5db4e94c22.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700722/blogger-import/9ddc1326da5cb4310bbb.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700732/blogger-import/8e2eb6dcf9d57766bd50.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700741/blogger-import/85b03db3605f507038dd.jpg)
+
 
 We ended the day with a beef/chicken mix doner from a lovely gentleman from Turkey and it was DELICIOUS! He added extra spicy sauce to mine and I think my lips are still burning (in a great way!)
