@@ -87,33 +87,25 @@ We spotted this neat area on our way and stopped to try the 7/11 soft serve that
 
 We had to enjoy them before we could enter the shrine grounds (no food allowed in the park surrounding it). 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699610/blogger-import/8f9c01c2f11c14a14a30.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699619/blogger-import/a3f424bd26e823a9d74d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699630/blogger-import/42056521af6b5d84c2cc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699638/blogger-import/58329ae4b17e931d6538.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492604%2Fblogger-import%2F8f9c01c2f11c14a14a30.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498260%2Fblogger-import%2F42056521af6b5d84c2cc.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 There happened to be a wedding going on during our tour! This is the same place our friends from Botswana got married as well!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699646/blogger-import/b5b52dd75a4a974cea71.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699657/blogger-import/8f451e6163bfe2bea9b2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699668/blogger-import/9c1c73cb471d762c0d28.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699680/blogger-import/0a0ab4b7855d28770c8c.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787499419%2Fblogger-import%2Fb5b52dd75a4a974cea71.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787490191%2Fblogger-import%2F9c1c73cb471d762c0d28.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is what is known as coupling trees in Japan. It is symbolic of a long and happy marriage and harmonious life :)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699687/blogger-import/3a406ae03f6130df145d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699697/blogger-import/91030c6cb83a829dcc25.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500682%2Fblogger-import%2F3a406ae03f6130df145d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498677%2Fblogger-import%2F3a4e716403a7002f1f42.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492398%2Fblogger-import%2F5f5c1a869b9174d904ef.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699707/blogger-import/3a4e716403a7002f1f42.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699715/blogger-import/02b52ae4df947eb4c3ad.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699724/blogger-import/5f5c1a869b9174d904ef.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699733/blogger-import/2a4eaceef60a8e05e624.jpg)
-
-On our way out, we noticed these neat wine barrels and sake. All of this is donated from local distillaries. How cool looking, right?
+On our way out, we noticed these neat wine barrels and sake. All of this is donated from local distilleries. How cool looking, right?
 
 We were determined to make the next stop on time as Sundays at 2pm mark the beginning of the dancing Elvises at Yoyogi Park! This is where a group of retirees dress up in denim, slick their hair back, and do their best Elvis Presley groove moves to old-school rock n roll! They're called the Rockabillys! 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699742/blogger-import/1fecef07071945852a28.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699751/blogger-import/87809539f8e346600dbe.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787490638%2Fblogger-import%2F1fecef07071945852a28.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497966%2Fblogger-import%2F8cd9274dd9e873a86ca2.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699759/blogger-import/8cd9274dd9e873a86ca2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699767/blogger-import/a4aae6e803594d644eca.jpg)
+How cute?!
 
-How cute??
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699777/blogger-import/45f294df522b22940efe.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699787/blogger-import/236f7a714677e651890a.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699807/blogger-import/b5abc75431fe038fe676.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699816/blogger-import/2df6991e6b17b79af542.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505762%2Fblogger-import%2Fb5abc75431fe038fe676.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510417%2Fblogger-import%2F236f7a714677e651890a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We decided to try the taxis here and Mike hailed one using a local app! The driver was super friendly and we used our limited Japanese to chat.
 
