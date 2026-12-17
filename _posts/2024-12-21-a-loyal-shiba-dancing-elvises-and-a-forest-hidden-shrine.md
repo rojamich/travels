@@ -1,13 +1,25 @@
 ---
-title: "A loyal shiba, dancing Elvises, and a forest-hidden shrine."
+title: A loyal shiba, dancing Elvises, and a forest-hidden shrine.
 date: 2024-12-15
 categories:
   - bamboo-bulgogi
 order: 6
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787500682/blogger-import/3a406ae03f6130df145d.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787494225/blogger-import/e73abe5b2f7e1190ac91.jpg
+  overlay_filter: 0
+  overlay_focal_x: 50
+  overlay_focal_y: 89
 tags:
   - Japan
+  - Architecture
+  - Food
+  - Dessert
+  - Dogs
+  - Sight-Seeing
+  - Nature
 location:
-  name: "Shibuya, Tokyo"
+  name: Shibuya, Tokyo
   lat: 35.658
   lng: 139.7016
 ---
