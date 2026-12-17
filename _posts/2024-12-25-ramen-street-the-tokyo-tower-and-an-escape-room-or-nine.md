@@ -109,6 +109,10 @@ Another fun aspect was that the music sounded like a cross between the Harry Pot
 
 We ended our day at Starbucks! More specifically, at the Shibuya Station Crossing Starbucks! This gives us a bird's eye view of the insane cross street here. Mike got the iced matcha latte (a drink that seems to be flying off the "shelves" here - he did not enjoy it) and we were able to take in the madness.
 
-Here in the first photo, we can see everyone's respectfully obeying the rules by waiting for the crosswalk signs and then, it begins. Diagonal, horizontal, and vertical crossings all at once were really neat to watch! I wish I could successfully show you the videos! 
+Here in the first photo, we can see everyone's respectfully obeying the rules by waiting for the crosswalk signs and then, it begins. Diagonal, horizontal, and vertical crossings all at once were really neat to watch!
+
+{% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutu.be%2F5q8F5tGv6fw%22%7D %}
 
 We ended the day with a beef/chicken mix doner from a lovely gentleman from Turkey and it was DELICIOUS! He added extra spicy sauce to mine and I think my lips are still burning (in a great way!)
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506600%2Fblogger-import%2F9ddc1326da5cb4310bbb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787496477%2Fblogger-import%2F8e2eb6dcf9d57766bd50.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
