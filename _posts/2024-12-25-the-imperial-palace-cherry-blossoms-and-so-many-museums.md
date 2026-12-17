@@ -53,17 +53,17 @@ The watch tower was just around the corner from the Imperial Palace which does n
 
 Our guide led us to this bridge and moat, which probably fascinated us more than any other aspect of the tour. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700969/blogger-import/e9f3cfeea8ba279a9d71.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700977/blogger-import/f50ffe023438ce9989d6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700988/blogger-import/8ed469c1d9f350a74445.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700996/blogger-import/ba2960fc8e87df43d6f0.jpg)
+
 
 These trees are so cool to me! They also remind me of Dr. Seuss. They're Japanese black pines but remind me of large bonsai!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701005/blogger-import/0a154494d3f6144ccda5.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701015/blogger-import/a6a64a8df04ee69f56d8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701027/blogger-import/b4e8d357cf8138ce4825.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701036/blogger-import/58c1bd45e7a2579b2e7a.jpg)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701048/blogger-import/f554ba4d05180b07c117.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701059/blogger-import/4ec984bbf8780196d2db.jpg)
+
+
 
 She excitedly led us to these cherry blossom trees and informed us that there is more than one blossoming per year. We were lucky enough to see the winter blossom!! I really didn't want to miss the blossoms which I thought only happened in spring! But I also wanted to see the gorgeous fall colors which, apparently, last until December! It seems like we picked the perfect time to come here with smaller crowds, the winter blossoming, AND fall colors! What a win!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701069/blogger-import/f94c3b3bf3ed6f554d45.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701076/blogger-import/91f0c616a9082eeaf2b7.jpg)
+
 
 We headed to a complex full of museums next! On the way, I spotted this giant whale statue out front of the zoo. 
 
