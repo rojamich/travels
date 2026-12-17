@@ -1212,6 +1212,213 @@
           buildRecoveryButton();
         }
         setTimeout(buildRecoveryButton, 3000);
+
+        // -----------------------------------------------------------------
+        // Draft keeper: Decap must not throw away what she has not saved.
+        // -----------------------------------------------------------------
+        // In December 2026 she kept losing photos she had just added to old
+        // posts — cover, banner, galleries — with nothing to get back. Her
+        // console log from 2026-12-17 shows how: she reopened a post and it
+        // came up with her new cover and banner, which only Decap's local
+        // backup held (nothing was on GitHub yet). Five seconds later, with
+        // nobody typing, the form dropped from 12 fields to 7.
+        //
+        // Decap 3.17.1 puts a post on screen with createDraftFromEntry,
+        // which REPLACES whatever the editor holds and marks it unchanged.
+        // Two of the places it does that come late:
+        //
+        //   - Opening a post. The "use the local backup?" question comes at
+        //     once, but on a fresh page the post itself waits for GitHub to
+        //     list every open draft first ("Checking for Unpublished
+        //     entries", loadUnpublishedEntry). Say yes before that finishes
+        //     and the backup is shown, then overwritten.
+        //   - The first save of a published post. When the save lands, Decap
+        //     reloads the post from its new branch (handlePersistEntry). A
+        //     photo added while it said "Saving…" is not in what was saved,
+        //     so the reload wipes it.
+        //
+        // Decap's own backup is overwritten as soon as she types again and
+        // deleted when she leaves the post, so nothing offers the lost work
+        // back. So watch the store: when Decap swaps a fresh copy in for the
+        // post she is in, and the copy it replaced held work that is not on
+        // GitHub, put that work straight back on top of the fresh copy
+        // (whose path and branch details are kept) and tell her to save.
+        //
+        // Not when she asked for it: "Delete unpublished changes" reloads
+        // the published post on purpose, so any Delete button stands this
+        // down for half a minute.
+        (function () {
+          var prev = null;           // the draft as of the last store change
+          var savedFrom = null;      // what the most recent save started with
+          var revertOkUntil = 0;
+
+          document.addEventListener("pointerdown", function (e) {
+            for (var el = e.target, d = 0; el && el.nodeType === 1 && d < 5; el = el.parentElement, d++) {
+              var t = (el.textContent || "").trim().toLowerCase();
+              if (t.length < 60 && /^delete/.test(t)) { revertOkUntil = Date.now() + 30000; return; }
+            }
+          }, true);
+
+          function sameData(a, b) {
+            if (a === b) return true;
+            if (a && typeof a.equals === "function") return a.equals(b);
+            try { return JSON.stringify(a) === JSON.stringify(b); } catch (e) { return false; }
+          }
+
+          function draftNow(store) {
+            var draft = store.getState().entryDraft;
+            var entry = draft && draft.get && draft.get("entry");
+            if (!entry || !entry.get || !entry.get("slug")) return null;
+            return {
+              key: draft.get("key"),
+              collection: entry.get("collection"),
+              slug: entry.get("slug"),
+              data: entry.get("data"),
+              hasChanged: !!draft.get("hasChanged"),
+              persisting: !!entry.get("isPersisting")
+            };
+          }
+
+          function putBack(store, lost, loadedKey) {
+            try {
+              var draft = store.getState().entryDraft;
+              // Something else moved on in the meantime: leave it alone.
+              if (draft.get("key") !== loadedKey) return;
+              var entry = draft.get("entry").toJS();
+              entry.data = lost.data && lost.data.toJS ? lost.data.toJS() : lost.data;
+              store.dispatch({ type: "DRAFT_LOCAL_BACKUP_RETRIEVED", payload: { entry: entry } });
+              store.dispatch({ type: "DRAFT_CREATE_FROM_LOCAL_BACKUP" });
+              prev = draftNow(store);
+              snapshotForm("draft-keeper");
+              console.warn("[draft-keeper] Decap reloaded " + lost.slug +
+                           " over unsaved changes; put them back");
+              showToast("Your unsaved changes were put back after the editor reloaded this post. " +
+                        "Press Save to keep them.", "#2a7d4f");
+            } catch (e) {
+              console.warn("[draft-keeper] could not put changes back:", e && e.message);
+            }
+          }
+
+          function keepDraft(store) {
+            var cur = draftNow(store);
+            if (!cur) { prev = null; return; }
+
+            if (cur.persisting && !(prev && prev.persisting && prev.slug === cur.slug)) {
+              savedFrom = { slug: cur.slug, data: cur.data, at: Date.now() };
+            }
+
+            if (prev && cur.key !== prev.key && !cur.hasChanged &&
+                cur.collection === prev.collection && cur.slug === prev.slug &&
+                Date.now() > revertOkUntil && !sameData(prev.data, cur.data)) {
+              // Decap has just built a fresh draft of the post she is in, and
+              // it differs from what was on screen. Was that unsaved work?
+              var unsaved = prev.hasChanged;
+              // A save sets "unchanged" when it lands, even over a photo she
+              // added while it ran; what was saved is what it started with.
+              var addedWhileSaving = !!(savedFrom && savedFrom.slug === prev.slug &&
+                                        Date.now() - savedFrom.at < 5 * 60 * 1000 &&
+                                        !sameData(prev.data, savedFrom.data));
+              if (unsaved || addedWhileSaving) {
+                var lost = prev, loadedKey = cur.key;
+                prev = cur;
+                // After Decap's own dispatch has finished, not inside it.
+                setTimeout(function () { putBack(store, lost, loadedKey); }, 0);
+                return;
+              }
+            }
+            prev = cur;
+          }
+
+          // The store exists once Decap has drawn its first screen; signing
+          // in can take a while, so keep looking until it does.
+          (function attach() {
+            var store = findDecapStore();
+            if (store) { store.subscribe(function () { keepDraft(store); }); return; }
+            setTimeout(attach, 1000);
+          })();
+
+          // ---------------------------------------------------------------
+          // A Save that silently did nothing.
+          // ---------------------------------------------------------------
+          // Decap refuses to save while any field is invalid, but only says
+          // so for an EMPTY required field — a number out of range, say,
+          // just makes Save do nothing. On an old post the cover and banner
+          // are both required, so adding one photo and pressing Save is
+          // refused too, and its message is gone in eight seconds. So a
+          // moment after every Save, if Decap is holding field errors, list
+          // them in plain words and keep them up until they are fixed.
+          function fieldErrors(store) {
+            var errs = store.getState().entryDraft.get("fieldsErrors");
+            var out = [];
+            if (!errs || !errs.forEach) return out;
+            errs.forEach(function (list) {
+              if (!list || !list.forEach) return;
+              list.forEach(function (err) {
+                var msg = err && (err.get ? err.get("message") : err.message);
+                if (msg && out.indexOf(String(msg)) === -1) out.push(String(msg));
+              });
+            });
+            return out;
+          }
+
+          function showFieldErrorBar(messages) {
+            var bar = document.getElementById("field-error-bar");
+            if (!bar) {
+              bar = document.createElement("div");
+              bar.id = "field-error-bar";
+              bar.style.cssText =
+                "position:fixed;top:0;left:0;right:0;padding:12px 20px;background:#b9770e;" +
+                "color:#fff;font:bold 14px/1.45 system-ui,sans-serif;text-align:center;" +
+                "z-index:2147483646;box-shadow:0 2px 10px rgba(0,0,0,0.3);";
+              document.body.appendChild(bar);
+            }
+            bar.textContent = "";
+            bar.appendChild(document.createTextNode("✋ Not saved yet. Fix this first, then press Save again:"));
+            messages.slice(0, 4).forEach(function (m) {
+              var line = document.createElement("div");
+              line.style.cssText = "font-weight:normal;font-size:13px;";
+              line.textContent = "• " + m;
+              bar.appendChild(line);
+            });
+          }
+
+          // While the bar is up, keep it in step with Decap: shorter as she
+          // fixes things, gone once nothing is wrong or she leaves the post.
+          var errorWatch = null;
+          function watchFieldErrors(store) {
+            if (errorWatch) return;
+            var postKey = formKey();
+            errorWatch = setInterval(function () {
+              var bar = document.getElementById("field-error-bar");
+              var msgs = formKey() === postKey ? fieldErrors(store) : [];
+              if (!msgs.length || !bar) {
+                if (bar) bar.remove();
+                clearInterval(errorWatch);
+                errorWatch = null;
+                return;
+              }
+              showFieldErrorBar(msgs);
+            }, 1000);
+          }
+
+          document.addEventListener("pointerdown", function (e) {
+            for (var el = e.target, d = 0; el && el.nodeType === 1 && d < 5; el = el.parentElement, d++) {
+              var t = (el.textContent || "").trim().toLowerCase();
+              if (t.length < 40 && /^save\b/.test(t)) {
+                setTimeout(function () {
+                  var store = findDecapStore();
+                  if (!store) return;
+                  var msgs = fieldErrors(store);
+                  if (!msgs.length) return;
+                  console.warn("[admin] Save refused by field errors:", msgs);
+                  showFieldErrorBar(msgs);
+                  watchFieldErrors(store);
+                }, 1200);
+                return;
+              }
+            }
+          }, true);
+        })();
       })();
 
       (function () {

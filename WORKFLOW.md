@@ -38,6 +38,11 @@ Same applies to edits on existing posts — you can save many revisions of an ed
 
 The **Workflow** tab in the left navigation shows all your unpublished drafts as cards. Drag a card from "Draft" → "In Review" → "Ready" if you like to mark progress, or just go straight to Publish when ready.
 
+### Two bars you might see at the top
+
+- **Yellow — "✋ Not saved yet. Fix this first…"** — Save was refused, and the bar lists exactly what's missing. On an old post that doesn't have a cover yet, the editor won't save *anything* (not even tags) until the **Teaser**, the **Banner** and **Banner darkening** are all filled in. Add them (0.4 is a good darkening if unsure), press **Save** again, and the bar goes away.
+- **Green — "Your unsaved changes were put back…"** — when you open an older post, the editor sometimes finishes loading it from GitHub a few seconds late, and that late copy used to wipe out what you'd just added. Now your changes are put straight back. Check your photos are there and press **Save**.
+
 ### If a save fails
 
 Your writing is still there, and the editor has been keeping copies of it every few seconds. Before anything else:
