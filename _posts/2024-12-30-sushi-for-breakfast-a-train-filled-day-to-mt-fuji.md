@@ -37,8 +37,6 @@ Naturally, we had to enjoy our delicious ramen spot one last time (I'm still dre
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502594%2Fblogger-import%2F98a179c7f51fe936438c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787501079%2Fblogger-import%2F0e6e0fdb67bf2084ea2d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702370/blogger-import/b90502e6c97702361c35.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702380/blogger-import/98a179c7f51fe936438c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702389/blogger-import/0e6e0fdb67bf2084ea2d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702399/blogger-import/9a8a0e55aa1567ee2bc6.jpg)
-
 We were on the road again! Definitely thought we would need more bags for all the shopping we wanted to do here! The dollar-to-yen conversion is very much in our favor right now. 
 
 The next leg of the trip was much anticipated as we were on our way to Lake Kawaguchi which is near Mt. Fuji! We ran ourselves ragged during this trip and were absolutely looking forward to our relaxing stay!
@@ -51,7 +49,7 @@ Total distance walked: 71 miles!
 
 It was time for another train adventure and I was all too excited. My Kindle is loaded with cozy mystery novels and we are loaded down with 7/11 snacks. Aka we are prepped!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702412/blogger-import/d3580d15818ded1e8aab.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702419/blogger-import/94c2ebaaec5fb6afa927.jpg).jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702429/blogger-import/217be36a66686edd959d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702439/blogger-import/75d0bc75536a9d5b3dd6.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498243%2Fblogger-import%2Fd3580d15818ded1e8aab.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787499299%2Fblogger-import%2F217be36a66686edd959d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After a brief local train, it was time to knock out a new bucket list item for me, riding a bullet train! After watching this movie about 1,000 times I was stoked to see what it had to offer! 
 
@@ -65,41 +63,25 @@ IT WAS FAST AS HELL. The wifi was not all I'd hoped it would be but it was still
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702529/blogger-import/358888ce741bf533af1d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702539/blogger-import/8e745a5c5d2593b5f33c.jpg)
 
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504294%2Fblogger-import%2F865489e224b02cdcda7d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493837%2Fblogger-import%2Fd36b4cbf63facd024c57.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502314%2Fblogger-import%2F6640923b773c5e18ed77.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507723%2Fblogger-import%2F358888ce741bf533af1d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505641%2Fblogger-import%2F61cce89101d989e9c8e3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
 Mike found us THE cutest little sightseeing train to take for our last leg to Mt. Fuji! An adorable little old man who was working the station gate ran over to take our photos and told us which side of the train to sit on for the best views. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702549/blogger-import/ba2abb6855c8e1c5465e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702558/blogger-import/f4b3fa0c9b7660f4c81a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702569/blogger-import/74c38e9b5011c49d5b48.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702579/blogger-import/c357e09a431a9a9e64b5.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702588/blogger-import/c16327551448eaf48491.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702597/blogger-import/58dd880a1a14a1a09dae.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510839%2Fblogger-import%2Fba2abb6855c8e1c5465e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787490716%2Fblogger-import%2F74c38e9b5011c49d5b48.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492138%2Fblogger-import%2Fc16327551448eaf48491.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was a blissfully silent train ride with our books and gorgeous views of the rivers, mountains, SNOW, and Mt. Fuji!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702609/blogger-import/a4c2a18d0405d3174458.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702619/blogger-import/02fe1ca2d3741d33429b.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702623/blogger-import/23bec20a771649dde4ee.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702628/blogger-import/c0fcfff52ba2934022af.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702632/blogger-import/822d5debb4def818e907.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702636/blogger-import/07b17ff59c42d01ca4fa.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702642/blogger-import/f17a61cdbd7a7cdce2c1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702653/blogger-import/f80ddc2b2617eceac335.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702664/blogger-import/fddcccf78ee4efa0236c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702674/blogger-import/235b571be72db55a87e8.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509870%2Fblogger-import%2Fa4c2a18d0405d3174458.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787508764%2Fblogger-import%2F23bec20a771649dde4ee.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510590%2Fblogger-import%2F822d5debb4def818e907.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497005%2Fblogger-import%2Ff17a61cdbd7a7cdce2c1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787488395%2Fblogger-import%2Ffddcccf78ee4efa0236c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We exited the train and were greeted by this super cute train and Mt. Fuji itself! We wanted to see the town on the way to our hotel so we opted to walk rather than shuttle the 15 minutes. The views were so rewarding and as we approached our hotel, two gentlemen ran (not joking) RAN out of the hotel and towards us, asking if we were staying there, and gesturing to take our bags. They were very gracious and excited hosts. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702684/blogger-import/4d79ab4441a21d8039fe.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702691/blogger-import/b183da7152d52728b91f.jpg)  
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702699/blogger-import/cbfb164649639a97d7cc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702708/blogger-import/f9eb4009c2fc71a9b400.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502975%2Fblogger-import%2F4d79ab4441a21d8039fe.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787501665%2Fblogger-import%2Fcbfb164649639a97d7cc.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This is the beautiful and cozy lobby, complete with Christmas tree and fireplace! This is the view we had of Lake Kawaguchi as the sun set.
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702716/blogger-import/b5b640c95484c3ceb266.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787494132%2Fblogger-import%2F15120e8c02553a14e3ed.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787501069%2Fblogger-import%2Fc4fdbba2e8d95a31f5fb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498933%2Fblogger-import%2Fe7804c328f61a247daa5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507592%2Fblogger-import%2Fd5125143c5dc5bd1f01a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498425%2Fblogger-import%2F4463f2daf62a25e7a4cb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787503339%2Fblogger-import%2Fb746f79f3cc43645c993.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702716/blogger-import/b5b640c95484c3ceb266.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702726/blogger-import/19b242ec63fa3de0f362.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702735/blogger-import/15120e8c02553a14e3ed.jpg)[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702716/blogger-import/b5b640c95484c3ceb266.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702744/blogger-import/c4fdbba2e8d95a31f5fb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702756/blogger-import/69315849782be722a0c2.jpg)
-
-![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702765/blogger-import/e7804c328f61a247daa5.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702775/blogger-import/d5125143c5dc5bd1f01a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702782/blogger-import/f27842c95e8047800da7.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702789/blogger-import/4463f2daf62a25e7a4cb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702799/blogger-import/ca0595924c3670144975.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702809/blogger-import/b746f79f3cc43645c993.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702818/blogger-import/e854adef17d71850366f.jpg)
+[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702716/blogger-import/b5b640c95484c3ceb266.jpg)[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702716/blogger-import/b5b640c95484c3ceb266.jpg)
 
 We opted for a more traditional hotel style for this stay and even had an in-room onsen (hot spring)! It came with a view of the lake too 😍
 
