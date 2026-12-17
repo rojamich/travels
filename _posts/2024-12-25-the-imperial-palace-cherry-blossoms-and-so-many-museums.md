@@ -14,6 +14,8 @@ tags:
   - Tours
   - Museums
   - Food
+  - Sunset
+  - Dessert
 location:
   name: Imperial Palace, Tokyo
   lat: 35.6852
@@ -100,11 +102,17 @@ We stopped for a snack break because you know I get hangry. Here are some deligh
 
 Here we got to see the differences in art throughout the centuries and how it evolved in Asia! We also learned how much other countries influenced the culture, architecture and art.
 
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492056%2Fblogger-import%2Fba9f9f1d76698b873e38.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787490082%2Fblogger-import%2Ff2db7cdc5532144b2fc3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504815%2Fblogger-import%2Fcb63b37e56d9c6bf25b9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
 I was super good in the museum and didn't cry at all so Mike treated me to a crepe! I'm adding that this was sarcasm in case someone really thinks this is serious.
 
 I picked the chocolate/blueberry one and it was about 90% whip cream. Mike said it was the best crepe he's ever had (he normally dislikes crepes) - he had banana flavored (ew).
 
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493055%2Fblogger-import%2Fad638327be32336aef6e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500633%2Fblogger-import%2F1a383e8b0558b3c7708f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497315%2Fblogger-import%2Fff230e888ecb93a46795.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787511174%2Fblogger-import%2F137b278d0491fdfb24b2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510370%2Fblogger-import%2F3bc8f34d7e49d639c4b1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
 Our last museum was really neat and we got to see samurai suits and weaponry. I loved seeing all the details of the historical kimonos as well. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787496755%2Fblogger-import%2F40d761c0beee21e0c32a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787490112%2Fblogger-import%2Fa563da9d570e5cd90cbc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510226%2Fblogger-import%2F30c5f5bdabf4b46247cf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787494058%2Fblogger-import%2F897ee780fb33e3fa9f3e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were treated to some beautiful views on our way back to the hotel. The sunset, tori gates, historical buildings with gorgeous architecture, and modern skyrises with neon lights. I'm going to miss this.
 
