@@ -1,13 +1,21 @@
 ---
-title: "The Imperial Palace, Cherry Blossoms, and SO many museums."
+title: The Imperial Palace, Cherry Blossoms, and SO many museums.
 date: 2024-12-18
 categories:
   - bamboo-bulgogi
 order: 9
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787492167/blogger-import/58c1bd45e7a2579b2e7a.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787493766/blogger-import/8ed469c1d9f350a74445.jpg
+  overlay_filter: 0
 tags:
   - Japan
+  - Architecture
+  - Tours
+  - Museums
+  - Food
 location:
-  name: "Imperial Palace, Tokyo"
+  name: Imperial Palace, Tokyo
   lat: 35.6852
   lng: 139.7528
 ---
