@@ -410,6 +410,29 @@
       // A short-lived message at the top: says what just happened and gets
       // out of the way. Up here, not inside the save-status block below,
       // because the safety net calls it too.
+      //
+      // Every bar across the top goes just UNDER Decap's toolbar, never over
+      // it. The Save button lives in that toolbar, and on 2026-12-17 a red
+      // bar telling her to press Save was the very thing covering it. The
+      // toolbar is the first full-width box around the Save button; off the
+      // editor, where there is no Save button, the bar goes at the very top.
+      function barTop() {
+        try {
+          var buttons = document.querySelectorAll("button");
+          for (var i = 0; i < buttons.length; i++) {
+            var t = (buttons[i].textContent || "").trim().toLowerCase();
+            if (!/^sav(e|ing)\b/.test(t) || t.length > 20) continue;
+            for (var el = buttons[i]; el && el !== document.body; el = el.parentElement) {
+              var r = el.getBoundingClientRect();
+              if (r.width >= window.innerWidth * 0.9) {
+                return (r.bottom > 0 && r.bottom < 200) ? Math.round(r.bottom) : 0;
+              }
+            }
+          }
+        } catch (e) {}
+        return 0;
+      }
+
       function showToast(text, colour) {
         var old = document.getElementById("admin-toast");
         if (old) old.remove();
@@ -417,7 +440,7 @@
         el.id = "admin-toast";
         el.textContent = text;
         el.style.cssText =
-          "position:fixed;top:0;left:0;right:0;padding:11px 20px;" +
+          "position:fixed;top:" + barTop() + "px;left:0;right:0;padding:11px 20px;" +
           "background:" + colour + ";color:#fff;font-size:14px;font-weight:bold;" +
           "text-align:center;z-index:2147483647;box-shadow:0 2px 8px rgba(0,0,0,0.3);";
         document.body.appendChild(el);
@@ -1372,6 +1395,7 @@
                 "z-index:2147483646;box-shadow:0 2px 10px rgba(0,0,0,0.3);";
               document.body.appendChild(bar);
             }
+            bar.style.top = barTop() + "px";
             bar.textContent = "";
             bar.appendChild(document.createTextNode("✋ Not saved yet. Fix this first, then press Save again:"));
             messages.slice(0, 4).forEach(function (m) {
@@ -1381,6 +1405,13 @@
               bar.appendChild(line);
             });
           }
+
+          // The save watcher asks this before crying "never reached GitHub":
+          // a save Decap refused over a field never set out for GitHub.
+          window.__FIELD_ERRORS = function () {
+            var store = findDecapStore();
+            return store ? fieldErrors(store) : [];
+          };
 
           // While the bar is up, keep it in step with Decap: shorter as she
           // fixes things, gone once nothing is wrong or she leaves the post.
@@ -1489,6 +1520,7 @@
               "font-family:system-ui,sans-serif;line-height:1.45;";
             document.body.appendChild(bar);
           }
+          bar.style.top = barTop() + "px";
           bar.innerHTML =
             "⛔ Your last save did NOT reach GitHub (" + detail + ").<br>" +
             "<span style=\"font-weight:normal;font-size:13px;\">" +
@@ -1616,10 +1648,27 @@
         // one that merely took its time, says nothing.
         var SAVE_GRACE_MS = 30 * 1000;
 
+        //
+        // And one thing it must not mistake for a dead save: Decap refusing
+        // to save because a field is invalid. On 2026-12-17 she added tags
+        // to an old post with no cover yet, pressed Save, and Decap refused
+        // (Teaser and Banner are required) without asking GitHub anything.
+        // Thirty seconds later this said GitHub never got it and to sign in
+        // again, which was not the problem and not the fix. The yellow
+        // field-error bar says what is; so if Decap was holding field errors
+        // just after the press, this save was never going to GitHub and
+        // there is nothing here to alarm about.
+        function fieldErrorsNow() {
+          return window.__FIELD_ERRORS ? window.__FIELD_ERRORS() : [];
+        }
+
         function watchThisSaveLands() {
           var clickedAt = Date.now();
+          var refusedByFields = false;
+          setTimeout(function () { refusedByFields = fieldErrorsNow().length > 0; }, 1500);
           setTimeout(function () {
             var w = window.__SAVE_WATCH;
+            if (refusedByFields || fieldErrorsNow().length) return;  // the yellow bar has it
             if (!w || !w.seenAny) return;              // cannot tell; say nothing
             if (w.lastOkMs > clickedAt) return;        // something landed. good
             if (saveState() !== "unsaved") return;     // nothing was pending
