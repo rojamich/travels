@@ -1,13 +1,17 @@
 ---
-title: "Our day at Lake Kawaguchi"
+title: Our day at Lake Kawaguchi
 date: 2024-12-20
 categories:
   - bamboo-bulgogi
 order: 11
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787507490/blogger-import/472d0b9a82181392defe.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787505615/blogger-import/a25133347ad934f96190.jpg
+  overlay_filter: 0
 tags:
   - Japan
 location:
-  name: "Lake Kawaguchi, Japan"
+  name: Lake Kawaguchi, Japan
   lat: 35.5158
   lng: 138.7625
 ---
