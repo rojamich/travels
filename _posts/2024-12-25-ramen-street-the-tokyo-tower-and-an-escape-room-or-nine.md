@@ -39,33 +39,25 @@ We viewed the gardens, stone walls, and concert hall. Then, we discovered we nee
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491739%2Fblogger-import%2F3c3283b060ac87035aa0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787512127%2Fblogger-import%2F99bea92146d2fdc0badd.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700254/blogger-import/3c3283b060ac87035aa0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700264/blogger-import/b4c2467715d2ca4ad0f7.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700273/blogger-import/06faddfa24e333361f7b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700276/blogger-import/99bea92146d2fdc0badd.jpg)
-
 Let's talk crosswalks! Here are what the symbols look like for walk, don't walk. The little hashes on the sides indicate how long you have left to wait or cross. There is no jaywalking here. We have only seen one person (after a week of walking with hundreds of people) jaywalk! This was very reminiscent of Germany for us and, I have to say, I'm proud of us tourists for collectively adhering to these rules. We haven't seen litter either but that could be due to cleaners (unsure). 
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700281/blogger-import/8d20af26ebef0ea74181.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700286/blogger-import/be4e77492866904984f1.jpg)
 
-Here is one of the neatest contraptions my eyes have ever beheld! It's raking and collecting the leaves! No loud leafblowers here! This was incredible to me. 
+Here is one of the neatest contraptions my eyes have ever beheld! It's raking and collecting the leaves! No loud leaf blowers here! This was incredible to me. 
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700291/blogger-import/d5a82b5832cf17f96de4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700300/blogger-import/84e329ba63daa42e2cb9.jpg)
 
 Also, check out this neat Starbucks we saw on the way!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700307/blogger-import/ecde682c71cd7b02c2cf.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700317/blogger-import/b9692ff95033f957aef1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700327/blogger-import/be14b48443ed23490dc2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700336/blogger-import/36c32e86271d14b41fcd.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700339/blogger-import/99b0a60f539e426b9fba.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700343/blogger-import/bcca9c950fc57453d32f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787495597%2Fblogger-import%2Fecde682c71cd7b02c2cf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498129%2Fblogger-import%2Fbe14b48443ed23490dc2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787511766%2Fblogger-import%2F99b0a60f539e426b9fba.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 At first glance, you may ask if this is an upscale, private university. No, it's a train station!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700347/blogger-import/1725bb954a562aafd001.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700351/blogger-import/c42566aba8b96a34d1f8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700355/blogger-import/d0c1993fbe21724f5013.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700359/blogger-import/837691c1d23e96dae750.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700363/blogger-import/7ef220f03a955a77e5c0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700368/blogger-import/6776a64ac9333bab41d7.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787511027%2Fblogger-import%2F1725bb954a562aafd001.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497130%2Fblogger-import%2Fd0c1993fbe21724f5013.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505982%2Fblogger-import%2F7ef220f03a955a77e5c0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It also has a super cool underground shopping center and something called, "Ramen Street" where there are more than a dozen ramen spots to choose from! Spicy ramen here I come 😍
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700372/blogger-import/c73cad4f0f9f8c025745.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700376/blogger-import/dc1ddca7c88336b357e9.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700380/blogger-import/a4261f653750ae412737.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700392/blogger-import/962ab83958953ddc2f43.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700399/blogger-import/87c526d28181d91580e9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700408/blogger-import/6d04e587a10368a1af23.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700418/blogger-import/e23bba3e1c52f6402634.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700425/blogger-import/b824893aac4526988353.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497684%2Fblogger-import%2Fc73cad4f0f9f8c025745.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502806%2Fblogger-import%2Fa4261f653750ae412737.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787496644%2Fblogger-import%2F87c526d28181d91580e9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509267%2Fblogger-import%2Fe23bba3e1c52f6402634.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After scarfing this down, we checked out some of the shops!
 
@@ -73,19 +65,17 @@ After scarfing this down, we checked out some of the shops!
 
 Then this chick ended up hitting on Mike! I couldn't believe it, right in front of me!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700442/blogger-import/e4ff8dd3cd63a2d704d9.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700447/blogger-import/1fdae618ad64ffdbe436.jpg).jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700453/blogger-import/6058b919b7641dcd3db9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700463/blogger-import/3372de865540f5ffa904.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509150%2Fblogger-import%2F1fdae618ad64ffdbe436.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491365%2Fblogger-import%2F6058b919b7641dcd3db9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 You could probably guess what my favorite store here was...Ravenclaws, unite!
 
 We moved a few things around on our schedule to fit the Imperial Palace in tomorrow which meant heading towards Tokyo Tower today! I was really excited to see it!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700473/blogger-import/7a196982844d20f4f96a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700484/blogger-import/4f737c2734b1218ab24b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700495/blogger-import/cc4ccc1ce3cecf35326d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700505/blogger-import/1dc2fa3d697c60d56fac.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491474%2Fblogger-import%2F7a196982844d20f4f96a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787488909%2Fblogger-import%2Fcc4ccc1ce3cecf35326d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We really appreciated the fall foliage along the way, surprised to see it still here in December! How beautiful is this tower?? It reminded me of the Eiffel Tower in Paris. Did you know the Tokyo Tower is taller?
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700516/blogger-import/8f70573959853e875b67.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700525/blogger-import/9dd28fa612c69d2c3468.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700532/blogger-import/6ff3946132c152af3682.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700542/blogger-import/104660bde290ae8b94d3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787494092%2Fblogger-import%2F6ff3946132c152af3682.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492759%2Fblogger-import%2F8f70573959853e875b67.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We stumbled upon this gorgeous park and Mike was so patient when I wanted to take 1,000 photos. 
 
