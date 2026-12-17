@@ -1,13 +1,26 @@
 ---
-title: "A poop museum, winding alleys, Godzilla, and a surprise sunset with lightshow!"
+title: A poop museum, winding alleys, Godzilla, and a surprise sunset with lightshow!
 date: 2024-12-16
 categories:
   - bamboo-bulgogi
 order: 7
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787496548/blogger-import/def600ef342374f60702.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787493328/blogger-import/7860d0e2f843e88243e2.jpg
+  teaser_focal_x: 50
+  teaser_focal_y: 31
+  overlay_focal_x: 50
+  overlay_focal_y: 30
+  overlay_filter: 0
 tags:
   - Japan
+  - Museums
+  - Trains
+  - Food
+  - Sunset
+  - Godzilla
 location:
-  name: "Shinjuku, Tokyo"
+  name: Shinjuku, Tokyo
   lat: 35.6938
   lng: 139.7036
 ---
