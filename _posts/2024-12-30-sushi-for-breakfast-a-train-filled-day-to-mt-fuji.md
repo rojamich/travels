@@ -1,13 +1,21 @@
 ---
-title: "Sushi for breakfast & a train-filled day to Mt. Fuji"
+title: Sushi for breakfast & a train-filled day to Mt. Fuji
 date: 2024-12-19
 categories:
   - bamboo-bulgogi
 order: 10
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787505641/blogger-import/61cce89101d989e9c8e3.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787504294/blogger-import/865489e224b02cdcda7d.jpg
+  teaser_focal_x: 50
+  teaser_focal_y: 53
+  overlay_filter: 0
 tags:
   - Japan
+  - Trains
+  - Mountains
 location:
-  name: "Mt Fuji, Japan"
+  name: Mt Fuji, Japan
   lat: 35.3606
   lng: 138.7274
 ---
