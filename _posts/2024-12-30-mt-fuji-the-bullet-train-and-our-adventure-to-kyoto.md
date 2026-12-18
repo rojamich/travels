@@ -28,7 +28,7 @@ location:
 
 We woke up early and were resistant to leave this relaxing stay. As excited as we were for Kyoto, Lake Kawaguchi had been so good to us. We soaked in the onsen one last time and did some refreshing yoga before breakfast. 
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509426%2Fblogger-import%2Fe2d65a2d6397506b37ae.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509577%2Fblogger-import%2F9c062348a5127e9a32e6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%220%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509426%2Fblogger-import%2Fe2d65a2d6397506b37ae.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509577%2Fblogger-import%2F9c062348a5127e9a32e6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The lobby was a peaceful oasis at this time of morning and we decided to read a bit by the fire before moving on to our first stop of the day!
 
@@ -44,7 +44,7 @@ We were up at the top before we knew it and took in the sights of Mt. Fuji on a 
 
 Mike took in the views with this lovely little lady. 
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497325%2Fblogger-import%2Fd03d596ba9e9e56d246b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507180%2Fblogger-import%2F0fdd2ec7842ae2036499.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2299%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497325%2Fblogger-import%2Fd03d596ba9e9e56d246b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507180%2Fblogger-import%2F0fdd2ec7842ae2036499.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We took in every moment here and could scarcely believe our time here was coming to an end. We grabbed our bags and headed to the shuttle. A couple was waiting there and I had my big green bag on my back. They asked if Mike and I were backpacking here and I said no, this is just our stuff lol. We have seen SO MANY roller bags here! With how many sets of stairs, crowds, uneven steps and trains, I cannot imagine having a roller bag here!
 
@@ -66,7 +66,7 @@ We arrived in Kyoto and had to transfer to a local line. Unfortunately, this mea
 
 We found the fare adjustment office and braced ourselves for the worst (a major fee). The man listened patiently to our story (in Japanese) and gave us a kindly smile while he handed us a new ticket like it was nothing and no problem at all. We decided we would look into adopting him as our grandfather. 
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492484%2Fblogger-import%2F653533b971bb668ea4ff.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500709%2Fblogger-import%2Fae96be1b3d3bd6f86900.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2215%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492484%2Fblogger-import%2F653533b971bb668ea4ff.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2225%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500709%2Fblogger-import%2Fae96be1b3d3bd6f86900.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We did it! We made it to Kyoto! Please enjoy these amusing photos of interesting vending machines. Left, you'll see one that will serve you hot pizza, danishes, or sandwiches. To the right, you'll see gourmet dog treats!
 
@@ -74,7 +74,7 @@ We managed to have another bummer interaction with an employee of our hotel and 
 
 We found a delicious local spot to enjoy some pork dumplings and started to check out the area.
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510436%2Fblogger-import%2F43f8083c760ff6114f38.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787508689%2Fblogger-import%2F1749ebbd4ea10838e852.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2229%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510436%2Fblogger-import%2F43f8083c760ff6114f38.jpg%22%7D%2C%7B%22x%22%3A%2246%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787508689%2Fblogger-import%2F1749ebbd4ea10838e852.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The crab's legs move!!
 
@@ -82,7 +82,7 @@ The crab's legs move!!
 
 We wove through the crowds of this local marketplace and took in the sights (and smells, there's a lot of seafood here).
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493453%2Fblogger-import%2Ff7b4f2c26d1a18fa1e5b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491111%2Fblogger-import%2Ff197619f92cc679ba78f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%220%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493453%2Fblogger-import%2Ff7b4f2c26d1a18fa1e5b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491111%2Fblogger-import%2Ff197619f92cc679ba78f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We found a local duty-free shop and found some fun snacks of odd flavors. Yes, this section is just for matcha. 
 
@@ -90,7 +90,7 @@ We found a local duty-free shop and found some fun snacks of odd flavors. Yes, t
 
 On our way back, we found a vending machine that serves hot ramen!
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502837%2Fblogger-import%2F8760e3e15c8779563767.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504864%2Fblogger-import%2Fb50fdd6f44081ab7a851.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2233%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502837%2Fblogger-import%2F8760e3e15c8779563767.jpg%22%7D%2C%7B%22x%22%3A%2268%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504864%2Fblogger-import%2Fb50fdd6f44081ab7a851.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We called it a night and got into our cozy/breathable hotel pajamas and enjoyed the new KitKat!
 
