@@ -66,7 +66,7 @@ We arrived in Kyoto and had to transfer to a local line. Unfortunately, this mea
 
 We found the fare adjustment office and braced ourselves for the worst (a major fee). The man listened patiently to our story (in Japanese) and gave us a kindly smile while he handed us a new ticket like it was nothing and no problem at all. We decided we would look into adopting him as our grandfather. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701814/blogger-import/653533b971bb668ea4ff.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701824/blogger-import/539acd527f2150a33262.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701830/blogger-import/ae96be1b3d3bd6f86900.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701840/blogger-import/1e28360b8b0e51d2cc88.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492484%2Fblogger-import%2F653533b971bb668ea4ff.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500709%2Fblogger-import%2Fae96be1b3d3bd6f86900.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We did it! We made it to Kyoto! Please enjoy these amusing photos of interesting vending machines. Left, you'll see one that will serve you hot pizza, danishes, or sandwiches. To the right, you'll see gourmet dog treats!
 
@@ -74,19 +74,15 @@ We managed to have another bummer interaction with an employee of our hotel and 
 
 We found a delicious local spot to enjoy some pork dumplings and started to check out the area.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701850/blogger-import/43f8083c760ff6114f38.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701859/blogger-import/8676f53fec81292b2f5c.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701869/blogger-import/1749ebbd4ea10838e852.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701878/blogger-import/8948db3d08c3fdd0a7fe.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510436%2Fblogger-import%2F43f8083c760ff6114f38.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787508689%2Fblogger-import%2F1749ebbd4ea10838e852.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The crab's legs move!!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701887/blogger-import/22986fc071c570c62db3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701896/blogger-import/f7e166fe81664461867b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701900/blogger-import/69dcbf34c4eff1860a41.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701904/blogger-import/9469ee77ccf63cca7b77.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701909/blogger-import/7d6d1c0da9dcedf8c368.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701920/blogger-import/80aed3fe0f7152006e8d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500491%2Fblogger-import%2F22986fc071c570c62db3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497120%2Fblogger-import%2F69dcbf34c4eff1860a41.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787501976%2Fblogger-import%2F7d6d1c0da9dcedf8c368.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We wove through the crowds of this local marketplace and took in the sights (and smells, there's a lot of seafood here).
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701930/blogger-import/b1bacac00ceb0dfee1e2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701940/blogger-import/f7b4f2c26d1a18fa1e5b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701950/blogger-import/ab62fe71ceaf7007b041.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701959/blogger-import/f197619f92cc679ba78f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493453%2Fblogger-import%2Ff7b4f2c26d1a18fa1e5b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491111%2Fblogger-import%2Ff197619f92cc679ba78f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We found a local duty-free shop and found some fun snacks of odd flavors. Yes, this section is just for matcha. 
 
@@ -94,22 +90,16 @@ We found a local duty-free shop and found some fun snacks of odd flavors. Yes, t
 
 On our way back, we found a vending machine that serves hot ramen!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701981/blogger-import/11ed11a282da0e8a56a7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701984/blogger-import/8760e3e15c8779563767.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701988/blogger-import/b50fdd6f44081ab7a851.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785701998/blogger-import/c09c3fac871df08f894c.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502837%2Fblogger-import%2F8760e3e15c8779563767.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504864%2Fblogger-import%2Fb50fdd6f44081ab7a851.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-We called it a night and got into our cozy/breathable hotel pajamas and enjoyed the new kitkats!
+We called it a night and got into our cozy/breathable hotel pajamas and enjoyed the new KitKat!
 
-See the following flavors:
+**See the following flavors:**
 
-Peanut butter
-
-White chocolate (Mike's favorite).
-
-Salted caramel
-
-Strawberry with chocolate (my favorite)
-
-Hazelnut
-
-and classic.
-
-Not pictured was the crepe flavor (SO good).
+* Peanut butter
+* White chocolate (Mike's favorite).
+* Salted caramel
+* Strawberry with chocolate (my favorite)
+* Hazelnut
+* and classic.
+* Not pictured was the crepe flavor (SO good).
