@@ -1,13 +1,28 @@
 ---
-title: "A bamboo grove, the Tenryu-ji Temple, and a Monkey park!!"
+title: A bamboo grove, the Tenryu-ji Temple, and a Monkey park!!
 date: 2024-12-24
 categories:
   - bamboo-bulgogi
 order: 15
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787509454/blogger-import/362c1a0f055ec7ecc082.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787502603/blogger-import/15189a821c16194751e4.jpg
+  teaser_focal_x: 50
+  teaser_focal_y: 66
+  overlay_focal_x: 50
+  overlay_focal_y: 42
+  overlay_filter: 0
 tags:
   - Japan
+  - Stairs
+  - Sight-Seeing
+  - Architecture
+  - Tours
+  - Sunrise
+  - Trains
+  - Food
 location:
-  name: "Arashiyama, Kyoto"
+  name: Arashiyama, Kyoto
   lat: 35.0094
   lng: 135.6717
 ---
