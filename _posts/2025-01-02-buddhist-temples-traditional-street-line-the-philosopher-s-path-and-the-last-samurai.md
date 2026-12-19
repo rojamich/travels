@@ -86,12 +86,13 @@ We continued our walk and, if I haven't mentioned it, I love the manhole covers 
 
 We came across this picturesque park and one of my favorite signs to spot. Hey! I like water!
 
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787503210%2Fblogger-import%2F9c2afccb70704e9ed7e1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787490072%2Fblogger-import%2F69bddebc62c5960b882f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785703567/blogger-import/9c2afccb70704e9ed7e1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785703574/blogger-import/8502d423f4fb85f64944.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785703584/blogger-import/69bddebc62c5960b882f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785703593/blogger-import/0b84309ffcfe7c6ef854.jpg)
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785703603/blogger-import/56ca8fc7b137072ae141.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785703613/blogger-import/bf0476130aff9b359fba.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785703623/blogger-import/8a20c5e9928d14b0bfba.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785703632/blogger-import/8b634c0ede8d8810eebd.jpg)
 
-_\
-_
+
 
 This is the  Chionin Temple and where part of the film, "The Last Samurai" was filmed!
 
