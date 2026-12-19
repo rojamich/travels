@@ -49,7 +49,7 @@ As we approached it, it looked to be emerging from nature itself! This temple wa
 
 Mike loved this little fella and we decided that it's a depiction of Mike before his morning coffee XD
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787495425%2Fblogger-import%2Fab3f5dde916dfdfb8e10.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504173%2Fblogger-import%2F72f5c7f47345b7f6ef07.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502032%2Fblogger-import%2Ff6bcec2353ad31a93e9c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2231%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787495425%2Fblogger-import%2Fab3f5dde916dfdfb8e10.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504173%2Fblogger-import%2F72f5c7f47345b7f6ef07.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502032%2Fblogger-import%2Ff6bcec2353ad31a93e9c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The artistry was amazing with a massive dragon and we really enjoyed getting to see a palanquin because we had read about them in the book Shogun - easily our all-time favorite novel. 
 
@@ -91,15 +91,15 @@ We got to see monkeys sunbathing,
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785704560/blogger-import/f98ef3ed3323b2ba4e72.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785704567/blogger-import/972c6b83089f4d849670.jpg)
 
-Monkeys taking in the beauty,
+Monkeys taking in the beauty...
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785704588/blogger-import/9807b4fedb014b5b35f8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785704598/blogger-import/d31202f95132b1ee6f16.jpg)
 
-Monkeys checking out the watering hole,
+Monkeys checking out the watering hole...
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785704607/blogger-import/5e2fb7d3b8bdf56b005a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785704616/blogger-import/7fb2dc93b03ef99f1c87.jpg)
 
-Monkey's drinking water and 
+Monkey's drinking water and ...
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785704627/blogger-import/88d327d22a78b0ba72ae.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785704643/blogger-import/10cf82b2b441bd1d3dbb.jpg)
 
