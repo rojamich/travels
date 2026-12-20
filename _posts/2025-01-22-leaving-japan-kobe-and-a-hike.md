@@ -58,7 +58,7 @@ We made our way to Kobe China town which was huge, clean, and smelled of delicio
 
 [](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707406/blogger-import/6cc524a73aa019145036.jpg)We stopped at this stand that offered Kobe beef in various forms and Mike tried Kobe skewers while I got the Kobe beef sandwich - it was the best meat you will ever devour !!! The slices just melted in your mouth like perfection.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707463/blogger-import/12637072cb2c24ef358b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707474/blogger-import/2f9646c16f5d0cbcf1f6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707483/blogger-import/e0ffcdc49fd9e744485a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707487/blogger-import/1c04955022125fa9c2d8.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497623%2Fblogger-import%2F12637072cb2c24ef358b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493016%2Fblogger-import%2Fe0ffcdc49fd9e744485a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We enjoyed strolling around the rest of the stalls and taking in all they had to offer. 
 
@@ -80,15 +80,17 @@ Our very last stop in Japan was a hike that led to a waterfall! What a way to en
 
 The beginning of the hike was near the mouth of the train station so we were able to start right away! The stairs felt endless as they are my biggest fitness deficiency. The sun was out and warmed us up quickly!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707568/blogger-import/23fbc9761b7a8a7364de.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707578/blogger-import/cf765289db2fd9ec185f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707590/blogger-import/fb993c0c9044d431e003.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707600/blogger-import/1fd49d9b45e89b89c5cb.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787489313%2Fblogger-import%2F23fbc9761b7a8a7364de.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787487757%2Fblogger-import%2F1fd49d9b45e89b89c5cb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We got to see cute little mini waterfalls on the way up the hike and the sound of rushing water was all we could hear \*\**ahhh peace. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707607/blogger-import/3b646a92151a1a05caff.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707616/blogger-import/ad96510fec6f0c0d98db.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707621/blogger-import/9047f80d72bcaf46f925.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707632/blogger-import/f01440b501525a91bf16.jpg)
+
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492037%2Fblogger-import%2F3b646a92151a1a05caff.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787487757%2Fblogger-import%2F1fd49d9b45e89b89c5cb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The hike was only about 15 minutes so we quickly reached the top for a beautiful view of this twisting waterfall pool. It was very serene and rewarding. We stopped for a moment to appreciate it and the journey - feeling a little low to have to leave this wonderful country.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707654/blogger-import/ee48bdb7b41d1b5a0214.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707662/blogger-import/15fd5236d5306a00a4ab.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707671/blogger-import/f689243cbda4b0f9aff5.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707681/blogger-import/521b6bfd1d94e3dc2405.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491871%2Fblogger-import%2Fee48bdb7b41d1b5a0214.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787489088%2Fblogger-import%2Ff689243cbda4b0f9aff5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We admired how clear the water was on the way down and the way life grew around the water. 
 
@@ -98,9 +100,7 @@ It was time to get over to Osaka station so we could head to South Korea.
 
 Just another great reminder of the train station etiquette - I love how polite and respectful everyone seems to be to each other here. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707697/blogger-import/e82b5b77d8651c920f41.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707700/blogger-import/474c5b3e28a4ecd70734.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707706/blogger-import/9a8ed457c8a14d263da2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707718/blogger-import/e236bc6253e0aac67fe0.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510200%2Fblogger-import%2Fe82b5b77d8651c920f41.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787503241%2Fblogger-import%2Fe236bc6253e0aac67fe0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Yes, the airport is out away from the main island so we trained over the ocean to get to it!
 
@@ -114,15 +114,15 @@ We had one of the best and most filling airport meals of our lives at this airpo
 
 We did our best to see as much of Japan as possible during our 2.5-week stay! There is so much more to see but we soaked up our time here. The blue tags are the cities we visited!
 
-Our favorite cities in Japan were: Tokyo, Hasedera, Enoshima, and Hiroshima.
+**Our favorite cities** in Japan were: Tokyo, Hasedera, Enoshima, and Hiroshima.
 
-Our favorite foods were: Ramen and Kobe beef.
+**Our favorite foods were**: Ramen and Kobe beef.
 
 Jenna loved the Mont Blanc and soft-serve while Mike loved the Nigiri.
 
-The best experiences were our sushi-making class, dinner with our friends from Botswana, our traditional Fuji stay, the Hiroshima museum, train travel, cozy cafes, and seeing all the tori gates!
+**The best experiences** were our sushi-making class, dinner with our friends from Botswana, our traditional Fuji stay, the Hiroshima museum, train travel, cozy cafes, and seeing all the tori gates!
 
-Total miles walked: 160.14 miles
+**Total miles walked:** 160.14 miles
 
 That's like walking from Chula Visa, CA to Santa Clarita, CA!
 
