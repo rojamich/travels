@@ -79,9 +79,7 @@ We took time to see the city on the way back to the temple center and were still
 
 Now we can see the full effect of tourism in this area once the sun is fully up! Here are some before/after shots from when we initially arrived and about 2 hours later (7am vs 9am).
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785698990/blogger-import/362030fab8fd0438cd75.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699000/blogger-import/553463aaee7ce6dffcb5.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699011/blogger-import/65e8164ced116db57b7d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699018/blogger-import/41916cff103d04875a5e.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699026/blogger-import/87e9907caeb3c2136054.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699036/blogger-import/ae40d24505f8a12a8557.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491628%2Fblogger-import%2F362030fab8fd0438cd75.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787494889%2Fblogger-import%2F65e8164ced116db57b7d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787496415%2Fblogger-import%2F87e9907caeb3c2136054.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 They love strawberry-flavored snacks here! I swear, in Tokyo, you don't have to travel more than a block or two to find it. 
 
@@ -89,7 +87,11 @@ All the stalls were open by then and we made sure to stop and try nearly every s
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492233%2Fblogger-import%2Ff1e1c1bde6a9d0ed1247.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509172%2Fblogger-import%2Fb8ac8b095418f4be85e8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500220%2Fblogger-import%2F1a92fcaf1e4edef9a08c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-These were like fluffy donuts! Mike had custard dipping sauce and I got caramel/whipped cream dipping sauce. 
+These were like fluffy donuts! Mike had custard dipping sauce and I got caramel/whipped cream dipping sauce.
+
+{% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutube.com%2Fshorts%2F2S5fhxsLet0%22%7D %}
+
+ The production process was oddly satisfying to watch!
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699096/blogger-import/63fb920d048fdb5d951b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699102/blogger-import/cca26934d75b370992dc.jpg)
 
