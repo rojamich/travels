@@ -22,7 +22,7 @@ We intended to follow our Rick Steves Tour app but when it didn’t immediately 
 
 We navigated our way through a maze of hallways and finally found her! We were the first people to look upon her this day! According to the app, it took three years to paint the Mona Lisa.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675040/blogger-import/f52cdffe5a983eb3aad8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675057/blogger-import/eaa2edf781a78c56f464.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675061/blogger-import/c85ced82e9812750f028.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675071/blogger-import/b829f1b48a5098c10a80.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675057%2Fblogger-import%2Feaa2edf781a78c56f464.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675071%2Fblogger-import%2Fb829f1b48a5098c10a80.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We restarted the museum (allegedly, the largest in the world!) and listened to the fabulous Rick Steve’s Tour that walked us through everything from ancient pottery to Renaissance paintings to Greek Statues. Here you will see Michael very excited about the Hercules pottery lol.
 

@@ -20,10 +20,7 @@ Of course, we had a Rick Steve’s audio tour, which helped us understand just w
 
 What struck me most was seeing unfinished works of Michelangelo. It showed how far he went to create David. I loved hearing how he didn’t mold the stone around what image he wanted to create or even outline what artwork he set out to do. He believed the stone held the sculpture inside of it, and it was just his job to chip it free. Another reward of seeing the unfinished pieces, entitled Michelangelo’s slaves, was that it showed steps of creation
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675178/blogger-import/7dd0decb9933aec2a993.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675196/blogger-import/e52547dfbc75c5b9df84.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675200/blogger-import/b01d2eb4eb347ea525e3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675215/blogger-import/3753cdacbcecedddfa70.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675196%2Fblogger-import%2Fe52547dfbc75c5b9df84.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675215%2Fblogger-import%2F3753cdacbcecedddfa70.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The Accademia is where we also saw something unexpected and wonderfully amazing! This is said to be the first upright piano! Piano forte means soft and loud in Italian which is how they described how you could hit the strings!
 
@@ -34,7 +31,4 @@ The Accademia is where we also saw something unexpected and wonderfully amazing!
 
 We really got a kick out of seeing how full the city got later in the day so we made sure to get a photo at 8am and a photo at 4pm.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675239/blogger-import/1d384d196058423b8a05.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675256/blogger-import/f5d944e86fe0cdb21f7c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675261/blogger-import/2a7fa6faab2142236db7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675276/blogger-import/b64dfe3e7db3f44765a2.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675256%2Fblogger-import%2Ff5d944e86fe0cdb21f7c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675276%2Fblogger-import%2Fb64dfe3e7db3f44765a2.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

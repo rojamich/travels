@@ -24,15 +24,7 @@ After grabbing coffee and a light breakfast, we headed to our first flight to SF
 
 San Francisco was a total win! We had a pass to the Admiral club and were able to kickback and spread out. Not to mention the snacks! We had avocado toast with eggs, prosciutto, and salmon (well, Mike had the meats lol). Yogurt, coffee, tea, crackers, and fruit filled us up nicely while we read and charged our devices for our upcoming, long flight.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715831/blogger-import/1aadb08d3622bed05069.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715831/blogger-import/1aadb08d3622bed05069.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715834/blogger-import/4a2b87af873b3aa5d48b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715834/blogger-import/4a2b87af873b3aa5d48b.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715831%2Fblogger-import%2F1aadb08d3622bed05069.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715834%2Fblogger-import%2F4a2b87af873b3aa5d48b.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I need to make some avocado toast at home sometime! Because we booked through a partner airline, we didn't get real-time updates from the app. Luckily, we had our boarding passes printed and could see flight time was 1140. We decided to leave the lounge a little early with enough time to get snacks and water ahead of the flight. As we packed up to leave, we received an email stating boarding had begun for our flight😮! We were so used to looking at the app that displays the boarding time, we mistook the printed flight time for the boarding time! We rushed to gather our things and hustled to the gate (which ended up being much further away than we anticipated). That's when Mike and I heard the announcement "Final boarding call" for the first time in our lives! 10/10 would not recommend. Thankfully, we were not the last to board, but we felt bad as the staff were not happy. Not a fun experience. 
 
@@ -48,10 +40,7 @@ This was our 13-hour flight - we were supposed to sleep a lot to stave off the j
 
 This flight had some solid food!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715837/blogger-import/0c6f40df9dbeb0601e66.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715837/blogger-import/0c6f40df9dbeb0601e66.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715841/blogger-import/0be6606522b18462bea0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715841/blogger-import/0be6606522b18462bea0.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715837%2Fblogger-import%2F0c6f40df9dbeb0601e66.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715841%2Fblogger-import%2F0be6606522b18462bea0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were fed 3 times on this flight! Pork, rice, and a lot of boiled and steamed veggies! It was actually really good! The flight attendant showed us which items were to be mixed and drizzled. The random snack was a Hot Pocket XD. A passenger asked what it was, and the flight attendant described it as a ham and cheese burrito! It was a pepperoni hot pocket, haha. 
 

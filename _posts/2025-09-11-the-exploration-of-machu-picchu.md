@@ -49,72 +49,29 @@ We packed up and headed downstairs for some hotel breakfast. It wasn't bad, I en
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713768/blogger-import/65c81ff80ec6d91eea81.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713778/blogger-import/61cea4aa81b1a86b6ebb.jpg)
 
-We stored our bags with the hotel for the day, and our tour guide met us to lead us to the bus line - he had our full tour guide waiting for us at Machu Picchu. I think we could've found this line by ourselves lol. 
+We stored our bags with the hotel for the day, and our tour guide met us to lead us to the bus line - he had our full tour guide waiting for us at Machu Picchu. I think we could've found this line by ourselves lol.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713787/blogger-import/f693783f8c06122acd21.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713797/blogger-import/4bcf9ef953728b6034bc.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713810/blogger-import/11d4c39127327f924473.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713814/blogger-import/3eaf3513a198564d6ac5.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713797%2Fblogger-import%2F4bcf9ef953728b6034bc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713814%2Fblogger-import%2F3eaf3513a198564d6ac5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The bus ride was an easy one with gorgeous views! The drivers were seemingly experts at navigating the winding turns with steep drop-offs. 
 
 Disembarking the bus, we had to wiggle our way through the crowds in the warm sunlight. We weren't sure who our guide would be and had to look around for someone who happened to be looking for Michelle Rojas. That's right, they pronounce Mike's name as Michelle here - which is why he goes by Miguel lol. I found a spot in the entry line while Mike located our soft-spoken guide, almost whispering "Michelle Rojas". She (Judy) was less than 5 feet tall, and we got her in line with us. Once through, she ensured we didn't need the restroom, water, or sunscreen. Unfortunately, we had planned for cold, not bringing the sunscreen that was at the hotel. She gave us some of her stash, how kind!
 
-  
-
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713819/blogger-import/1e38fa1b0766f6b86bae.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713830/blogger-import/c8440b5e752cb58a34dd.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713840/blogger-import/0df5f58a08e576981836.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713850/blogger-import/791c742e787277e6c7f9.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713861/blogger-import/7db62a517b702a8c505b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713868/blogger-import/0ca2dda246a00615591e.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713830%2Fblogger-import%2Fc8440b5e752cb58a34dd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713850%2Fblogger-import%2F791c742e787277e6c7f9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713868%2Fblogger-import%2F0ca2dda246a00615591e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The first stop had a little line formed up that dispersed afterwards, thankfully! Here, we were able to see where they kept their food storage. She patiently took photos of us here and whispered that there were even better viewpoints. So we didn't get bogged down on the first stop!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713883/blogger-import/6f45c93b17c57cb7afee.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713892/blogger-import/7ef40c6e71db4f9480d4.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713902/blogger-import/c2bd06e36b28af6f3374.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713912/blogger-import/ebc3dfad9f810bfe5021.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713892%2Fblogger-import%2F7ef40c6e71db4f9480d4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713912%2Fblogger-import%2Febc3dfad9f810bfe5021.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Machu Picchu, she advised, means grandfather mountain. She showed us the Incan face outlined by the mountain as well! It was really cool that she had laminated photos to show us what she was explaining. We also learned that the mountain is all granite, naturally, and sits on a quarry! They brought all the soil in from Cusco through the Inca Trail via llamas! The Incas also chose this location because it is at the edge of the cloud forest and was excellent for fortification.
 
-The conquistadors never found Machu Picchu. They didn't go further into the cloud forest because those who resided there practiced cannibalism. What do I mean by cloud forest? There is Duality Mountain just across from Machu Picchu, which is typically covered in clouds and has consistent rain. Other mountains were too steep to build a community in. 
+The conquistadors never found Machu Picchu. They didn't go further into the cloud forest because those who resided there practiced cannibalism. What do I mean by cloud forest? There is Duality Mountain just across from Machu Picchu, which is typically covered in clouds and has consistent rain. Other mountains were too steep to build a community in.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713919/blogger-import/5b589758f39773f50760.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713928/blogger-import/0a58bd3e2aefd14e0c2f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713941/blogger-import/c390bcbf4eab4d91d67e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713946/blogger-import/87de4c63bbcd21161513.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713950/blogger-import/dd5aaaba5974e6c5fa08.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713956/blogger-import/a6c62e4349bd4f3b1953.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713964/blogger-import/258f62a2ffbbeb8c5adb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713964/blogger-import/258f62a2ffbbeb8c5adb.jpg)  
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713928%2Fblogger-import%2F0a58bd3e2aefd14e0c2f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713946%2Fblogger-import%2F87de4c63bbcd21161513.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713956%2Fblogger-import%2Fa6c62e4349bd4f3b1953.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713964%2Fblogger-import%2F258f62a2ffbbeb8c5adb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We reached the coveted photography spot where she took about 100 photos of us! Truthfully, she took our photos all over the place! We were so grateful to have her as our guide. About a week before, Mike read that it was advised to have one, and so we booked her! We would have no idea what we were looking at otherwise!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713979/blogger-import/f370860b305a725ad2ba.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713990/blogger-import/bcd998cf7b3cf851b6e4.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714001/blogger-import/e157d185731c9e12fa10.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714010/blogger-import/fdfe9d1a4ee446d16fb1.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714018/blogger-import/e1e158fe80f60fb7440d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714029/blogger-import/ebc08844e6e66f1f7bc3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713990%2Fblogger-import%2Fbcd998cf7b3cf851b6e4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714010%2Fblogger-import%2Ffdfe9d1a4ee446d16fb1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714029%2Fblogger-import%2Febc08844e6e66f1f7bc3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Judy showed us the original Inca Trail, where people can trek to Machu Picchu! It's a 4 to 5-day venture. We watched llamas sprint down that trail in that moment! I wish I could show you the video because they're so cute galloping along.
 
@@ -124,15 +81,9 @@ Judy showed us the original Inca Trail, where people can trek to Machu Picchu! I
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714035/blogger-import/feefb91a3c405809bfa8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714045/blogger-import/8036ac97f1e984435841.jpg)
 
-Judy then taught us that they sometimes sacrificed black llamas because you can see one outlined in the Milky Way. 
+Judy then taught us that they sometimes sacrificed black llamas because you can see one outlined in the Milky Way.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714055/blogger-import/62ebaaa4ae964aa462db.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714066/blogger-import/48113914ddf2ab7f1b81.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714079/blogger-import/6efdb3128019aee8710d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714087/blogger-import/28b263a3dcd75460a600.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714066%2Fblogger-import%2F48113914ddf2ab7f1b81.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714087%2Fblogger-import%2F28b263a3dcd75460a600.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were able to take a photo here in the gateway to Machu Picchu! They had guards along the trail to check you went the right route (it's split into circuits) and make sure you didn't stray from the trail. 
 
@@ -141,12 +92,9 @@ We were able to take a photo here in the gateway to Machu Picchu! They had guard
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714098/blogger-import/6b4fcb931a70d9e87105.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714115/blogger-import/7b03d30af4361d7bca2d.jpg)
 
-The roofs here are no longer, but this is what they used to look like. 
+The roofs here are no longer, but this is what they used to look like.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714122/blogger-import/5210edb8b0249ed3e08b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714131/blogger-import/4ca7325c603795c5412a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714142/blogger-import/fa5dcc96587ca2fbbc13.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714150/blogger-import/5dd04539ef6f11aaf5e5.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714131%2Fblogger-import%2F4ca7325c603795c5412a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714150%2Fblogger-import%2F5dd04539ef6f11aaf5e5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 While we were led through the site, we found Vizcachas sleeping in the stones (related to chinchillas). It was starting to get realllllly toasty at this point.
 
@@ -155,37 +103,9 @@ While we were led through the site, we found Vizcachas sleeping in the stones (r
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714154/blogger-import/7c76e07500afa0c91f48.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714157/blogger-import/f0bb143af2fe202e6cb8.jpg)
 
-Here, we could see the structures were built in a trapezoidal shape to survive torrential rain and earthquakes! How interesting! They also buried people here in the mountains (as opposed to burying the royalty in the Sacred Valley. Roughly 1,000 people could live here at once. The Shamans would live here year-round, but Incas only made the pilgrimage here during the dry season. 
+Here, we could see the structures were built in a trapezoidal shape to survive torrential rain and earthquakes! How interesting! They also buried people here in the mountains (as opposed to burying the royalty in the Sacred Valley. Roughly 1,000 people could live here at once. The Shamans would live here year-round, but Incas only made the pilgrimage here during the dry season.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714164/blogger-import/edfbd2162f518198b6c0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714174/blogger-import/d19d93b20d120001fe8e.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714184/blogger-import/4bfaac26826c1f1f498b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714195/blogger-import/00759f39894940e41c33.jpg)
-
-  
-
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714203/blogger-import/e03f4bca71154a9eff97.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714203/blogger-import/e03f4bca71154a9eff97.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714211/blogger-import/09c5a3498a894beb2f2e.jpg) ![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714221/blogger-import/ee8b715effb3c8407bb0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714231/blogger-import/70f9b23abfa7761e8912.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714242/blogger-import/fd0687eef215413cce44.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714249/blogger-import/524da1a83c9062202212.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714259/blogger-import/5f2e7ac0cf51b92f55b2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714268/blogger-import/ff93191bc60c0dcb0821.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714276/blogger-import/c8b7f09c7a70782fa980.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714284/blogger-import/4ca2ae90d6996f6e2837.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714295/blogger-import/53ff2ee7fe5315943888.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714304/blogger-import/26b8a40b7c558f9730bf.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714313/blogger-import/d24e0cf3e6019589a1bc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714324/blogger-import/22cd5dc90a3d349f99d2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714335/blogger-import/bb2ad6f4a3eb52c8c8df.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714343/blogger-import/e131af549120e134bdd6.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714174%2Fblogger-import%2Fd19d93b20d120001fe8e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714195%2Fblogger-import%2F00759f39894940e41c33.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714211%2Fblogger-import%2F09c5a3498a894beb2f2e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714221%2Fblogger-import%2Fee8b715effb3c8407bb0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714249%2Fblogger-import%2F524da1a83c9062202212.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714268%2Fblogger-import%2Fff93191bc60c0dcb0821.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714284%2Fblogger-import%2F4ca2ae90d6996f6e2837.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714304%2Fblogger-import%2F26b8a40b7c558f9730bf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714324%2Fblogger-import%2F22cd5dc90a3d349f99d2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714343%2Fblogger-import%2Fe131af549120e134bdd6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This is the Sun temple, which holds a sundial for timing the solstice. The plexiglass is covering a mummy mausoleum! We walked past their botanical garden to view their compasses, main temple, shaman's house, and you can even see the stone they had cut from to use for construction! They had a unique way of building (no mortar), which allowed the pieces to fit perfectly together. 
 
@@ -196,11 +116,7 @@ This is the Sun temple, which holds a sundial for timing the solstice. The plexi
 
 This spot used to hold a monument, but too many people touched it, and they used to land helicopters here...
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714361/blogger-import/3f67037d4ba2352bd377.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714365/blogger-import/d4e2ed7fde2c49c58bc1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714368/blogger-import/a104268622fa308a8c70.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714371/blogger-import/24fd15324f8d7a06f5bb.jpg)  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714365%2Fblogger-import%2Fd4e2ed7fde2c49c58bc1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714371%2Fblogger-import%2F24fd15324f8d7a06f5bb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Many of the rocks and structures have been destroyed by trees growing through the stones. This is the Temple of the Condor (recall the last blog that spoke of the Condor's significance), you can see the wings in the structure's shape! There is an altar inside, mummies were temporarily kept here in those large, rectangular crevices, and mummies were also located underneath, in the cave.   
   
@@ -210,10 +126,7 @@ Many of the rocks and structures have been destroyed by trees growing through th
 
 We finished out the tour and got in an extremely long line for the bus back. Thankfully, it moved quickly! They really have this site and transportation running like a well-oiled machine!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714384/blogger-import/a42ea9c6ffed6d72021e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714396/blogger-import/7f1b672a5c553be2f2f6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714405/blogger-import/fc48ec681db54ac4d28a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714417/blogger-import/7c6103c21df8f0110f33.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714396%2Fblogger-import%2F7f1b672a5c553be2f2f6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714417%2Fblogger-import%2F7c6103c21df8f0110f33.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Completely wiped out, we enjoyed a delicious "Machu Picchu Style Pizza" and our waitress even brought us spicy sauce and ranch! We haven't even had ranch in another country before! We had a completely obnoxious couple next to us at dinner who were loudly facetiming people while everyone was quietly enjoying dinner. This becomes important later. 
 
@@ -231,17 +144,7 @@ We picked up our bags from the hotel, grabbed a coffee and a snack at a local re
 
 We tried to switch our train to an earlier one, but it wasn't allowed same day. A gorgeous train we had spotted earlier pulled up in front of us as we queued up to board. Are we really on that magnificent train??
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714501/blogger-import/ec4d5a701cad87b61866.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714519/blogger-import/2963655056794c92ca0c.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714539/blogger-import/273a1f668b080f276fbd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714557/blogger-import/d87f717ade2450b23609.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714557/blogger-import/d87f717ade2450b23609.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714572/blogger-import/1a2ba715d1c5742effbe.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785714590/blogger-import/223034d838e842753866.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714519%2Fblogger-import%2F2963655056794c92ca0c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714557%2Fblogger-import%2Fd87f717ade2450b23609.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785714590%2Fblogger-import%2F223034d838e842753866.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Nope! What a tease lol! They led us around it to a (still spacious and comfy) train. We got cozy for the 5-hour train ride while listening to our audiobook and admiring the views.
 

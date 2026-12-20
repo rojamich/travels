@@ -26,13 +26,7 @@ location:
 
 After struggling to pull myself away from the view at our Airbnb
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680366/blogger-import/921c7c558c790c33ee88.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680375/blogger-import/11532f48e0582f3a50f1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680378/blogger-import/34b8eeaacbdcdb776da2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680381/blogger-import/34cd98193a46c00e461c.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680375%2Fblogger-import%2F11532f48e0582f3a50f1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680381%2Fblogger-import%2F34cd98193a46c00e461c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We headed downtown to eat and see the sights!
 

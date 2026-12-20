@@ -66,11 +66,11 @@ An example would be that you have to walk across the street with confidence or c
 
 Our next stop would be directly in the middle of the busy shopping area, a medieval, Eastern Orthodox church sits, looking very out of place!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684969/blogger-import/ba3302340923a3ec181b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684980/blogger-import/a8c0c8ab630176061685.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684989/blogger-import/3eadd8f58c6fd58cf4c7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684998/blogger-import/5dd6858d28ffcd1ded8b.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684980%2Fblogger-import%2Fa8c0c8ab630176061685.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684998%2Fblogger-import%2F5dd6858d28ffcd1ded8b.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Looking to the left, through the shopping area, I was startled to see the grand view of the Acropolis! It was INCREDIBLE to see it and all its glory overlooking the city. I didn't expect to be able to see it from here in the middle of downtown.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685002/blogger-import/e389a16e352a9023322f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685011/blogger-import/581f6436021bfd15d85f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685015/blogger-import/8bae90ad301aec6e04de.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685019/blogger-import/a469fa016a3f477a42c4.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685011%2Fblogger-import%2F581f6436021bfd15d85f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685019%2Fblogger-import%2Fa469fa016a3f477a42c4.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The next major square holds Athens' grand cathedral. Its draped by shops and the major metro station that stands here.
 
@@ -86,7 +86,7 @@ We were able to walk down some of the alleyways which were just absolutely charm
 
 We took a break for lunch to try some authentic Greek food! The restaurant hosts stand directly in front of the business and try to usher people inside (every shop does this actually) and we found the one we were looking for. Our research told us Moussaka was a must try here and Mike adventurously ordered it! I was excited to try a Greek salad IN Greece and added chicken to it for additional protein.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685154/blogger-import/2234d59afad7edf17854.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685163/blogger-import/44eeef412a1edcb25847.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685172/blogger-import/98d1782c80132cc43c69.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685181/blogger-import/f93f894d965c629dd02f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685163%2Fblogger-import%2F44eeef412a1edcb25847.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685181%2Fblogger-import%2Ff93f894d965c629dd02f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I tried the Moussaka as well and it tasted like lasagna (yum!) Mike also tried the local beer. Belgian is still his favorite by a landslide - sorry Germany. But Mythos was good! Our lunch spot was directly across from Hadrian's Library and we snuck a peek on the way to our next stop in the Rick Steve's walking tour.
 

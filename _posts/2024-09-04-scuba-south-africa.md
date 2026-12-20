@@ -29,9 +29,7 @@ The next morning we woke bright and early for our 6am pickup by the scuba staff 
 
 On our way into town, we were shocked to see the very baboons we had been warned about! Just walking down the street like an every day raccoon occurrence! Sitting on top of buildings, curiously peeking into cars, and watching the sunrise on the walls, it was certainly a sight to see.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691489/blogger-import/8d3417f4bf9a37608156.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691499/blogger-import/34e7c02d5e62feeb022f.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691508/blogger-import/6727cfa81c9d2c7b5d84.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691517/blogger-import/13400c71b9808b41bf45.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691531/blogger-import/8069ff601120d499a28c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691551/blogger-import/1e3b72e062d4512af087.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691499%2Fblogger-import%2F34e7c02d5e62feeb022f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691517%2Fblogger-import%2F13400c71b9808b41bf45.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691551%2Fblogger-import%2F1e3b72e062d4512af087.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were scheduled to do a refresher dive to go over some skills before diving again. The recommended dive requires a max of six months since you last dove and we had dove just over that in Costa Rica so we were grateful for the opportunity to get familiar with the gear again. 
 

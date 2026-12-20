@@ -27,10 +27,7 @@ After crashing at about 8pm the night before, we couldn't sleep a wink past 230a
 
 After a great workout, we headed home to make breakfast! The views from the balcony were so cool! We are on the 4th floor (no elevator!) In Germany, the first floor is zero. So technically, here we are on the third floor and can see the Frankfurt skyline from here!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681443/blogger-import/56cacddf592011b51976.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681445/blogger-import/ed9de69a0ee0265da84d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681448/blogger-import/2140797587fff5ec4865.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681451/blogger-import/e1acc21d91686e086b70.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681445%2Fblogger-import%2Fed9de69a0ee0265da84d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681451%2Fblogger-import%2Fe1acc21d91686e086b70.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We headed out to explore the city and enjoyed their interesting statues! We found a really beautifully landscaped city park (there are so many of them here) and everything is so green to our surprise! How cool is this park?!
 
@@ -52,10 +49,7 @@ We headed over to downtown and walked through a massive city park and were chase
 
 It was so funny, the were REALLY mad! Wondering if they were protecting a nest or something... We made our way over to the castle in the middle of town which had more cool statues surround it, more amazing landscaping and TWO huge churches next to it!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681488/blogger-import/1dbf6557d967f9e98224.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681497/blogger-import/069681e81602ff2e0244.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681507/blogger-import/5bf2304971bd7b14fc9c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681517/blogger-import/249857c2ac963065c6d7.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681497%2Fblogger-import%2F069681e81602ff2e0244.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681517%2Fblogger-import%2F249857c2ac963065c6d7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Next, we "stumbled upon" a gelato shop, oh no! I tried the Cannoli and blueberry flavors! They were simply fantastic! Mike had coffee flavored. Definitely going to have to revisit that!
 
@@ -72,10 +66,7 @@ I asked Mike if this counts as us visiting Russia!? He didn't go for it... 
 
 On our walk home we found a cool castle bridge! And marveled at the differences in rooves here!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681557/blogger-import/7fad87381b7ee78d604b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681567/blogger-import/66db6e18f6bf41cdb30c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681574/blogger-import/479ee52df7d051e050df.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681583/blogger-import/cf394f900414c8adb2bf.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681567%2Fblogger-import%2F66db6e18f6bf41cdb30c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681583%2Fblogger-import%2Fcf394f900414c8adb2bf.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We enjoyed the Indian food in town where the hostess fluently spoke seven different languages! Amazing! We heard her greeting and chatting with guests in several of them and would easily switch between English and German when talking to us.  
   

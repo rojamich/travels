@@ -24,9 +24,7 @@ location:
   lat: -23.9884
   lng: 31.5547
 ---
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692532/blogger-import/5d2fff39638a5e053d44.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692546/blogger-import/8554be85e9b531cb79d1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692555/blogger-import/fc588bca8588568dfd5c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692564/blogger-import/71004135f2dfc6d523db.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692572/blogger-import/260bf7890b9ac2cd7c37.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692581/blogger-import/4cf4d5a88d42a6e28600.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692592/blogger-import/e53128069eee90689cb7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692595/blogger-import/253f26c934259bea2fb6.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692546%2Fblogger-import%2F8554be85e9b531cb79d1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692564%2Fblogger-import%2F71004135f2dfc6d523db.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692581%2Fblogger-import%2F4cf4d5a88d42a6e28600.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692595%2Fblogger-import%2F253f26c934259bea2fb6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is the hotel we stayed in during our time in Cape Town! That is my dream tub :)
 
@@ -34,9 +32,9 @@ Here is the hotel we stayed in during our time in Cape Town! That is my dream tu
 
 After another delicious breakfast at "Nice" we packed up and headed to the airport for our quick 2 hour flight from Cape Town to Kruger National Park! Check out how cute and tiny this airport is!
 
-We flew from the small blue/green circle at the bottom left point of Africa to the upper right-hand corner of South Africa with the darker blue spot (current location). 
+We flew from the small blue/green circle at the bottom left point of Africa to the upper right-hand corner of South Africa with the darker blue spot (current location).
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692687/blogger-import/4defeac532f0509fca85.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692692/blogger-import/f25aca532e673bc074f5.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692707/blogger-import/1ce38b4f215241c0a10b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692715/blogger-import/c7d29b9a46891ee9e2ca.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692692%2Fblogger-import%2Ff25aca532e673bc074f5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692715%2Fblogger-import%2Fc7d29b9a46891ee9e2ca.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We had arranged for a transfer from the airport which took us to our hotel for the evening. On the way we saw this beautiful purple and multiple Impala!  
 
@@ -48,12 +46,10 @@ We arrived at our beautiful hotel that is around 20 minutes away from Kruger Nat
 
 The last three photos are our little private space!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692982/blogger-import/99c1cff0eb832f7e7fed.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692990/blogger-import/26a1dfce6100d8c1866d.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692996/blogger-import/47b27a30ac7a6a60e75e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693005/blogger-import/a9175d9f016cd9da9a80.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692990%2Fblogger-import%2F26a1dfce6100d8c1866d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693005%2Fblogger-import%2Fa9175d9f016cd9da9a80.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We rested until that evening where we enjoyed a buffet dinner which included Malva pudding - the best I've had so far! It was wonderful, creamy, and crumbled in your mouth, love it!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693009/blogger-import/35197c8b67f38fb57163.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693014/blogger-import/a8e51bacc7fb2920c400.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693018/blogger-import/ea847a74865ae6178c7a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693022/blogger-import/14aa13320b7e785944b1.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693014%2Fblogger-import%2Fa8e51bacc7fb2920c400.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693022%2Fblogger-import%2F14aa13320b7e785944b1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We then nerded out playing Scrabble (Mike won by 25 points) and drinking a mocktail/whisky sour. We crashed early to be ready for our Kruger overnight adventure!

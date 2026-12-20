@@ -25,12 +25,4 @@ Here are some of the shots we found around town, to include the Piazzale Michela
 
 The hike was definitely worth the views. And let me just reaffirm my belief in extremely comfortable walking shoes while we are on the topic of walking. Almost everywhere we have been has had insane “pavement” consisting of paving stones that were uneven and huge spaces between them. I had the best boots I own, on, and these stones still made me roll my ankles!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675881/blogger-import/5417f904aaa221942fbb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675899/blogger-import/9cce695ed21cb0160641.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675903/blogger-import/c1c22ab03799cecf8a17.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675925/blogger-import/41cb979c13a0cea4741a.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675930/blogger-import/e5d255ad4888c268f104.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675937/blogger-import/2f25ac4896830ad93b5d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675899%2Fblogger-import%2F9cce695ed21cb0160641.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675925%2Fblogger-import%2F41cb979c13a0cea4741a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675937%2Fblogger-import%2F2f25ac4896830ad93b5d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

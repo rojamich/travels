@@ -27,16 +27,11 @@ location:
 
 We were able to park the camper near a beautiful flower meadow for breakfast this morning which split the long drive up to My Cook nicely!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680740/blogger-import/01116f79e48014390919.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680742/blogger-import/2f1d0eaca26c6ae7de6b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680749/blogger-import/cb0fe28e44863ca06104.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680756/blogger-import/03422a9f01a8fcdcffcc.jpg)  
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680742%2Fblogger-import%2F2f1d0eaca26c6ae7de6b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680756%2Fblogger-import%2F03422a9f01a8fcdcffcc.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 There was a super cute and convenient coffee stop near gas so we were grateful for the fuel ⛽ ☕
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680764/blogger-import/052fc67ddb3e59b9d2ca.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680772/blogger-import/5b8b79d1bdede5028dea.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680780/blogger-import/16f1feb8f2912824b989.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680789/blogger-import/29dd4e28487166adfb43.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680772%2Fblogger-import%2F5b8b79d1bdede5028dea.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680789%2Fblogger-import%2F29dd4e28487166adfb43.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 There was somehow still available parking when we arrived around 11am! This park is usually loaded and was one of the only spots that was filled with people on this trip.   
 
@@ -46,13 +41,7 @@ There was somehow still available parking when we arrived around 11am! This park
 
 We were treated to the view of a small avalanche! It was so LOUD!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680796/blogger-import/637f9b75212116054aa6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680799/blogger-import/06f944270447a08c1727.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680803/blogger-import/2ed1884aaff32bec92b7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680808/blogger-import/4b9e2e7ae8818c571168.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680799%2Fblogger-import%2F06f944270447a08c1727.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680808%2Fblogger-import%2F4b9e2e7ae8818c571168.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was an easy 6.5 miler but a warm day with crowds and unique views. 
 
@@ -66,13 +55,7 @@ It was an easy 6.5 miler but a warm day with crowds and unique views. 
 
 The hike ended with a cool mountain/lake view with glaciers!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680831/blogger-import/b297c4c1061fc763fc14.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680841/blogger-import/fceb54bf1edb07ac2ae0.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680849/blogger-import/b40b6883edd24f11cbc1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680859/blogger-import/f591f6c7af3416ae6a53.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680841%2Fblogger-import%2Ffceb54bf1edb07ac2ae0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680859%2Fblogger-import%2Ff591f6c7af3416ae6a53.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Mike even taught me to skip rocks!
 

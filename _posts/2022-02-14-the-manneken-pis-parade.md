@@ -28,7 +28,7 @@ We continued walking down the streets of Brussels when we heard a marching band 
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2274%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787930476%2Fblogger-import%2F291a396720b223faa5de.jpg%22%7D%2C%7B%22x%22%3A%22100%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787930703%2Fblogger-import%2F9344174dc2c59d3def97.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671120/blogger-import/291a396720b223faa5de.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671160/blogger-import/a60a779e7b2b227434d2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671165/blogger-import/9344174dc2c59d3def97.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671185/blogger-import/de4b396fd86ccbd9383a.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671160%2Fblogger-import%2Fa60a779e7b2b227434d2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671185%2Fblogger-import%2Fde4b396fd86ccbd9383a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 People were singing, dancing and celebrating! We had no idea what we had walked into but we followed them and discovered they were heading to our next stop, Manneken Pis! This is where we learned that this is a display of a regular festival that takes place in Brussels.
 

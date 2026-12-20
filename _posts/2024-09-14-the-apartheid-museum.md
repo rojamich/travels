@@ -25,7 +25,9 @@ location:
 ---
 The next morning we woke feeling rested and ready for the day! The hotel gym was literally across the hall and we got a good workout in right way. It felt fabulous to exercise again.
 
-> [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696446/blogger-import/7ace0bafe59d51f9deb2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696449/blogger-import/a444ae616db233e53091.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696455/blogger-import/aef507a8937394adc7ab.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696466/blogger-import/79ec8efa2af6d8f2a623.jpg)  
+>
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696449%2Fblogger-import%2Fa444ae616db233e53091.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696466%2Fblogger-import%2F79ec8efa2af6d8f2a623.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After a halfway decent hotel breakfast we set out to see the populated area near us on the map that looks like this. When you see this on google maps it means its a highly visited area. With Mike's research, we discovered this area should be safe to visit and we decided to walk the three blocks there.
 
@@ -33,7 +35,7 @@ After a halfway decent hotel breakfast we set out to see the populated area near
 
 It was a sprawling, three-story, outdoor mall! We have fun walking around malls in other countries to see the differences, store names, what is popular in other countries, and it sort of feels like a contemporary museum - representative of the area.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696493/blogger-import/59ac033992ba09fccfaf.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696502/blogger-import/bd47502bdf15be2f3dab.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696511/blogger-import/2ffff33ac12277563694.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696520/blogger-import/cd705f33d9ecd3ebddd6.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696502%2Fblogger-import%2Fbd47502bdf15be2f3dab.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696520%2Fblogger-import%2Fcd705f33d9ecd3ebddd6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I found this entertaining advertisement and toilet sanitizer at this mall which was interesting!
 
@@ -45,17 +47,11 @@ We happened upon this bookstore and Mike found me a Starbucks coffee (made the w
 
 Mike enjoyed pad thai and I had ramen at this Asian fusion restaurant. We also shared this semi-spicy edamame!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696541/blogger-import/2f35f09a647be396a942.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696552/blogger-import/b2287d99030fe7f1e93a.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696560/blogger-import/6358d47ddcfb2185e631.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696569/blogger-import/87135c80f94bfa425ab4.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696577/blogger-import/aa8d7f4445476678fd91.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696585/blogger-import/0942bfeee1faa02fc8e5.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696552%2Fblogger-import%2Fb2287d99030fe7f1e93a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696569%2Fblogger-import%2F87135c80f94bfa425ab4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696585%2Fblogger-import%2F0942bfeee1faa02fc8e5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our next stop in Jburg was the Apartheid museum which showcased the struggle of South Africans to achieve equality across all races. The movement had many leaders and one was Nelson Mandela.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696592/blogger-import/c03e97ecaf1a72ee3a32.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696602/blogger-import/bdb88b0ca9ea7456b94e.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696612/blogger-import/ea00c122302bcda0a34a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696622/blogger-import/402c1b7b6cb225498896.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696632/blogger-import/72cae876be6d36ceb4e4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696642/blogger-import/2e3673f520cff49af0f5.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696602%2Fblogger-import%2Fbdb88b0ca9ea7456b94e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696622%2Fblogger-import%2F402c1b7b6cb225498896.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696642%2Fblogger-import%2F2e3673f520cff49af0f5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 When you purchase tickets to the museum, you'll receive a white entrance ticket or a non-white entrance ticket to show how the separation of the races were treated during apartheid times (and, how African Americans would've been treated during Jim Crow times). Mike said he should (as a biracial man) enter the non-white side and I should enter from the white side and we would confer about the differences. After reading these signs, it was even more eye-opening. The museum offered a free audio tour which we took advantage of during our 3-hour visit here. There was so much information to take in and multiple areas did not allow photography. There were also many videos available to preview in the museum that highlighted different parts of the struggle.
 

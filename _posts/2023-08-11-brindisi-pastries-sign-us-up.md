@@ -27,7 +27,7 @@ We tried looking into Brindisi a few times trying to find ANYTHING to do here bu
 
 We ended up going through the university which had the coolest book bench!! AND Ancient Ruins!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685498/blogger-import/3368a19e48aefdefff51.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685507/blogger-import/61edd5f678903cf15471.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685517/blogger-import/c13d60a1b4697e8ba8a2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685526/blogger-import/a013678469a82d5520c3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685507%2Fblogger-import%2F61edd5f678903cf15471.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685526%2Fblogger-import%2Fa013678469a82d5520c3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 On the shoreline, there was a Ferris wheel, lots of restaurants, and the Naval Base. Of course, none of the restaurants were actually open until 7pm because everyone eats ridiculously late! Many of the restaurants wer listed as open online but were actually closed!
 

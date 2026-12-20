@@ -12,12 +12,9 @@ location:
   lng: 12.4964
 ---
 
-Another amazing train ride. While it was more jerky, and less nice of a train, the actual scenery was brilliant! We went along the coast of Italy from Pisa, to Rome! The water is so turquoise and beautiful, I really hope we return to dive in the summer, some day. Towards the end of the ride, it began pouring and we had a lightening and thunderstorm streaking across our windows! It was really beautiful and inspiring to write to. I was able to finish documenting our whole trip to Florence on the train and relive its majesty. 
+Another amazing train ride. While it was more jerky, and less nice of a train, the actual scenery was brilliant! We went along the coast of Italy from Pisa, to Rome! The water is so turquoise and beautiful, I really hope we return to dive in the summer, some day. Towards the end of the ride, it began pouring and we had a lightening and thunderstorm streaking across our windows! It was really beautiful and inspiring to write to. I was able to finish documenting our whole trip to Florence on the train and relive its majesty.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675114/blogger-import/de7a5b2150af727dee30.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675124/blogger-import/e5ec6ef3731325f5d143.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675129/blogger-import/5ce2e6a959477ae5533b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675148/blogger-import/f8970c842369218dd904.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675124%2Fblogger-import%2Fe5ec6ef3731325f5d143.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675148%2Fblogger-import%2Ff8970c842369218dd904.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 When we arrived in Rome, it was pouring like no other! I love the rain! We were really in a rush because our Airbnb said they would charge a £30 fee for being later than 9pm. We arrived at the station at 745pm. We decided a 37-minute walk with our bags in the rain wasn’t a good idea so we caught an uber. 
 

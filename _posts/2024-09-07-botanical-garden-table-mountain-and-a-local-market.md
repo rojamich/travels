@@ -28,15 +28,11 @@ location:
   lat: -33.9249
   lng: 18.4241
 ---
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691596/blogger-import/3151029dc11a411d182c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691605/blogger-import/c74e68aa07ab416e0d38.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691610/blogger-import/18a116fc7711102700b7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691612/blogger-import/19dcf681719ea76b8ddd.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691619/blogger-import/16ee796e5b65f2eb144e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691628/blogger-import/dc9d65545a561206e44f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691605%2Fblogger-import%2Fc74e68aa07ab416e0d38.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691612%2Fblogger-import%2F19dcf681719ea76b8ddd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691628%2Fblogger-import%2Fdc9d65545a561206e44f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This morning we woke up nervous but prepared to tackle a hike up Table Mountain! Looking at it, we did not think you could actually hike to the top of it without including some climbing equipment.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691639/blogger-import/e0e3d63a46b618bba601.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691647/blogger-import/0b845d345463a29e0106.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691656/blogger-import/5abae7e9ba082dd8f89c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691666/blogger-import/c57786db7a9c47beaa0f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691647%2Fblogger-import%2F0b845d345463a29e0106.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691666%2Fblogger-import%2Fc57786db7a9c47beaa0f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We added the botanical garden walk to the beginning of the hike because we wanted to see some of the local flora and fauna as it's spring here!
 
@@ -50,11 +46,9 @@ There were groups of bird watchers/photographers along our route and we were rew
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691800/blogger-import/16f870b2e9d06cc4e8ea.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691808/blogger-import/43b61bc50f2c56d1ae56.jpg)
 
-The hike seemed to go in phases. You saw the first mile of nice incline through the botanical garden with lots of tree coverage. Next came what you see here, stone steps! Dozens of these sets of stairs awaited us and are my arch nemesis! 
+The hike seemed to go in phases. You saw the first mile of nice incline through the botanical garden with lots of tree coverage. Next came what you see here, stone steps! Dozens of these sets of stairs awaited us and are my arch nemesis!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691816/blogger-import/51274bff93efb8cabc93.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691827/blogger-import/866b284b9fcf6fca7d8f.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691835/blogger-import/5e4ceaa844a2357a9200.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691843/blogger-import/9cc1c672852254e18a53.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691827%2Fblogger-import%2F866b284b9fcf6fca7d8f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691843%2Fblogger-import%2F9cc1c672852254e18a53.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The next phase you're looking at is called ladders lol. Check these guys out! A little wobbly but we survived them! It felt really cool to have so many different challenges in one hike!
 
@@ -62,11 +56,9 @@ The next phase you're looking at is called ladders lol. Check these guys out! A 
 
 The next two phases were a rock scramble and more stairs! But a different kind lol. 
 
-Check out this furry fellow I found! I distracted Mike from the hike by trying to show him it and he nearly crushed him! At this point we saw the only other people we encountered the entirety of the hike (4 people total!) It was opening day for the cables on Table Mountain so we assumed this trail would be crawling with people. You can take the cable car up and down the mountain or take it up and hike down, or, what we did, hike up, and take the cable car down. 
+Check out this furry fellow I found! I distracted Mike from the hike by trying to show him it and he nearly crushed him! At this point we saw the only other people we encountered the entirety of the hike (4 people total!) It was opening day for the cables on Table Mountain so we assumed this trail would be crawling with people. You can take the cable car up and down the mountain or take it up and hike down, or, what we did, hike up, and take the cable car down.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691905/blogger-import/89951a1075e908378644.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691913/blogger-import/5dc1f338510df880e3e0.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691922/blogger-import/70cfa09a5a09dc1ed3a2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691930/blogger-import/b4d88283ab23d6e9407d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691913%2Fblogger-import%2F5dc1f338510df880e3e0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691930%2Fblogger-import%2Fb4d88283ab23d6e9407d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were once again at another section of the hike and encountered more stone steps!
 
@@ -88,13 +80,11 @@ It gets so windy at the top! The trail gets narrow and omg that drop off felt wa
 
 We finally made it to the finish line! The views wowed us! We could see lion's head from here, our first hike in Cape Town! There were people ALL over the cable car area and we learned that roughly 8,000 people a day use the cable cars during the high season and they have about 800 people use them every hour!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692154/blogger-import/f451f3fe59ccc0b4e592.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692163/blogger-import/ae87ac712645fe040bd1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692172/blogger-import/8daddf2e5a5cad9e99a1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692181/blogger-import/534a1db86563fe965642.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692163%2Fblogger-import%2Fae87ac712645fe040bd1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692181%2Fblogger-import%2F534a1db86563fe965642.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-We grabbed our tickets and enjoyed the ride down which was a hell of a lot faster than we were ready for. Something cool and unexpected was the car rotates so everyone gets a view!   
+We grabbed our tickets and enjoyed the ride down which was a hell of a lot faster than we were ready for. Something cool and unexpected was the car rotates so everyone gets a view!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692191/blogger-import/fa51cea32d62bb249375.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692200/blogger-import/7bc14d70b19132849072.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692209/blogger-import/36d3b38df7aab9311c3c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692218/blogger-import/28c4b8f22178ae31c056.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692200%2Fblogger-import%2F7bc14d70b19132849072.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692218%2Fblogger-import%2F28c4b8f22178ae31c056.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After a shower and snacks we grabbed iced coffees and walked around a local market. We were hoping for a more authentic experience but much of it appeared to be mass produced. We even found a stand selling things labeled "made in China"! While we browsed one stand, a man asked us if we were German. Confused we said no and he said, "Oh! Very tall!" We hadn't really talked about it but we were usually some of the tallest people wherever we went! I'm only 5'7" so I'm usually never the tallest person anywhere, haha!
 
@@ -103,7 +93,7 @@ After a shower and snacks we grabbed iced coffees and walked around a local mark
 Something crazy that happened just before our trip and during the trip is that both of our wedding rings broke! Not our OG rings but the one I was wearing broke in San Diego a couple weeks ago (we had bought it in 2017) and Mike's was the one I made for him in New Zealand and he slipped on stairs in Paris and it shattered when his hand came down on a railing (made in 2022). So we were in the market for some simple replacements and visited roughly 10 different spots around Cape Town. I found a ring I loved here at Black Betty's but they only had sizes entirely too small or entirely too big.\
 Mike found one he loved at a local stand (photo to come).
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692235/blogger-import/42da7fcfa062d48dcca6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692238/blogger-import/257831d7af14d6a746a8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692242/blogger-import/d9b89bc62e5cd5b22674.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692246/blogger-import/f7e74134333fa58bdfda.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692238%2Fblogger-import%2F257831d7af14d6a746a8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692246%2Fblogger-import%2Ff7e74134333fa58bdfda.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 By then we were starving and followed a local's recommendation to try Zuney burgers which were delicious! We came back to our hotel to relax, Mike practiced his languages and I typed up a few of these blog entries! Later we would take advantage of the spa and sauna and our garden tub as we only had one more day here in Cape Town 😥
 

@@ -30,7 +30,7 @@ We started the day with another workout in the park and made friends! A little p
 
 After making breakfast we caught a train into Frankfurt and transferred to one that brought us into Mainz. An easy ride and free wifi, wahoo! When we arrived, it was a short walk into town and we enjoyed seeing their different walk/stop signs!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681305/blogger-import/5e42c6e6f1844682230c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681319/blogger-import/7bbe3d85fc76c6d3b63c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681321/blogger-import/f9d8f89a15cccac55611.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681324/blogger-import/56f726eb1b3d08a78e5b.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681319%2Fblogger-import%2F7bbe3d85fc76c6d3b63c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681324%2Fblogger-import%2F56f726eb1b3d08a78e5b.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The architecture there was just amazing! Exactly what I picture when I think of Germany!
 

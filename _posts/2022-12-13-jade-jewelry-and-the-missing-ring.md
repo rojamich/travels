@@ -47,6 +47,6 @@ It took a lot of focus to make sure the hole was the exact right size and all th
 
 I sat down to sand it down further while Mike was moved onto polishing. We skipped Mike's ring on to ensure sizing. After polishing, two holes were drilled in each end of mine to create a bracelet!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681022/blogger-import/5df6a09bf8c1ae70cce4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681025/blogger-import/eb3445f19139c14d3307.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681028/blogger-import/05373292bd18b63cb909.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681031/blogger-import/9bba9cb1fa66ee4c5b5d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681025%2Fblogger-import%2Feb3445f19139c14d3307.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681031%2Fblogger-import%2F9bba9cb1fa66ee4c5b5d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This was overall one of our best experiences in New Zealand and very special to us! We are so grateful we did it!

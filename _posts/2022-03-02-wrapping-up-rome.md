@@ -18,21 +18,11 @@ When we arrived at the escape room I was in a pretty bad mood. I am grateful we 
 
 The décor of the actual rooms was beautiful though!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677157/blogger-import/b145a37c13a2c1bc3958.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677162/blogger-import/01bab0fd65cbea8740d5.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677179/blogger-import/2767c0d443d72db40574.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677182/blogger-import/6b4446896b5638b70ca6.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677184/blogger-import/f6eeb1a0c87ab0c23c45.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677187/blogger-import/e5ab0d2c319abcc3f6f1.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677162%2Fblogger-import%2F01bab0fd65cbea8740d5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677182%2Fblogger-import%2F6b4446896b5638b70ca6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677187%2Fblogger-import%2Fe5ab0d2c319abcc3f6f1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We tried to rectify the day by having delicious pasta at That’s Amore! That risotto was so damn good. And then some great gelato. Of course, it worked. The women who worked at the shop were so sweet and funny. She was singing and dancing to the music so I did too! With one gelato in each hand!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677189/blogger-import/a6822ca7f5abee1e9c9b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677192/blogger-import/1644f66ef846b6bb7011.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677195/blogger-import/899db52d5898b4fd3434.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677198/blogger-import/cc7222279eec52bc5d47.jpg)  
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677192%2Fblogger-import%2F1644f66ef846b6bb7011.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677198%2Fblogger-import%2Fcc7222279eec52bc5d47.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We woke up the next morning and had some delicious pastries and Mike made me a tea. It was a good, slow start to the day which made the train ride feel better since we didn’t start out rushed and overwhelmed. Here we are with all our luggage!
 

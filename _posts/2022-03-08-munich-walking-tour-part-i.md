@@ -24,10 +24,7 @@ After standing outside of a nearby cathedral for far too long, we realized which
 
 The first thing that struck us was the skeletal remains of a woman named Munditia. She was killed for being a Christian and the church honored her and displays her to educate others. If you are killed for your faith, you go straight to heaven, no waiting around for judgement day.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677327/blogger-import/131011fd6ef67781cd48.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677331/blogger-import/568964e4e0872e93a53f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677334/blogger-import/efb53f9be1a2b21a29ff.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677337/blogger-import/87f8f44903c672ad14af.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677331%2Fblogger-import%2F568964e4e0872e93a53f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677337%2Fblogger-import%2F87f8f44903c672ad14af.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were led to the market place that is usually packed with Octoberfest goers because it will serve seven traditional types of beer here! The area was called the Viktualienmarkt and we were supposed to find a Maypole that had ribbons and directions. After searching for a bit, we finally asked a local who advised it had been removed since COVID. There were a few cool shops here that we later returned to for honey, pretzels, and cheese! It was really Obatzda cheese and Mike liked it a lot too!
 

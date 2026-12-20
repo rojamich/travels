@@ -30,7 +30,7 @@ We stopped for coffee along the way and the traffic was bad so it probably took 
 
 We found a cute little town at the trailhead which overlooked a lake and began our climb upwards!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682372/blogger-import/9ddba49cbb54ef612eea.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682380/blogger-import/c1950717868f7421532d.jpg) [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682387/blogger-import/90392af6728559bfe571.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682396/blogger-import/fcb831c2a22b09ff629d.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682380%2Fblogger-import%2Fc1950717868f7421532d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682396%2Fblogger-import%2Ffcb831c2a22b09ff629d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The journey was filled with different scenery! It went from stony groundwork to grassy hills with sheep and goats. The treelined trail opened up to a view overlooking the lake and nearby forested mountains. 
 
@@ -40,9 +40,9 @@ We continued walking and went through a field of lavender. We returned to our ca
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682414/blogger-import/4d4ca41a19b595c53d98.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682423/blogger-import/b577702828842d725061.jpg)
 
-Our goal today was to try the black forest cake! From the black forest no less! We went to a fancy schmancy place and ordered. 
+Our goal today was to try the black forest cake! From the black forest no less! We went to a fancy schmancy place and ordered.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682434/blogger-import/4637aa58398403e07425.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682443/blogger-import/47bd29531833644b1e7b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682453/blogger-import/df07fa54364029cc61b4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682462/blogger-import/4402600a0272a949bfd2.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682443%2Fblogger-import%2F47bd29531833644b1e7b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682462%2Fblogger-import%2F4402600a0272a949bfd2.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We excitedly waited in the little outdoor garden for our cake. Mike really liked it, I thought it was decent! We got a few truffles to go and headed to lunch at an Asian restaurant a few doors down. 
 
@@ -56,7 +56,7 @@ We wandered around the town and I looked down to see how much Roseline had loved
 
 We found a park near the church and walked by an ongoing wedding reception with a live band! The park also held a giant chess set! It was currently being used but we admired it from afar!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682509/blogger-import/b8e4c624f0c98f50a153.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682519/blogger-import/864e2e31a96d205f8f7b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682529/blogger-import/7c244d7d04a6e50f0179.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682545/blogger-import/bd7015670a54dc9fb1de.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682519%2Fblogger-import%2F864e2e31a96d205f8f7b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682545%2Fblogger-import%2Fbd7015670a54dc9fb1de.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The park also had a massive volcano fountain, shops, and the casino at the end of it!
 

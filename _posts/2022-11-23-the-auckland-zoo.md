@@ -29,20 +29,8 @@ We were determined to see a Kiwi here so we stopped for the local zoo! It was hu
 
 It was awesome that the animal enclosures were really open and big!
 
-  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679938%2Fblogger-import%2Fdae54dbb7c0ef429dff1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679957%2Fblogger-import%2Fc609884da6323c45285a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679928/blogger-import/ec8746c681074c8aec23.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679938/blogger-import/dae54dbb7c0ef429dff1.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679948/blogger-import/757f4be47c9c4d4d6284.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679957/blogger-import/c609884da6323c45285a.jpg)
-
-  
-
-
-  
 The kiwi exhibit was nocturnal so you had to let your eyes adjust when you walked in and they fed them by letting them scrounge for bugs like they would in the wild!
 
   

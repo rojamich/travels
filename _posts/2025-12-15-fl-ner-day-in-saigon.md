@@ -30,13 +30,7 @@ We were getting pretty hangry, so we thought it best to grab an easy breakfast f
 
 I tried the egg and ham sushi while Mike got a breakfast pork sushi! Mike really enjoyed his, and mine was good, not fantastic. I got a can of Pringles for our upcoming, all-day excursion and was excited to try a new flavor, spicy lobster! We were amused to see the size of Mike's can from the U.S. next to my can from Vietnam! The portion sizes are quite different here, haha. The actual chip sizes are tinier, too!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715853/blogger-import/15089451e1685aa152a2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715853/blogger-import/15089451e1685aa152a2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715857/blogger-import/5d1acbdf23bcc8c238a8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715857/blogger-import/5d1acbdf23bcc8c238a8.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715853%2Fblogger-import%2F15089451e1685aa152a2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715857%2Fblogger-import%2F5d1acbdf23bcc8c238a8.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was finally time to try the famously strong Vietnamese coffee. To my utter astonishment, they actually offer sugary flavors at their coffee shops! In other countries, I was met with disgust when I asked if there were flavored options. I gave the cara-melting latte a try! Mike had the iced coffee straight, like a crazy person. We were able to order in Vietnamese! Mike and I have been taking lessons from a Vietnamese tutor online and practicing using the Mango Languages app and flashcards to prepare for the trip :) It has been very hard but fun! Vietnamese is a tonal language, meaning the inflection of your voice changes the meaning of the word. An example, there are six different ways to say La, and they are all different words. Crazy right?!
 
@@ -56,26 +50,12 @@ Mike confirms the rumors: Vietnamese coffee is very strong! Mine tasted stronger
   
 Holy moly, it is green here! I wasn't expecting how green it would be in this big of a city!  This is the park directly across the street from our hotel! People use the workout equipment here at all hours of the day and night - even in the rain! It was amazing to see the elderly folks out there so active! #lifegoals
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715866/blogger-import/b46a45b5e3dc693732df.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715866/blogger-import/b46a45b5e3dc693732df.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715870/blogger-import/95f504efc7b9f8bfc9b1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715870/blogger-import/95f504efc7b9f8bfc9b1.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715866%2Fblogger-import%2Fb46a45b5e3dc693732df.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715870%2Fblogger-import%2F95f504efc7b9f8bfc9b1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This was our flâner day in HCMC, which means we were going to soak up the area with ease. The first stop of the day would be a massage to get in a good, relaxed mode - Mike found one with good reviews that came with a VIP package. Or, as I like to call it, the princess package!
 
-  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715882%2Fblogger-import%2Fa8842c44cf13a9a873f5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715884%2Fblogger-import%2Fc72f2ca54d7993b566b5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715882/blogger-import/a8842c44cf13a9a873f5.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715882/blogger-import/a8842c44cf13a9a873f5.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715884/blogger-import/c72f2ca54d7993b566b5.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715884/blogger-import/c72f2ca54d7993b566b5.jpg)
-
-  
 We chose the 2 hands, 100 minutes option, and we never even had to leave the bed! They got right to work cleaning our ears while we soaked our feet. The ear cleaning felt odd but nice! The massage was deep tissue, and I think I forgot my name at one point. I was so relaxed! My favorite thing about here so far is the intense hair washing. Do you know how long it takes and what a big pain it is to wash and dry my hair?? I have SO MUCH HAIR!! It was nice to have that chore taken care of. The VIP package of massages cost us $70 USD total. At home, it's roughly $200 total for Mike and me just to get a massage.
 
   
@@ -118,28 +98,11 @@ We had enough time afterwards to get in a workout before dinner! Thankfully, our
   
 It looked like it might rain, so we pulled on our rain jackets and headed out for our first Bahn Mi! Mike quickly found out his jacket was not waterproof when the rain came down so hard it felt like a tropical storm!
 
-  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715902%2Fblogger-import%2F8f7bbfbcbf3ab1abda5b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715898%2Fblogger-import%2F726532b2506c7779a91a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715898/blogger-import/726532b2506c7779a91a.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715898/blogger-import/726532b2506c7779a91a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715902/blogger-import/8f7bbfbcbf3ab1abda5b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715902/blogger-import/8f7bbfbcbf3ab1abda5b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715898/blogger-import/726532b2506c7779a91a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715898/blogger-import/726532b2506c7779a91a.jpg)
-
-  
 Thankfully, the restaurant owner was not mad that we left puddles in our wake. We ordered some delicious Bahn Mi and scarfed it down, making this our third meal of the day with vegetables! Yes, seaweed is a vegetable, I checked. Our sandwiches cost 2.50 USD total 😮 Ps. I'm not 100% sure on everything that was in the sandwich. How adventerous!
 
-  
-
-
-![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715906/blogger-import/87919993b0073938fa35.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715909/blogger-import/cda92da27cddbf505752.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715909/blogger-import/cda92da27cddbf505752.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715913/blogger-import/76b6bab042caaf8c6be6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715913/blogger-import/76b6bab042caaf8c6be6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715916/blogger-import/3dedbe285ab7cdb16c64.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715916/blogger-import/3dedbe285ab7cdb16c64.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715906%2Fblogger-import%2F87919993b0073938fa35.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715909%2Fblogger-import%2Fcda92da27cddbf505752.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715913%2Fblogger-import%2F76b6bab042caaf8c6be6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715916%2Fblogger-import%2F3dedbe285ab7cdb16c64.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 On our way back to call it a night, we stopped for some water. The water here isn't potable, so we need to make sure we aren't drinking or using tap water for teeth brushing or mouth rinsing. Check out the super cool handles they put on our water bottles for easy carrying!
 

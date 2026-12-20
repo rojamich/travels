@@ -23,19 +23,9 @@ location:
   lng: -73.2516
 ---
 
-After lunch, a refreshing nap, and listening to our audiobook while the rain poured down, it was time to go back out on the boat. 
+After lunch, a refreshing nap, and listening to our audiobook while the rain poured down, it was time to go back out on the boat.
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715144/blogger-import/ebb1701a79aeb55ca0a1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715149/blogger-import/c425d602469bffea1024.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715153/blogger-import/4397c409e86a6b6609d9.jpg)![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715157/blogger-import/bc48a772d188f30c1921.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715159/blogger-import/4c04d9926ee5ca8aa0f2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715161/blogger-import/424412ee533b7ad43f54.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715165/blogger-import/226583311b3306d52afe.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715169/blogger-import/2261ab71ae6e1bba3b7e.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715153%2Fblogger-import%2F4397c409e86a6b6609d9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715157%2Fblogger-import%2Fbc48a772d188f30c1921.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715161%2Fblogger-import%2F424412ee533b7ad43f54.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715169%2Fblogger-import%2F2261ab71ae6e1bba3b7e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our guide wanted to show us giant lily pads! After a boat ride, we marched into the woods of a swampy area where the mosquitoes absolutely swarmed. We were beating them back constantly. Even as I type this on the airplane, my arms feel like they should be flailing about. It was worth seeing these monstrous lilies!! An added bonus was the huge woodpecker on the walk back! I didn't know they were so big! So cool to see it actually make a hole!
 
@@ -60,43 +50,17 @@ We jetted off to another fishing spot once the piranhas showed they're experts a
   
 
 
-We had way better luck at our new spot, with Mike and me hauling in 5 fish each! More than just piranhas, too! It was so cool to feel them tug on the line viciously, thanks to the chicken bait. I do not like fishing whatsoever, but it was crazy knowing these little devils were in there. 
+We had way better luck at our new spot, with Mike and me hauling in 5 fish each! More than just piranhas, too! It was so cool to feel them tug on the line viciously, thanks to the chicken bait. I do not like fishing whatsoever, but it was crazy knowing these little devils were in there.
 
-  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715182%2Fblogger-import%2F50d447b33a6ea64eaaa8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715194%2Fblogger-import%2Fd5c04979f1f6603260ee.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715208%2Fblogger-import%2F4b13074f62a171a90f78.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715230%2Fblogger-import%2Fbd2cce908ec3bf114626.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
+After dinner, we were taken out to a beautiful spot to watch the sunset and enjoy more nature. The monkeys were out in abundance!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715177/blogger-import/253436e312bd9fa71b7f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715182/blogger-import/50d447b33a6ea64eaaa8.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715191/blogger-import/1485e3ca3b7a25cea99c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715194/blogger-import/d5c04979f1f6603260ee.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715199/blogger-import/ffb7e329a9c18f7ffc9d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715208/blogger-import/4b13074f62a171a90f78.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715221/blogger-import/61af986a7f0dacc84376.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715230/blogger-import/bd2cce908ec3bf114626.jpg).jpg)
-
-After dinner, we were taken out to a beautiful spot to watch the sunset and enjoy more nature. The monkeys were out in abundance! 
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715239/blogger-import/6810332ea700d472c6db.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715239/blogger-import/6810332ea700d472c6db.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715243/blogger-import/5ccfd443be4e5c59e85f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715243/blogger-import/5ccfd443be4e5c59e85f.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715246/blogger-import/ab993c8d4729b859c8b0.png)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715249/blogger-import/ea3f30f006c8878ebd21.png)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715239%2Fblogger-import%2F6810332ea700d472c6db.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715243%2Fblogger-import%2F5ccfd443be4e5c59e85f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715249%2Fblogger-import%2Fea3f30f006c8878ebd21.png%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Look at the size of this giant toad! The ones in Harry Potter were evidently not an exaggeration!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715251/blogger-import/ed2880554d89f80e3621.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715251/blogger-import/ed2880554d89f80e3621.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715255/blogger-import/28f1bc81553a4b128bff.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715255/blogger-import/28f1bc81553a4b128bff.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715251%2Fblogger-import%2Fed2880554d89f80e3621.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715255%2Fblogger-import%2F28f1bc81553a4b128bff.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Check out this grasshopper!
 

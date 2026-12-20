@@ -16,16 +16,13 @@ The next morning, we wisely stayed in to avoid the overly cold and just enjoyed 
 
 I was pretty eager to see the English Garden because we had seen it on the tv show house hunters! 
 
-We strolled along through the park and enjoyed the scenery. The water was partially frozen over at some spots! 
+We strolled along through the park and enjoyed the scenery. The water was partially frozen over at some spots!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677436/blogger-import/cce08ef304b9ed5ad1e3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677440/blogger-import/860b09235019df432105.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677448/blogger-import/04af5dba559a582144b3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677455/blogger-import/695b73b497690aa12b54.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677440%2Fblogger-import%2F860b09235019df432105.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677455%2Fblogger-import%2F695b73b497690aa12b54.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We even found a gorgeous waterfall, right in the middle of the park!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677461/blogger-import/4cb96c8e242e8559e5a6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677465/blogger-import/8aeccb71fc09db653aef.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677473/blogger-import/7b9b8bf38f1345a50ff6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677479/blogger-import/5bb2e43d2ec44a9b2e62.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677465%2Fblogger-import%2F8aeccb71fc09db653aef.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677479%2Fblogger-import%2F5bb2e43d2ec44a9b2e62.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 There’s a big area for surfing the river – right in the park! Even in the freezing temperatures, people are surfing there! They have full wetsuits on and some of them wear helmets. They were fantastic! Idk how they could do that with it being so cold. I could barely handle the cold air!
 

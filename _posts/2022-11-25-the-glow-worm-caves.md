@@ -43,13 +43,7 @@ We set off for the tour with our local guide and entered the artificial opening 
 
 We learned that they are not truly worms but maggots! They attract their prey with their glow and they get caught in the strings they wind.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680206/blogger-import/80c1570f5ba46772ed6f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680209/blogger-import/360c218112d6c7c7d295.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680211/blogger-import/9217867dae3f2852fb66.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680213/blogger-import/9f2bee91d167e2e7c43e.jpg)
-
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680209%2Fblogger-import%2F360c218112d6c7c7d295.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680213%2Fblogger-import%2F9f2bee91d167e2e7c43e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We got to see just how high the water really was!
 

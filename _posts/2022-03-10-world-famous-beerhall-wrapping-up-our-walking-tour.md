@@ -32,15 +32,9 @@ Leaving the square, we were guided to an alleyway a block over which holds Visca
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677517/blogger-import/943a20260069023af18a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677521/blogger-import/5ba3215c9f8b94489852.jpg)
 
-At the entry of the Odeonsplatz, several statues of Bavarian generals stand in the Hall of Heroes. To its right is a church, Theatinerkirche which holds several tombs. 
+At the entry of the Odeonsplatz, several statues of Bavarian generals stand in the Hall of Heroes. To its right is a church, Theatinerkirche which holds several tombs.
 
-  
-
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677524/blogger-import/77529b40d9824a04b16e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677528/blogger-import/082d2185675b5f8b316d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677531/blogger-import/8a73db275704e1989680.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677535/blogger-import/999856fdca6f4d7d40ab.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677528%2Fblogger-import%2F082d2185675b5f8b316d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677535%2Fblogger-import%2F999856fdca6f4d7d40ab.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The end of the tour led us to the English Garden, which we would be exploring a the next day. It was beautiful, even in winter. Mike was so sweet to get me to some Khinkali this day! It was effing delicious and I LOVED IT! Mike said it was even better than the one in London. We both tried the lamb khinkali and Mike preferred that one over my beef and pork.
 

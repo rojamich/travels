@@ -25,14 +25,8 @@ location:
 
 After the museum we completed an awesome Sherlock Holmes-themed escape room and found the most beautiful bookstore!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669907/blogger-import/e4627749f002741cf7d1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669930/blogger-import/a89305814cc5c039247f.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669953/blogger-import/153b21af36d0b842999d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669958/blogger-import/9c99889e3eaeefa950f2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669953/blogger-import/153b21af36d0b842999d.jpg)
-
-  
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785669930%2Fblogger-import%2Fa89305814cc5c039247f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785669953%2Fblogger-import%2F153b21af36d0b842999d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 NEXT DOOR WAS A GEORGIAN (the country) Restaurant!! OMG I could not curb my enthusiasm. After I returned from a work trip to Tbilisi, Michael and I tried making Khinkali. They were good, but not Georgia good. After our couples massage (where a full-grown woman stood on me) we headed back to the restaurant and I scarfed down some Georgian food faster than I could take photos of it. I would go there every day if Michael didn’t insist we actually eat food from the country we are in!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669961/blogger-import/8b09f90928de4a92eb42.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669968/blogger-import/ddd10d2389d54d9b2946.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669972/blogger-import/f62256b07e620b59a065.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785669983/blogger-import/77a1491ae888c7ec081a.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785669968%2Fblogger-import%2Fddd10d2389d54d9b2946.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785669983%2Fblogger-import%2F77a1491ae888c7ec081a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

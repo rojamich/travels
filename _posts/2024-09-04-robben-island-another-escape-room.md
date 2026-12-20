@@ -22,7 +22,7 @@ location:
   lat: -33.8067
   lng: 18.3661
 ---
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691100/blogger-import/68fc99670c525ccfc14b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691109/blogger-import/7c70bb3d54ec6c09fa9e.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691118/blogger-import/0408596702b286e81886.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691127/blogger-import/a9d3474a2374a0dc280b.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691109%2Fblogger-import%2F7c70bb3d54ec6c09fa9e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691127%2Fblogger-import%2Fa9d3474a2374a0dc280b.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After a great gym session we were up and headed to breakfast before our 9am tour to Robben Island! We walked over to breakfast and enjoyed seeing more of Cape town along the way. 
 
@@ -44,13 +44,11 @@ After a 30 minute ferry ride to Robben Island, we hopped on a bus with a guide w
 
 Here is the graveyard for those afflicted by leprosy. We were able to see residential housing for those who still reside on Robben Island for work now that the prison is a tourist destination and piece of history.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691220/blogger-import/452f76578b2281fd3964.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691229/blogger-import/97d0db8c91ec0b366889.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691239/blogger-import/8176c8c06d740a6cece2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691246/blogger-import/2091e98057b4206dc737.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691229%2Fblogger-import%2F97d0db8c91ec0b366889.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691246%2Fblogger-import%2F2091e98057b4206dc737.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We made a stop here for the view and spotted a turtle crossing the road! We were always impressed with the way Table Mountain looms over us everywhere we go!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691254/blogger-import/71557f77ec2f402e971a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691262/blogger-import/f445564ef344d9b7f7bf.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691270/blogger-import/415583a2945124418d2d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785691279/blogger-import/e1c44e2023601dd4db38.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691262%2Fblogger-import%2Ff445564ef344d9b7f7bf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785691279%2Fblogger-import%2Fe1c44e2023601dd4db38.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was finally time to visit the prison where Mandela was held. We were led by an actual ex-political prisoner of the establishment who talked about what life was like and his experience being held here and oppressed during this time. At times here in Cape Town overall, Mike and I felt like we were moving back in time to see what the US had been like, shortly after segregation and watching how the country grew and changed after such massive cultural overhauls.
 

@@ -37,22 +37,13 @@ We drove up to Portland, enjoyed strolling around Powell's bookstore, and had In
 
 It was an easy 1.5hr flight from Portland to Vancouver, Canada in this cute plane with much reading done. We both struggled to stay awake but we did it!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697003/blogger-import/fdc2eb1367fbd96ce164.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697012/blogger-import/bc073e9794c13391af80.jpg) [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697018/blogger-import/ca5ddea61e5edfad7052.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697021/blogger-import/ff879be7bf29c9fc4303.jpg)  
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697012%2Fblogger-import%2Fbc073e9794c13391af80.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697021%2Fblogger-import%2Fff879be7bf29c9fc4303.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We landed in Canada at about 830pm and waited for our 1230am flight from Canada to Taiwan. We were excited to have access to the China Airlines lounge there and enjoyed the cozy chairs, pork buns, and triple cake squares! I finished my first book of the trip and started on the next!
 
 We were over the moon for our next flight - our first lie-flat experience!!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697025/blogger-import/f4f177af561f1932f69c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697028/blogger-import/54683f1625bdfbc2e9b3.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697033/blogger-import/000d3339d7d37e26bf87.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697042/blogger-import/79f6cf646fde17011277.jpg)  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697028%2Fblogger-import%2F54683f1625bdfbc2e9b3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697042%2Fblogger-import%2F79f6cf646fde17011277.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 They look like miniature offices with extended chairs, pillows, mattress toppers, blankets, and hygiene kits - the lotion smells divine!
 
@@ -75,25 +66,9 @@ Chang (unsure but not wanting to argue).
   
 
 
-We were served dinner (at 1am our time, which was odd but if you know me, I love food so here we are). 
+We were served dinner (at 1am our time, which was odd but if you know me, I love food so here we are).
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697050/blogger-import/173d20f53010bee293cd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697059/blogger-import/61b7d8f5943ebd238f44.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697068/blogger-import/bf9be960f6614c1662d2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697075/blogger-import/90f8ab268ce24a68907e.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697085/blogger-import/84f50d5e99cd401d8a29.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697093/blogger-import/a8cf45002c0cd6f01631.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697059%2Fblogger-import%2F61b7d8f5943ebd238f44.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697075%2Fblogger-import%2F90f8ab268ce24a68907e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697093%2Fblogger-import%2Fa8cf45002c0cd6f01631.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 They just kept feeding us!! I was so full. Although I wasn't entirely sure what I was trying, there was definitely seafood in there. 
 
@@ -142,15 +117,7 @@ I woke up and read a bit more with some tea before breakfast was served. I look 
 
 He passed me his egg and I handed him over my shrimp (not a fan of the taste or texture) and we both snuck peeks at our neighbors to figure out how to properly eat everything.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697125/blogger-import/04a2a4f1ccf3fd611a30.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697129/blogger-import/f0f052f5f559c87d95af.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697133/blogger-import/6d4b5f03c6f6bf12348d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785697137/blogger-import/afc2d4789fd0517b65fe.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697129%2Fblogger-import%2Ff0f052f5f559c87d95af.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785697137%2Fblogger-import%2Fafc2d4789fd0517b65fe.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I SO WISH I would've checked what this brown powder was before dumping it in my congee (essentially a grits or porrage) but the powder is fish. VERY strong-smelling fish. 
 

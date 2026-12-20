@@ -25,11 +25,9 @@ stay: day_trip
 ---
 This was the first time I had planned an event for Mike's family and I was so nervous about screwing up! Mario (Mike's dad) had the ultimate bucket list items to check off. 1) Visit Greece and 2) Scuba diving with his kids to see statues. So three got certified in preparation for the trip, and Mike and I were already certified. Three others committed to snorkeling while we scuba dove in the same area. So there was a lot riding on this!
 
-We arranged for a taxi van to take all 8 of us to Trogir, Croatia - about 30 min away from where we docked in Split, Croatia. 
+We arranged for a taxi van to take all 8 of us to Trogir, Croatia - about 30 min away from where we docked in Split, Croatia.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684313/blogger-import/bad4e6cb8756da1073b2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684322/blogger-import/eb39d001ac9b06c129dd.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684330/blogger-import/64c77318ced64c5caea7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684334/blogger-import/b6a1242a83e2e9876171.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684338/blogger-import/5fa9f484e0eb36ad9007.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684343/blogger-import/405e3409fc6d2b7c6556.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684322%2Fblogger-import%2Feb39d001ac9b06c129dd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684334%2Fblogger-import%2Fb6a1242a83e2e9876171.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684343%2Fblogger-import%2F405e3409fc6d2b7c6556.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I had talked to the company 4 months earlier, then 1 month ago, and then two days ago to make sure the reservation is complete. But this morning, they were not responding. Mike and I scoured the area looking for the company, talked to their sister company, called the company number, and finally got a text from the company stating the reservation was not confirmed. I was FREAKING OUT. No no no! Not cancelled!
 
@@ -43,7 +41,7 @@ Linda took this photo of me on the boat and I really liked it!
 
 THE WATER AND ISLAND WERE GORGEOUS!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684373/blogger-import/a425b59abeafca38a212.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684382/blogger-import/b4d072071926e83bb12b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684392/blogger-import/61812139155b69663fc6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684400/blogger-import/7a3de0ecc72f9c772cd9.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684407/blogger-import/0d039f31b0b4d551dafa.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684415/blogger-import/002e7823e804642c5f66.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684382%2Fblogger-import%2Fb4d072071926e83bb12b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684400%2Fblogger-import%2F7a3de0ecc72f9c772cd9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684415%2Fblogger-import%2F002e7823e804642c5f66.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was just us and a couple free divers that left quickly after we arrived.\
 There was even a bouncy obstacle course on top of the water for us to play on. They also had a bar and restaurant we could order from. Mario, Mike and I swam and played on the obstacles. Everyone enjoyed the clear and slightly chilly water!  
@@ -66,9 +64,9 @@ We headed back to see a bit of split before we had to be back onboard. 
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733345/blogger-import/b7a251335758099ec18c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733348/blogger-import/b5f5a1313153bdf450db.jpg)
 
-We found a good spot to have lunch and then walked around aimlessly in old town Split. 
+We found a good spot to have lunch and then walked around aimlessly in old town Split.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733351/blogger-import/985eaa5236696bca9646.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733354/blogger-import/af110693daef38cfe534.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733358/blogger-import/16bdc30a79fadb7b555f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733361/blogger-import/273e13d7e65a517702b3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733354%2Fblogger-import%2Faf110693daef38cfe534.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733361%2Fblogger-import%2F273e13d7e65a517702b3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We all found gelato and had to return to the boat. Our dinner host insisted we try the ice cream in Croatia. 
 
@@ -82,6 +80,6 @@ After dinner we went straight to bed because tomorrow's stop is Venice!
 
 Here is an after and before scuba comparison:
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733435/blogger-import/7c7a674cb8191b4824e9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733444/blogger-import/d0aaf2e3c340c6f7878d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733450/blogger-import/5f1cd56f8f200b1415af.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733453/blogger-import/f863603001b8aa8517e9.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733444%2Fblogger-import%2Fd0aaf2e3c340c6f7878d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733453%2Fblogger-import%2Ff863603001b8aa8517e9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Total distance walked in Croatia: 8.71 miles.

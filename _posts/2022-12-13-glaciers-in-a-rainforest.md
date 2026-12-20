@@ -30,12 +30,9 @@ We made the drive up to Fox Glacier which was a scenic easy three miles to get t
   
 
 
-It was a quiet trail so early in the morning and we could see the parking lot filling up on our way past it later that afternoon. 
+It was a quiet trail so early in the morning and we could see the parking lot filling up on our way past it later that afternoon.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680980/blogger-import/2693d520e335e533c334.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680989/blogger-import/f9b534c24c58ea5bdae5.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680995/blogger-import/fe5d2d6bfe98d4f3305c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680999/blogger-import/4b8f5d760762a5925577.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680989%2Fblogger-import%2Ff9b534c24c58ea5bdae5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680999%2Fblogger-import%2F4b8f5d760762a5925577.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 If you look closely at the second photo, you can see the arrow pointing to the view of the glacier!
 

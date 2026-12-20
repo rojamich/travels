@@ -57,10 +57,7 @@ We walked through China town and our mouths watered at all the photos of food.
 
 We came upon this church and neat looking bank that reminded me of the ornate Gringotts bank!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689154/blogger-import/c3f445915052b8fca255.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689164/blogger-import/1cf10bf7fa4aee562328.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689175/blogger-import/06645be857be6f122cd8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689184/blogger-import/b5dfc39f1709c423c777.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785689164%2Fblogger-import%2F1cf10bf7fa4aee562328.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785689184%2Fblogger-import%2Fb5dfc39f1709c423c777.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Before we started the tour, Mike found an awesome ramen place nearby. I am craving it just thinking of that ramen! It was so spicy and delicious!    
   
@@ -127,10 +124,7 @@ Apparently, the Milanesi people view Romans as dirty, inefficient, and corrupt. 
 
 We followed the tour to our next stop nearby, the Galleria dedicated to Victor Emmanuel II. There is a bar inside that has been there since the beginning! 1867! Everything was highly decorated from the ceiling to the walls and even the tiled floor!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689230/blogger-import/b49abec5e34212a47199.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689235/blogger-import/4a95cbcbeeb55b6a7cae.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689251/blogger-import/918c468c258d5658ae98.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689260/blogger-import/656f346755d708fa3370.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785689235%2Fblogger-import%2F4a95cbcbeeb55b6a7cae.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785689260%2Fblogger-import%2F656f346755d708fa3370.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is the coat of arms for the city of Milan.
 
@@ -158,12 +152,9 @@ Exiting the building, we see the statue of da Vinci in the square and the artwor
   
 
 
-Something we didn't know was how Milan is renowned for its opera! There's even a famous opera house here: La Scala. 
+Something we didn't know was how Milan is renowned for its opera! There's even a famous opera house here: La Scala.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689315/blogger-import/aafbd9fee1bc77d0c273.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689323/blogger-import/c48a3929208c71379854.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689331/blogger-import/2b32a10c2b3a1b1e5b91.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689340/blogger-import/6e1ce7d8d6360e9742b5.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785689323%2Fblogger-import%2Fc48a3929208c71379854.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785689340%2Fblogger-import%2F6e1ce7d8d6360e9742b5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This is where our tour ended. We headed back to our Airbnb and packed for tomorrow's journey to Lake Como! And our last leg of our vacation.
 

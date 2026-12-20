@@ -42,9 +42,9 @@ We walked down through the pedestrian-only walkways and admired the views. Did I
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687345/blogger-import/e81c778885610f2ac00b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687354/blogger-import/37dab35e711798bc0883.jpg)
 
-Everything was so lush and bright in the middle of summer! We explored near the waterfront which brought insanely amazing views! 
+Everything was so lush and bright in the middle of summer! We explored near the waterfront which brought insanely amazing views!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687364/blogger-import/b250bc1d9645a4019c27.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687373/blogger-import/a7572301ee149e7bbdfb.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687383/blogger-import/f0f366b4cf884e80453b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687391/blogger-import/61c9d38b8fd0eb477e56.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785687373%2Fblogger-import%2Fa7572301ee149e7bbdfb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785687391%2Fblogger-import%2F61c9d38b8fd0eb477e56.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Who needs a fountain like this with the lake just feet away???
 
@@ -54,7 +54,7 @@ We found this odd orb, what looks like the head of the Statue of Liberty, and th
 
 The bathrooms were hit-and-miss here with having to pay. Thankfully this one was free. You walk in and the toilet seat is attached to the wall, folded up about chest height with a metal handle. There's a large sink-shaped thing beneath it. You pull it down and have to hold it down with your weight to use it. Once you're done, you stand up (yes, it does smack you in the ass on the way back up) and automatically flushes once it returns to the up position. There is a tiny spout on the left-hand side that spits out soap and a hole that shoots water out and you wash your hands over the sink/toilet hole. So strange lol Mike said the seat looked like the shoulder guards on a roller coaster.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687416/blogger-import/986e9522115b0700dd68.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687426/blogger-import/a04ac1401bebbd0e6e80.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687436/blogger-import/06f7442c5ec32f84e257.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785687445/blogger-import/cea1b62cabed82c824b7.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785687426%2Fblogger-import%2Fa04ac1401bebbd0e6e80.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785687445%2Fblogger-import%2Fcea1b62cabed82c824b7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was a challenge to find an open lunch place but we did find good pasta at last! We continued walking along the waterfront and found this sign with the Swiss flag! Win-win!
 

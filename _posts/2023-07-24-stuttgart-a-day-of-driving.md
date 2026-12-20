@@ -58,10 +58,7 @@ It was a beautiful day and there were lots of shops open. Parking was relatively
 
 We found the marketplace which is held in what looks like an old train station! It had the biggest loaf of bread we have ever seen!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682159/blogger-import/b2dfb6e8174672210b4f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682168/blogger-import/fdfff4b2b0a343f7cf18.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682178/blogger-import/0eb1f625b3dcd77c455b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682186/blogger-import/0138cd365c179aca9cdf.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682168%2Fblogger-import%2Ffdfff4b2b0a343f7cf18.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682186%2Fblogger-import%2F0138cd365c179aca9cdf.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After, we found the Marienplatz which had a massive, live jazz event! We also walked the Schillerplatz which was filled with cobblestone and a statue. It was really neat to admire the architecture!
 
@@ -72,10 +69,7 @@ It was time to try a doner! Mike was eagerly waiting to try this so we can compa
 
 We found a bench and ate our doners and admired the view in this huge city park!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682193/blogger-import/9d4654900aee063994a2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682200/blogger-import/275b07280d0b6b4416f3.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682211/blogger-import/5ef591a8f43a1ba8ab43.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682221/blogger-import/d5ab7337da1d571c3354.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682200%2Fblogger-import%2F275b07280d0b6b4416f3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682221%2Fblogger-import%2Fd5ab7337da1d571c3354.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The food was really good! I could do with smaller pieces of veggies but beggers can't be choosers haha. It was a nice way to take a break because we were really tired! We had to get moving because it looked like a storm was rolling in!
 
@@ -86,10 +80,7 @@ The food was really good! I could do with smaller pieces of veggies but beggers 
 
 We ended our day in Stuttgart by driving to the Birkenkopf which is a trailhead that leads to a hill stacked with rubble from WWII. The city was in ruins and the residents stacked all the rubble at the top of this hill.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682260/blogger-import/f298af214c6cbbb2aca8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682270/blogger-import/f795c8b22132aa10d018.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682277/blogger-import/472dc0fba9e750e7a7a2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682284/blogger-import/588edc7d5b46f27b10bb.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682291/blogger-import/cf798e78e69ac6d5c3c7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682301/blogger-import/4f26f72cb42c56f77583.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682270%2Fblogger-import%2Ff795c8b22132aa10d018.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682284%2Fblogger-import%2F588edc7d5b46f27b10bb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682301%2Fblogger-import%2F4f26f72cb42c56f77583.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The hike was sad but beautiful. The view of the city below was magnificent. 
 

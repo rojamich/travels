@@ -25,17 +25,17 @@ Preparing for Frankfurt this day was more challenging as we had read a few negat
 
 We got to the station to take our planned train into Frankfurt from Bad Homburg. We quickly found out tht there were several delays and cancelled trains due to repairs and ours was rescheduled for 3 hours later! We had bought a day pass train ticket so we thought ALL fares to Frankfurt were cancelled, so we went to ask about our options at the info desk. The man who helped us looked puzzeled and said...well why don't you just take the next train? It leaves for Frankfurt every 30 minutes? Oh WOW! HA! We had no idea. 10 minutes later, our train had arrived and we were on our way!
 
-After a quick coffee stop, we walked through the financial district, a Michael Rojas favorite <3 
+After a quick coffee stop, we walked through the financial district, a Michael Rojas favorite <3
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681613/blogger-import/f90677ca748cd830f187.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681621/blogger-import/8aaa64f5b769292bf2de.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681628/blogger-import/45766c2a7fbfe1d7c00a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681638/blogger-import/0eee11f8bd1de32b8f96.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681621%2Fblogger-import%2F8aaa64f5b769292bf2de.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681638%2Fblogger-import%2F0eee11f8bd1de32b8f96.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-As we walked through the city, we admired the contrasting old vs. new infastructure! It was really cool to see how different it all was. Every building was completely different from the next on every street! They were so unique we felt like we could walk around for hours and not see the same type twice. 
+As we walked through the city, we admired the contrasting old vs. new infastructure! It was really cool to see how different it all was. Every building was completely different from the next on every street! They were so unique we felt like we could walk around for hours and not see the same type twice.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681648/blogger-import/a84d67495cd5fafd0e42.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681657/blogger-import/6be1f8b154e795bb09aa.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681665/blogger-import/d9ea0c4d2ba8d3bb6d39.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681669/blogger-import/b2a2af342a25c3b0604c.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681657%2Fblogger-import%2F6be1f8b154e795bb09aa.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681669%2Fblogger-import%2Fb2a2af342a25c3b0604c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We made our way down to the water front to get a look at their lock bridge (similar to Paris's!)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681673/blogger-import/bc050d90d0ac279c87e8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681683/blogger-import/31e033d5fb6aeae4a188.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681693/blogger-import/993bb62c6ad031d66b9a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681701/blogger-import/6ba0e61c3f54bd2628d0.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681683%2Fblogger-import%2F31e033d5fb6aeae4a188.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681701%2Fblogger-import%2F6ba0e61c3f54bd2628d0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was really cool to see the way the gold locks glinted in the sunlight! We tried to come back for another photo later without the ferries but they were parked and it became overcast. 
 
@@ -51,7 +51,7 @@ The train brought us back to Frankfurt where we got amazing massages and a woman
 
 The time finally came. the Moment we were waiting for...KHINKALIIII! A Georgian Restaurant in Frankfurt was open at 6pm and we raced over. Finding the entrance was a bit more challenging but after several rounds of stairs, we finally nailed it. It was really fancy and we were terribly underdressed. Thankfully they didn't care and we got our food ordered. It was fantastic food and I wish we were going back for more!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681800/blogger-import/ae0d8f10ef47d35070d1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681803/blogger-import/ec1d7ea8d3a6be1aa2b6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681807/blogger-import/9f85c29ca02ce2ae6642.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681811/blogger-import/2f8c1b4c9a945bd76cdb.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681803%2Fblogger-import%2Fec1d7ea8d3a6be1aa2b6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681811%2Fblogger-import%2F2f8c1b4c9a945bd76cdb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was an insanely long day and after a few train delays we didn't make it back to Bad Homburg until 9pm! So grateful for this crazy journey.
 

@@ -35,11 +35,9 @@ The river narrowed and narrowed until it was covered in greenery! We didn't know
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787490779%2Fblogger-import%2F6c3e91552de63bd989c5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787495976%2Fblogger-import%2F06452493ced55aeaf350.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787930604%2Fblogger-import%2F6a4984ad8d748dc07eb1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787930697%2Fblogger-import%2F91b0641870a026cf84a1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-The wildlife was out in abundance for our viewing! We were able to stop and visit the local tribe. 
+The wildlife was out in abundance for our viewing! We were able to stop and visit the local tribe.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715620/blogger-import/52b16762b155da93beb9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715629/blogger-import/c0ff50e338ff5601a765.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715636/blogger-import/daf0eedfba45b76c0895.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715645/blogger-import/c628bd4da9292dc1e228.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715629%2Fblogger-import%2Fc0ff50e338ff5601a765.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715645%2Fblogger-import%2Fc628bd4da9292dc1e228.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here you can see the soccer pitch and their classroom! They wear adorable Catholic uniforms and have a library too! The families here have grown astronomically in the last decade.
 
@@ -47,7 +45,7 @@ Here you can see the soccer pitch and their classroom! They wear adorable Cathol
 
 It was amazing to see an 88-year-old man out canoeing and fishing - it's amazing to see his mobility and activity at that age #lifegoals. On our walk back from the river to our lodge, we got to see the pigs, chickens, chicks, and dogs :). I forgot to mention that every day, my hair would get bigger and bigger! The humidity was making me look like Monica from Friends 😂
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715712/blogger-import/ee516d78b6773b97c033.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715721/blogger-import/34f41f5642dd65ca31fc.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715732/blogger-import/0df3ee3588e6a02bd997.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715742/blogger-import/5a009344872c8140d854.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715721%2Fblogger-import%2F34f41f5642dd65ca31fc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715742%2Fblogger-import%2F5a009344872c8140d854.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I've never seen the fish hide laid out to dry this way; it was pretty gross for me, lol. Here you can see Mike showing where the water level rises during the wet season! You can see the water level mark on the trees!
 

@@ -53,11 +53,9 @@ Of course no adventure is complete without some gelato! I tried blueberry crumbl
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2240%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785690311%2Fblogger-import%2F60d3e4957aa3098b25e9.jpg%22%7D%2C%7B%22x%22%3A%220%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785690331%2Fblogger-import%2Ff92c2427c68c710e68a6.jpg%22%7D%2C%7B%22x%22%3A%2275%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785690346%2Fblogger-import%2F926d34e730a54ae8368d.jpg%22%7D%2C%7B%22x%22%3A%2215%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785690371%2Fblogger-import%2Fafe22e2f78288f5be391.jpg%22%7D%2C%7B%22x%22%3A%2251%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785690425%2Fblogger-import%2Fdd4d6bb659b2cc20463a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-After boarding up we took a ride to a spot our tour guide knew of where he routinely sees animals. This did not disappoint and we saw ostriches and kudu (their antelope!)  
+After boarding up we took a ride to a spot our tour guide knew of where he routinely sees animals. This did not disappoint and we saw ostriches and kudu (their antelope!)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690444/blogger-import/6d1b242204cd48689f4c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690453/blogger-import/edb4eed89ad66070059d.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690464/blogger-import/c95fb9c551696f73688e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690472/blogger-import/e385aba4f0b7b521421e.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785690453%2Fblogger-import%2Fedb4eed89ad66070059d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785690472%2Fblogger-import%2Fe385aba4f0b7b521421e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our next stop took us to Cape Point where we hiked up to a lighthouse! It was really cool and you can see it was a day of warnings! We did not see any baboons but the idea that these signs were necessary is alarming! Apparently they can become quite aggressive especially when food is involved.
 
@@ -69,7 +67,7 @@ The views from the hike and lighthouse were incredible and it was absolutely wor
 
 Our final stop in the tour took us to the Cape of Good Hope where we were greeted with resting Kudu and an ostrich by the ocean?? Who would've thought! What an incredible day of having seen so many unexpected sights! Our guide was so enthusiastic and thoughtful, we were so lucky to have found him. If you're curious, we usually use Viator to find experiences like this, the cooking class in Florence, and the kayaking in Venice.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690565/blogger-import/45268669e97fbf108965.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690574/blogger-import/2abbcd2f3079d6744c47.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690584/blogger-import/f7325949cbd81fcb15c4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690594/blogger-import/1412bcd5e1e39034de1d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785690574%2Fblogger-import%2F2abbcd2f3079d6744c47.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785690594%2Fblogger-import%2F1412bcd5e1e39034de1d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Sorry for the blurriness of the photo but we were in the car and I only had a moment to capture the bird and beautiful blooming flowers. It is the beginning of spring here - hence the amazing weather :)
 

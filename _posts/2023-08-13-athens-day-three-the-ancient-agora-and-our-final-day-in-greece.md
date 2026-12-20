@@ -65,7 +65,7 @@ This view lets us see the path taken for the yearly parade up to the Acropolis (
 
 The tour came to an end and we headed into the city to see some Atlas Obscura sites. One of which, is this tiny, old church, surrounded by modern buildings! We passed two churches to get to this one, haha!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686320/blogger-import/f5518b532cf99f504f40.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686329/blogger-import/abcc38e5d9092546c683.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686337/blogger-import/43546eb87721983f25ef.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686340/blogger-import/6cf5d4f9c62b0eb17fff.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686329%2Fblogger-import%2Fabcc38e5d9092546c683.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686340%2Fblogger-import%2F6cf5d4f9c62b0eb17fff.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We stopped for gyro lunch and they gave us a free dessert called Revani.\
 It tasted like cake and was very moist!  

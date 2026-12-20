@@ -23,10 +23,7 @@ The Pantheon is a come-when-you-want museum and stunning to see! We got in and t
 
 Mike describes it as mixture of a museum and church (That is also what it has been throughout history lol). The solemnness of a church with the history of a museum. I accidentally took a photo of it in black and white but I think it looks neat!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672605/blogger-import/99fb0164d28d22b127ed.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672645/blogger-import/e7b9e865554f50053d7d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672650/blogger-import/d99b5fbe3f9c1ada28ee.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672684/blogger-import/6fa553c6df8287055ee5.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785672645%2Fblogger-import%2Fe7b9e865554f50053d7d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785672684%2Fblogger-import%2F6fa553c6df8287055ee5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We made it to the Père Lachaise Cemetery which houses Jim Morrison, Oscar Wilde, and other famous deceased. We had no idea this was still an active cemetery and there was actually a funeral going on at the time. The tombstones were massive! Some looked like the size of studio apartments in San Diego.
 

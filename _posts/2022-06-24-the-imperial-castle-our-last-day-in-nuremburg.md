@@ -20,10 +20,7 @@ There was another surprisingly large museum inside displaying the ancient weapon
 
 We were able to climb the stairs up this tower to see the best views of Nuremburg!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678969/blogger-import/6844ef6f266b6f2f16cc.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678972/blogger-import/22b20f2e1844e8a6c2bf.jpg).jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678976/blogger-import/f85346aacb3e7bd2e671.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678980/blogger-import/8b13d7e5db2029d0b397.jpg).jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785678972%2Fblogger-import%2F22b20f2e1844e8a6c2bf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785678980%2Fblogger-import%2F8b13d7e5db2029d0b397.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This was the best part of the castle, in my opinion! Crazy steps and all! We snagged a couple more good photos on the way out. 
 

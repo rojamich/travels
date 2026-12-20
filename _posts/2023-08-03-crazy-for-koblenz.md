@@ -25,7 +25,7 @@ Wow! This city has So much history we needed way more than 9 hours!
 
 I woke up this morning with Rosine on my head and Mike woke up very startled and confused by Otto attacking his feet like a WWE wrestler! They were all over the place this morning.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682632/blogger-import/d7e17174f27d6fd0bc17.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682642/blogger-import/d50a876effaed7400494.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682653/blogger-import/b7d7fe420c4bedbd1621.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682661/blogger-import/9e86368c29d9718d6405.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682642%2Fblogger-import%2Fd50a876effaed7400494.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682661%2Fblogger-import%2F9e86368c29d9718d6405.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We also found a feather in our egg carton this morning because the eggs aren't refrigerated here, straight from the chicken!
 
@@ -41,7 +41,7 @@ We continued to flaner the city and found a few other neat squares with bronze s
 
 Around the backside of the church we found this massive thumb sticking up out of the ground! The detail was incredible and it had a proper loop fingerprint pattern! Me for scale haha.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682764/blogger-import/5f47de4f6af9270e84f8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682773/blogger-import/af8632505343150450cf.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682782/blogger-import/ca15daef8debd5c8b792.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682791/blogger-import/9211cc473a6a287f904e.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682773%2Fblogger-import%2Faf8632505343150450cf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682791%2Fblogger-import%2F9211cc473a6a287f904e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We made our way to the Moselle river and saw a cable car that will take you across it! Our next stop was the fort across the river so we looked at each other and said, should we do it?! Heck yes! Our first cable car trek together :)
 
@@ -59,9 +59,9 @@ We backtracked to the cable car and hopped on for the ride to Europe's second la
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%226%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785682896%2Fblogger-import%2Fd27a8a30a5f43ca4fc5e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%220%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785682914%2Fblogger-import%2F8800c9fc17b016732559.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785682927%2Fblogger-import%2F12da3e1321cbf21e796c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-Inside the innerwalls were a ton of vendors and stages being setup for some upcoming event. It was really cool to learn a lot of the history of the fort like how it was never attacked after being rebuilt by Prussia in 1828. There were a few museums, antiques, and war memorials. Seeing the tunnels under the massive fortress was the coolest part in my opinion.  
+Inside the innerwalls were a ton of vendors and stages being setup for some upcoming event. It was really cool to learn a lot of the history of the fort like how it was never attacked after being rebuilt by Prussia in 1828. There were a few museums, antiques, and war memorials. Seeing the tunnels under the massive fortress was the coolest part in my opinion.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682950/blogger-import/4218901961c294889575.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682960/blogger-import/790b6779ffc5c8794004.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682969/blogger-import/30e9350401535a2e062f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682977/blogger-import/e7c68378e0e639c22713.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682960%2Fblogger-import%2F790b6779ffc5c8794004.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682977%2Fblogger-import%2Fe7c68378e0e639c22713.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It started to sprinkle, then rain, and then absolutely pour! We ran for the nearest shelter within the fort which happened to be a biergarten stand to wait out the storm. 
 

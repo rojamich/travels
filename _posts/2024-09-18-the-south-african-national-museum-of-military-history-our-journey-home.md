@@ -45,58 +45,9 @@ After a short uber ride we were met with 5 buses filled with school children - h
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696712/blogger-import/45b8ea2005e067cc2a52.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696729/blogger-import/9be8b1b588f1856752a6.jpg)
 
-We were overwhelmed by the massive collection of war memorabilia that spanned over centuries. It, unfortunately, was not well-organized and we found ourselves moving back and forth through time. Much of it was not South African-related as well.  
-  
-  
-  
+We were overwhelmed by the massive collection of war memorabilia that spanned over centuries. It, unfortunately, was not well-organized and we found ourselves moving back and forth through time. Much of it was not South African-related as well.
 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696743/blogger-import/0ee413bdb4b94e09f548.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696751/blogger-import/3ec54c9e2946db22338b.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696759/blogger-import/d3bb9d69a3a19c247973.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696768/blogger-import/56bda5579e097aa65d4b.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696777/blogger-import/da0dac6771116ff978ff.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696785/blogger-import/e89f41c18cf62f61ee0d.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696792/blogger-import/d9db55438c2905702d27.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696802/blogger-import/1e6f2a4b46d689b50629.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696809/blogger-import/9e4e82e00d66ec7491e9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696818/blogger-import/d519d19b651d10ffcdb0.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696827/blogger-import/9ec3abb0609fe651759b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696836/blogger-import/7f040b2247a3ed96428d.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696846/blogger-import/0805df4362d757b00dbd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696853/blogger-import/65ad9ca2776afe25b4da.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696863/blogger-import/52af04c6a6e90c0df3a3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696872/blogger-import/6bddc546bb7cd5d7047d.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696883/blogger-import/0ad24e8401b5f1e7ec58.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696894/blogger-import/a59081c6f281d18a44c1.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696905/blogger-import/0eca28536f65277626c0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696915/blogger-import/1b1e0679e88d88213f02.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696751%2Fblogger-import%2F3ec54c9e2946db22338b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696768%2Fblogger-import%2F56bda5579e097aa65d4b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696785%2Fblogger-import%2Fe89f41c18cf62f61ee0d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696802%2Fblogger-import%2F1e6f2a4b46d689b50629.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696818%2Fblogger-import%2Fd519d19b651d10ffcdb0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696836%2Fblogger-import%2F7f040b2247a3ed96428d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696853%2Fblogger-import%2F65ad9ca2776afe25b4da.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696872%2Fblogger-import%2F6bddc546bb7cd5d7047d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696894%2Fblogger-import%2Fa59081c6f281d18a44c1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696915%2Fblogger-import%2F1b1e0679e88d88213f02.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were amazed at the size and condition of many of the pieces!
 

@@ -14,21 +14,16 @@ location:
 
 This morning we ate at the Rivori and it was nowhere near as good as Ginos. If you go to Florence, get some Ginos pastries please! However, during breakfast a woman came over to Mike and told him she initially mistook us for Ben Affleck and Jennifer Garner. Not a bad way to start the day but Mike is way more attractive!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673259/blogger-import/772892b13c02eb4bbe1c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673274/blogger-import/980a70bacc8d13565766.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673279/blogger-import/49a49517ecb750dd65a5.png)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673286/blogger-import/c9d2cd8a783a55962d5d.png)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785673274%2Fblogger-import%2F980a70bacc8d13565766.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785673286%2Fblogger-import%2Fc9d2cd8a783a55962d5d.png%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 _https://images.app.goo.gl/AX7fp9NFBkijPuJc9_
 
   
 
 
-We got to the Palazzo Vecchio and no one was there lol. Everyone must’ve raced to the David first thing! Or we just wake up earlier than everyone else on vacation. The signs weren’t very clear on where to go but we managed. No Rick Steve’s tour on this one so we were on our own. It was underwhelming but gave a history of some Greek Mythology. 
+We got to the Palazzo Vecchio and no one was there lol. Everyone must’ve raced to the David first thing! Or we just wake up earlier than everyone else on vacation. The signs weren’t very clear on where to go but we managed. No Rick Steve’s tour on this one so we were on our own. It was underwhelming but gave a history of some Greek Mythology.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673291/blogger-import/d6d2579aaf6a727d46ed.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673325/blogger-import/a1382d61d2e7f211585e.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673330/blogger-import/ccd5ee227cf432b7157d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673341/blogger-import/b50c2a276fdb2f2658f6.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785673325%2Fblogger-import%2Fa1382d61d2e7f211585e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785673341%2Fblogger-import%2Fb50c2a276fdb2f2658f6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We didn’t realize how quickly we would run through the museum and went off in search of a boar we had to pet, the Fontana del Porcellino. You rub the nose of the boar to ensure your return to Florence, and return we must!
 

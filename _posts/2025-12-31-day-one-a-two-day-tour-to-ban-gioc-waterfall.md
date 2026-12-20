@@ -50,73 +50,31 @@ We learned recently that when the dishes are shared, you scoop yourself a portio
 
 Our next stop was the Nguom Vai Cave, a large, underground labyrinth with incredible stalagmites (from the ground) and stalactites (from the ceiling)!
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717494/blogger-import/2b31135a6ecb4b86000d.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717494/blogger-import/2b31135a6ecb4b86000d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717497/blogger-import/fbbc699c2d9ac3def7d3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717497/blogger-import/fbbc699c2d9ac3def7d3.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717494/blogger-import/2b31135a6ecb4b86000d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717494/blogger-import/2b31135a6ecb4b86000d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717497%2Fblogger-import%2Ffbbc699c2d9ac3def7d3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717494%2Fblogger-import%2F2b31135a6ecb4b86000d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
  We followed our guide down sets of stairs and through the winding tunnels, ducking frequently and admiring the way they meet - growing from the ceiling and ground.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717501/blogger-import/039f718257b28fea0308.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717501/blogger-import/039f718257b28fea0308.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717504/blogger-import/b680289fa27c78fedc91.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717504/blogger-import/b680289fa27c78fedc91.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717507/blogger-import/0aa9be9d8a96742225ea.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717507/blogger-import/0aa9be9d8a96742225ea.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717501%2Fblogger-import%2F039f718257b28fea0308.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717504%2Fblogger-import%2Fb680289fa27c78fedc91.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717507%2Fblogger-import%2F0aa9be9d8a96742225ea.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The coolest-formed one was called the lotus!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717510/blogger-import/6c8793953b2f32ad2a77.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717510/blogger-import/6c8793953b2f32ad2a77.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717510%2Fblogger-import%2F6c8793953b2f32ad2a77.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717513%2Fblogger-import%2F997c94a3265d9f5fd802.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717525%2Fblogger-import%2Fb36e934912fcce12590d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-  
+In this photo, you can see just how large the cavities were at times. Thankfully, people were pretty reverent in here, which made the atmosphere more enjoyable.
 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717513/blogger-import/997c94a3265d9f5fd802.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717513/blogger-import/997c94a3265d9f5fd802.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717525/blogger-import/b36e934912fcce12590d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717525/blogger-import/b36e934912fcce12590d.jpg)
-
-  
-
-
-In this photo, you can see just how large the cavities were at times. Thankfully, people were pretty reverent in here, which made the atmosphere more enjoyable. 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717529/blogger-import/e9b8762c18158b2bcfb5.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717529/blogger-import/e9b8762c18158b2bcfb5.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717532/blogger-import/fb437585842f5915ff07.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717532/blogger-import/fb437585842f5915ff07.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717529%2Fblogger-import%2Fe9b8762c18158b2bcfb5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717532%2Fblogger-import%2Ffb437585842f5915ff07.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our guide pointed out how shimmery the formations can become! Light plays off the tiny calcite crystals on their surfaces :)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717536/blogger-import/26914776c93e4c832cf9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717536/blogger-import/26914776c93e4c832cf9.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717539/blogger-import/d1c98f7108c5a75f3c63.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717539/blogger-import/d1c98f7108c5a75f3c63.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717546/blogger-import/a503dab92f84441055fc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717546/blogger-import/a503dab92f84441055fc.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717556/blogger-import/4163455abd63a79321e0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717556/blogger-import/4163455abd63a79321e0.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717536%2Fblogger-import%2F26914776c93e4c832cf9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717539%2Fblogger-import%2Fd1c98f7108c5a75f3c63.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717546%2Fblogger-import%2Fa503dab92f84441055fc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717556%2Fblogger-import%2F4163455abd63a79321e0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The views just outside the tunnels were stunning and beautifully framed by flowers and sculptures!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717562/blogger-import/13789565aaec61b424d1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717562/blogger-import/13789565aaec61b424d1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717571/blogger-import/1b11d9a76638cdfd2c22.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717571/blogger-import/1b11d9a76638cdfd2c22.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717562%2Fblogger-import%2F13789565aaec61b424d1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717571%2Fblogger-import%2F1b11d9a76638cdfd2c22.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our next stop would be the Ban Gioc Waterfall - a must-see for our trip! It is the largest waterfall in Vietnam! It is around 100 feet high and about 1,000 feet wide 😱
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717574/blogger-import/31504799ecf6b1485c8a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717574/blogger-import/31504799ecf6b1485c8a.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717577/blogger-import/e630828f21e5a1c94c55.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717577/blogger-import/e630828f21e5a1c94c55.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717581/blogger-import/a685ed6e8ea70c5a2a23.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717581/blogger-import/a685ed6e8ea70c5a2a23.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717574%2Fblogger-import%2F31504799ecf6b1485c8a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717577%2Fblogger-import%2Fe630828f21e5a1c94c55.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717581%2Fblogger-import%2Fa685ed6e8ea70c5a2a23.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Leading up to the waterfall was a winding walkway that gave us a viewpoint of the Chinese border!
 
@@ -129,10 +87,7 @@ That's how close we were to China! Just across the river!
 
 There were beautiful rolling mountains and other sets of waterfalls surrounding us here.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717588/blogger-import/1ca025e818f82f0ae742.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717588/blogger-import/1ca025e818f82f0ae742.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717591/blogger-import/7be4ae440526db1c9884.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717591/blogger-import/7be4ae440526db1c9884.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717588%2Fblogger-import%2F1ca025e818f82f0ae742.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717591%2Fblogger-import%2F7be4ae440526db1c9884.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 They offered boat rides on the river, right up to the falls - we preferred the views from a distance, but it was cool to see China was running the same tours!
 
@@ -145,44 +100,11 @@ As we photographed and took in the scenery, a group aboard one of the tours star
 
 The final stop of the day was Chùa Phật Tích Trúc Lâm Bản Giốc - a Buddhist Pagoda. It was quite a little hike up a hill - there was a woman on a motorbike at the bottom, offering rides to the top! Our guide pronounced it as PERgoader, which I thought was pretty adorable, and I wish someone would tell me what I'm saying when I mispronounce Vietnamese.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717598/blogger-import/be3307e968e22afc1852.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717598/blogger-import/be3307e968e22afc1852.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717600/blogger-import/87fc2834740d08752f07.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717600/blogger-import/87fc2834740d08752f07.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717598%2Fblogger-import%2Fbe3307e968e22afc1852.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717600%2Fblogger-import%2F87fc2834740d08752f07.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The views at the top were stunning and totally worth the hike up!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717603/blogger-import/a8e3a9fa637b955eaa6a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717603/blogger-import/a8e3a9fa637b955eaa6a.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717607/blogger-import/f9c61fc86e1b702cbcda.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717607/blogger-import/f9c61fc86e1b702cbcda.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717611/blogger-import/60e6699045ba9127c7de.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717611/blogger-import/60e6699045ba9127c7de.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717611/blogger-import/60e6699045ba9127c7de.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717614/blogger-import/17f3b6d3ff14821ed0f2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717614/blogger-import/17f3b6d3ff14821ed0f2.jpg)
-
-  
-
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717618/blogger-import/94acf5412feca6c47148.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717618/blogger-import/94acf5412feca6c47148.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717618/blogger-import/94acf5412feca6c47148.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717621/blogger-import/89501966d5aa5ed0b35b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717621/blogger-import/89501966d5aa5ed0b35b.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717623/blogger-import/6a65c90b2019fb101be3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717623/blogger-import/6a65c90b2019fb101be3.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717626/blogger-import/c6e67ffd22a2d6a61f0b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717626/blogger-import/c6e67ffd22a2d6a61f0b.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717603%2Fblogger-import%2Fa8e3a9fa637b955eaa6a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717607%2Fblogger-import%2Ff9c61fc86e1b702cbcda.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717611%2Fblogger-import%2F60e6699045ba9127c7de.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717614%2Fblogger-import%2F17f3b6d3ff14821ed0f2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717618%2Fblogger-import%2F94acf5412feca6c47148.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717621%2Fblogger-import%2F89501966d5aa5ed0b35b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717623%2Fblogger-import%2F6a65c90b2019fb101be3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717626%2Fblogger-import%2Fc6e67ffd22a2d6a61f0b.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 To enter this area, you had to cover your knees and shoulders for religious modesty.
 
@@ -206,24 +128,8 @@ On the way back down, we spotted a gentleman feeding his chickens!
 
 That evening, we stayed at a hotel with a cool little town square nearby and ate some more food that was good but somewhat unidentifiable - go us!
 
-  
-
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717636/blogger-import/1d7ae139bfb8e42dfca1.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717636/blogger-import/1d7ae139bfb8e42dfca1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717639/blogger-import/fb6bac9af7b5ff0eec9b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717639/blogger-import/fb6bac9af7b5ff0eec9b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717636/blogger-import/1d7ae139bfb8e42dfca1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717636/blogger-import/1d7ae139bfb8e42dfca1.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717639%2Fblogger-import%2Ffb6bac9af7b5ff0eec9b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717636%2Fblogger-import%2F1d7ae139bfb8e42dfca1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 That evening, we went for a walk in the town and spotted this lovely group dancing - how neat!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717642/blogger-import/b11832fd1e7ab7732c93.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717642/blogger-import/b11832fd1e7ab7732c93.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717656/blogger-import/2b2f7d46053e2c5f9106.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717656/blogger-import/2b2f7d46053e2c5f9106.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717642%2Fblogger-import%2Fb11832fd1e7ab7732c93.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717656%2Fblogger-import%2F2b2f7d46053e2c5f9106.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

@@ -31,14 +31,6 @@ Across the street, outlined in cobblestones you can see where the Berlin Wall us
 
 We took a break to warm up in a nearby Starbucks with a view of the Brandenburg gate. The Goddess who tops it was once referred to as the Goddess of Peace but later renamed as the Goddess of Victory. We had thought the wall stood on its own as an entry marker to the city (much like the Arc de Triumph in Paris or the one in Rome) but it doesn’t look as imposing with the buildings beside it.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678539/blogger-import/8c78677c485197dbc2e2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678550/blogger-import/96890d22fa7fcd1f2c37.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678559/blogger-import/4eb46819a4680e9fe88b.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678568/blogger-import/afa0eca7bdd41d91ba7b.jpg).jpg)  
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785678550%2Fblogger-import%2F96890d22fa7fcd1f2c37.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785678568%2Fblogger-import%2Fafa0eca7bdd41d91ba7b.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This road is lined with embassies from all over the world. The war of Russia vs. Ukraine had just kicked off so the Russian embassy was gated and closed off to prevent damage or attacks.

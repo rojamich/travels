@@ -43,10 +43,10 @@ Our tour was for the underground stuff as well as the prison. Mike loved the tou
 
 The views from the palace were so beautiful.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684800/blogger-import/c1a25ed12e8e578aaabc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684804/blogger-import/e34bbcb15706cb77f1bb.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684808/blogger-import/877a8e555d2f0a60fab4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684811/blogger-import/a85c85f95cc8ef38569d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684804%2Fblogger-import%2Fe34bbcb15706cb77f1bb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684811%2Fblogger-import%2Fa85c85f95cc8ef38569d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We found a pasta place and got it to go to eat on the boat. (The ship food is NOT for us!) The pasta was so good, even cold! We would've liked to have a few more hours in Venice so we could take a ferry to the island of Morano (known for its blown glass) but we had to get back.   
 
-Total distance walked in Venice: 8.71 miles  
+Total distance walked in Venice: 8.71 miles
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684815/blogger-import/a574aab88f8fb41533eb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684819/blogger-import/252655209b73f74c8481.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684823/blogger-import/83ca9d234c038296ab5e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684833/blogger-import/0b54fd373f8b014ee9cf.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684819%2Fblogger-import%2F252655209b73f74c8481.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684833%2Fblogger-import%2F0b54fd373f8b014ee9cf.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

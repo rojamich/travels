@@ -27,17 +27,8 @@ We stopped into a nearby Italian restaurant for an early lunch to get warm and c
 
 Our next stop would be back at Unter Den Linden. Which means under the Linden trees. Rick Steve led us in the metro tunnel to see the history that remained. There were photos of how the city looked and even original signage.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678450/blogger-import/97581e342f2a9fd86b8c.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678460/blogger-import/256a03b77ac081456e4e.jpg).jpg)
-
-  
-
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678450/blogger-import/97581e342f2a9fd86b8c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678460/blogger-import/256a03b77ac081456e4e.jpg)
 
 The next statue is of a King of Prussia, Frederick the Great. Prussia, at the time, was known at the time to be very militaristic. Voltaire said “Whereas some states have an army, the Prussian Army has a state” which I thought was really interesting! He was a very interesting King being that he was smart, military wise as well as able to play the flute, spoke six languages and successfully ruled Prussia!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678469/blogger-import/74c4640e4eb676f06a4f.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678478/blogger-import/9b5890154e4715fff97f.jpg).jpg)
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678469/blogger-import/74c4640e4eb676f06a4f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678478/blogger-import/9b5890154e4715fff97f.jpg)

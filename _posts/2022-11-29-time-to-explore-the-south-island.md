@@ -22,13 +22,7 @@ location:
 
 After a 330am wake up, we made the drive up to Auckland for our flight down to Queenstown, in the south island of New Zealand. The flight was a quick 1.5 hour and the Queenstown airport was far superior to the Auckland airport. The view during the descent was fantastic!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680396/blogger-import/36e9658d8137f230c209.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680399/blogger-import/9f12663be3ec32ef5cd8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680403/blogger-import/816c920c49458bbdde20.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680406/blogger-import/f6d80b2e9bd3d87b95e6.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680399%2Fblogger-import%2F9f12663be3ec32ef5cd8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680406%2Fblogger-import%2Ff6d80b2e9bd3d87b95e6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were not prepared for the cold! Even more so here in the south island! The first photo is filled with glaciers!
 

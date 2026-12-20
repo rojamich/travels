@@ -78,7 +78,7 @@ On the way to dinner, we saw these apartment buildings listed on Atlas Obscura
 
 These are a few more sights on our walk to dinner.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686848/blogger-import/3fd6423c83e460d93cc1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686852/blogger-import/317e118ecdbe13763663.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686856/blogger-import/dc1e4d7c07450f1bc56d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686861/blogger-import/ba72134c5cdbbfa1e723.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686865/blogger-import/4fabb7984ed19a49c85a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686870/blogger-import/6920c1408e969f72a939.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686852%2Fblogger-import%2F317e118ecdbe13763663.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686861%2Fblogger-import%2Fba72134c5cdbbfa1e723.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686870%2Fblogger-import%2F6920c1408e969f72a939.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This one is my favorite because it's a stark contrast to Germany with its mostly drab Grey buildings. Italy is so bright and vivacious!
 
@@ -86,9 +86,9 @@ This one is my favorite because it's a stark contrast to Germany with its mostly
 
 We found an insanely fresh pasta place and sat beside some interesting Americans who said they hate how Milan is just a tourist trap and they miss being able to "smoke a fat blunt" lol   
 
-We enjoyed our pasta and if anyone asks why I love Italy so much, here are a few signs to explain  
+We enjoyed our pasta and if anyone asks why I love Italy so much, here are a few signs to explain
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686882/blogger-import/c9e4f3f5a4be23973a17.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686885/blogger-import/29f5a2f72abda62c080d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686888/blogger-import/9dbe95a28e8d2c989461.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686892/blogger-import/5cfc0cb073856c9a99c5.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686885%2Fblogger-import%2F29f5a2f72abda62c080d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686892%2Fblogger-import%2F5cfc0cb073856c9a99c5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This one means "eat whatever you like"
 

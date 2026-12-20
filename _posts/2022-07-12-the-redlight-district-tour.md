@@ -14,12 +14,9 @@ location:
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679348/blogger-import/fb55a72cd79797b1e777.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679353/blogger-import/8c91024915e9a1c3c543.jpg)
 
-That night, we were entertained by a different type of city walk offered by Rick Steve… The Redlight district! I was very surprised to see a whole store offering nothing but weird and different condoms! They were closed…so I guess no safe sex for anyone this evening lol. 
+That night, we were entertained by a different type of city walk offered by Rick Steve… The Redlight district! I was very surprised to see a whole store offering nothing but weird and different condoms! They were closed…so I guess no safe sex for anyone this evening lol.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679368/blogger-import/0acae4ed4cdf85840019.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679377/blogger-import/c135ae8e97c8f9343a4e.jpg).jpg)
-
-  
-
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679368/blogger-import/0acae4ed4cdf85840019.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679377/blogger-import/c135ae8e97c8f9343a4e.jpg)
 
 Next to a church, there was a statue dedicated to the unknown sex worker. Later in the evening there were streets filled with windows facing the road and women in skimpy clothing waiting for an offer from a john behind them.
 

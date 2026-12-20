@@ -32,9 +32,7 @@ Still not feeling super we didn't want to miss our last safari so we climbed abo
 
 But many of the roads looked desolate like this:
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785695566/blogger-import/6cc1ed56351f903f0786.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785695573/blogger-import/13dd5105c1e630faf68a.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785695584/blogger-import/aee658bfcd27260195c9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785695593/blogger-import/2ab0f36b7f31e8f3200d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785695573%2Fblogger-import%2F13dd5105c1e630faf68a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785695593%2Fblogger-import%2F2ab0f36b7f31e8f3200d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We had picked up a few more groups on the way (9 of us total) and I loved getting to know them on the drive! One couple was from the UK, another from Japan, and three people from South Korea! They were all very well-traveled!
 
@@ -92,11 +90,9 @@ Something fascinating is that this river separated Namibia and Botswana! The res
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%221%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785696019%2Fblogger-import%2F6ef7a3ebab9a897b9f75.jpg%22%7D%2C%7B%22x%22%3A%2280%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785696038%2Fblogger-import%2F31036f83fef87709daf7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785696057%2Fblogger-import%2Fd3b5fb1857645a7a9407.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-Our first stop brought us to many bird species and the close up Cape Buffalo! I liked how brave this bird is just sitting on this massive animal. 
+Our first stop brought us to many bird species and the close up Cape Buffalo! I liked how brave this bird is just sitting on this massive animal.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696075/blogger-import/bf4ac47f1698426f7e73.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696083/blogger-import/a6679323b8c57252e397.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696091/blogger-import/1261fd4e66e5eca4ce8b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696098/blogger-import/e2de4c80653b62516b25.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696083%2Fblogger-import%2Fa6679323b8c57252e397.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696098%2Fblogger-import%2Fe2de4c80653b62516b25.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Growing up I watched the movie, "[The Rescuers Down Under](https://youtu.be/Ul_PhSSnyGk?si=tZHXQulU84K_I7Em)" and it gave me nightmares for so long! This all came crashing back when we saw these monitor lizards! I think it's the creepy way they move that get me the most. However, I am fascinated by Komodo dragons. 
 
@@ -108,9 +104,7 @@ It was wild, pun intended, to see the hippos so close! Check out this giant bird
 
 We got to see another herd of elephants and our riverboat guide gave us lots of time to admire and photograph them 🙂
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696225/blogger-import/bf3f8714cf1883c38ab0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696235/blogger-import/3513c80b91d6aacd3b96.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696244/blogger-import/2b92f77dd6af42ffb86b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696254/blogger-import/0af5e4dba38ab414d109.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696235%2Fblogger-import%2F3513c80b91d6aacd3b96.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696254%2Fblogger-import%2F0af5e4dba38ab414d109.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We even got a chance to get up-close photos with them! Something we will cherish forever. We are so grateful we had a good guide for this part of the safari and everyone had a chance to enjoy the experience at their own pace. 
 
@@ -130,8 +124,6 @@ Is this the weirdest bird you've ever seen?? Because it is for me! It's a Greate
 
 We truly enjoyed this wonderful group of people and swapped numbers and photos with them. We have plans to meet up with some of them on our trip this winter to Korea and Japan!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696328/blogger-import/1aa960f0d8d2262110df.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696333/blogger-import/214309af15eb0530e741.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696338/blogger-import/a9cd1f64527c89e13348.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785696348/blogger-import/020eef7d127e13182715.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696333%2Fblogger-import%2F214309af15eb0530e741.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785696348%2Fblogger-import%2F020eef7d127e13182715.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After an hour drive we made it back before it was dark to grab pizza for dinner as we were trying to get back to feeling 100% for our next day's adventure: whitewater rafting! We also stopped by the grocery store to get some fruit.

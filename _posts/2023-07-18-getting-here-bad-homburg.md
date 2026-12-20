@@ -43,7 +43,7 @@ We returned to Oregon for 20 hours before taking a flix bus to PDX for a redeye 
 
 Thankfully, we were able to reschedule much of what we planned in NY for the remaining time we had there! We got in and immediately napped as we were both experiencing migraines and exhausted. We woke up and went right to our escape room!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681157/blogger-import/5ab00e043d7449f7a039.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681159/blogger-import/eac31abe38314cd5f00d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681163/blogger-import/77f76770037554bf83bc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681168/blogger-import/df77bd2376498a1d07d0.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681159%2Fblogger-import%2Feac31abe38314cd5f00d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681168%2Fblogger-import%2Fdf77bd2376498a1d07d0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is us playing at the same Escape Room in 2018 and now us playing in 2023! The first time we did the Train Escape (easily still one of the best games we have ever experienced) and this time was a Baking Escape which was really fun and cute!
 
@@ -67,6 +67,6 @@ After a couple train rides we were finally back at the airport and rushing to fi
 
 Seven hours later, we made it into Amsterdam and headed to customs where the line was atrocious! This was definitely not the experience we had visiting in winter haha! After about an hour and a half in the customs line, we were on our next flight to Frankfurt, Germany which was only about an hour long (thankfully!) Our host picked us up at the airport and we headed to our stay for the next 11 days <3 Watching her four cats while she travels to Spain!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681256/blogger-import/0293b54ba867f2d0dbc3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681261/blogger-import/757fcb24e73e24cc63b2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681271/blogger-import/168aabed79ad544d3c25.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681280/blogger-import/31f6c2329433e0a34393.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681261%2Fblogger-import%2F757fcb24e73e24cc63b2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681280%2Fblogger-import%2F31f6c2329433e0a34393.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 See Carly on the left and Rosina on the right. I will post more of the other two over the next 10 days!

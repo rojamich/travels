@@ -15,12 +15,9 @@ location:
 
 The train ride there was completely captivating. I fell in love with the French countryside and we wove through the snow-covered mountains of the Vanoise National Park. 
 
-The photos do not do it justice! Dang glare from the lights on the train! Can you see the tiny frozen waterfalls in the second photo? 
+The photos do not do it justice! Dang glare from the lights on the train! Can you see the tiny frozen waterfalls in the second photo?
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673049/blogger-import/6dc9ee7f364b24841c68.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673073/blogger-import/36786da591fa8f3bde0a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673077/blogger-import/6fcc5250f92d81a50f19.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785673118/blogger-import/fd8d4d641670c92d29f4.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785673073%2Fblogger-import%2F36786da591fa8f3bde0a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785673118%2Fblogger-import%2Ffd8d4d641670c92d29f4.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I found our first portion of the train ride to be a bit cramped and Mike did not have enough leg room. At the stop at the station to transfer to our connection towards Florence, we found a café where we had an abysmal lunch. Neither of us were satisfied with this and grabbed a couple snacks from a vending machine on the next platform. This is where we tried a bar called “Bueno”! and bueno they were! They were similar to kitkats but I think it had caramel in it. Mike says kitkats taste like poop now, in comparison. 
 

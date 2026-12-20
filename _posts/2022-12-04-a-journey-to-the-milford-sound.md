@@ -32,25 +32,15 @@ We made a stop for coffee about 2 hours away from the Milford Sound to try and b
 
 The scenery was great along the way but I could do without all the construction!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680507/blogger-import/a6a2116a3ed1d8dbeb97.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680516/blogger-import/b6dff6be323d74535e31.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680524/blogger-import/ab114d9d645be2586373.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680528/blogger-import/e8a96441911f7c231059.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680516%2Fblogger-import%2Fb6dff6be323d74535e31.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680528%2Fblogger-import%2Fe8a96441911f7c231059.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The journey was worth the views that the Milford Sound delivered!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680532/blogger-import/be260c69a1983721f11e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680538/blogger-import/13a14483917943603e72.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680545/blogger-import/2504d99ea4624256bae1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680548/blogger-import/d78277de3849a31c112c.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680538%2Fblogger-import%2F13a14483917943603e72.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680548%2Fblogger-import%2Fd78277de3849a31c112c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-  
+The Kea is another well known bird here!
 
-
-The Kea is another well known bird here!  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680551/blogger-import/e0242cef84736a4838cb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680556/blogger-import/fa1b7aa334f02533a442.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680560/blogger-import/7a94012424da7a5ffbac.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680564/blogger-import/9972d228b9672a0eaaaa.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680556%2Fblogger-import%2Ffa1b7aa334f02533a442.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680564%2Fblogger-import%2F9972d228b9672a0eaaaa.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We saw the do not feed sign and then immediately watched someone feed this Kea.
 

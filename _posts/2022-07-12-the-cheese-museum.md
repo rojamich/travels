@@ -37,19 +37,10 @@ We were hoping to see the Anne Frank house this day but all the tickets were sol
 
 This was the no-cheese boat tour. While we waited for our tour, we headed to the cheese museum! How cool is that?? We tried about 15 different cheeses upstairs.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679317/blogger-import/60aa180168522174038a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679323/blogger-import/315d2ff8831cc32d4dcf.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679327/blogger-import/d70ac1b75644e5b6a3cb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679330/blogger-import/9a5d7c3fb0b35cdcab9d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679323%2Fblogger-import%2F315d2ff8831cc32d4dcf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679330%2Fblogger-import%2F9a5d7c3fb0b35cdcab9d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Then we headed downstairs to learn about the process of making cheese. They had some really cute traditional outfits for us to pose with.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679333/blogger-import/d4930dbac9b7ef85d759.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679336/blogger-import/b40f208aa86f432d4b25.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679340/blogger-import/d58542703dfae11e594f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679343/blogger-import/b352b7940c4d5ae3db00.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679336%2Fblogger-import%2Fb40f208aa86f432d4b25.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679343%2Fblogger-import%2Fb352b7940c4d5ae3db00.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We got some goat cheese to dip in the balsamic dressing from there and it will be so fun to have during a date/reading night! I’m really excited to do that!

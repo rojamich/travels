@@ -14,19 +14,13 @@ location:
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679132/blogger-import/68c77997315cd6d06759.jpg) 
 
-Mike ended up finding the public urinal, lucky guys! Its right off the canal which is how we realized people probably keep drowning…  
+Mike ended up finding the public urinal, lucky guys! Its right off the canal which is how we realized people probably keep drowning…
 
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679151%2Fblogger-import%2F0f3cd1d707ede93c18c6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679171%2Fblogger-import%2Fe55819d5e4b08bbc4f52.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679141/blogger-import/9a5d2a34956b1328f035.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679151/blogger-import/0f3cd1d707ede93c18c6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679162/blogger-import/f0dd44b3555a6d0d314b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679171/blogger-import/e55819d5e4b08bbc4f52.jpg)
+Here is the pie we were told was famous and usually has 3-hour long lines! It wasn’t bad but it was no Julian Pie Company.
 
-Here is the pie we were told was famous and usually has 3-hour long lines! It wasn’t bad but it was no Julian Pie Company. 
-
-  
-
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679184/blogger-import/616738366ae24634ae5a.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679184/blogger-import/616738366ae24634ae5a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679193/blogger-import/bc5cdbf637522c7defb3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679204/blogger-import/011a20ad0e7ea77fdbef.jpg)
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679193/blogger-import/bc5cdbf637522c7defb3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679204/blogger-import/011a20ad0e7ea77fdbef.jpg)
 
 The Jordaan neighborhood was really pretty! Very quiet as well! Here is Michael demonstrating what they call, the ball-busters around town. 
 

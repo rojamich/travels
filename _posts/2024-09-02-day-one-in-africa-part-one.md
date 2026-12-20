@@ -59,9 +59,7 @@ The weather was starting to warm up and seals were sunbathing on the sidewalk ne
 
 We moved on to Chapman's Peak Drive where we got the best view of the day! I think the front spike makes the range look like a rhino!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689994/blogger-import/ddd1b2805aed414a098e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690001/blogger-import/52e0611133958f7320ef.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690011/blogger-import/90dec5ac0e0e2ab2cd07.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785690018/blogger-import/3f5fcffd88a54e88522a.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785690001%2Fblogger-import%2F52e0611133958f7320ef.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785690018%2Fblogger-import%2F3f5fcffd88a54e88522a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our tour guide, Danny, was not only full of rich historic knowledge, he loved going above and beyond for the photography! Check out how he framed that photo with leaves!!
 

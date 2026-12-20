@@ -33,7 +33,7 @@ The next morning we woke about 3am to the sound of wild dogs barking, who knows 
 
 Here is some of the wild life we saw this morning on the drive! It was a bit chilly with the wind so we were really bundled up until after breakfast.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694152/blogger-import/d8f576262d31ff95805d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694162/blogger-import/d5114918dc9d35b8c531.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694183/blogger-import/f1fb8e7ca120a262c510.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694192/blogger-import/8324263f0dc4045dfcf9.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785694162%2Fblogger-import%2Fd5114918dc9d35b8c531.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785694192%2Fblogger-import%2F8324263f0dc4045dfcf9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We got to see a few giraffes so close! I was over the moon to see their features so clearly!
 
@@ -57,9 +57,7 @@ As you may know, since living in Georgia, I am no fan of alligators (or crocs fo
 
 Here are a few more cape buffalo and monkeys scampering!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694404/blogger-import/7764d56e2c04a4ddc581.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694412/blogger-import/a56ca08b27c261d8220d.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694421/blogger-import/1f0a6cfb12ed3d174a4f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694431/blogger-import/9239b58ac063c2961605.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785694412%2Fblogger-import%2Fa56ca08b27c261d8220d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785694431%2Fblogger-import%2F9239b58ac063c2961605.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 As we crossed over a bridge, we got to see a hippo slinking down into the river, he was huge! I hadn't seen them part from their heads so it was comical to see what they're really shaped like.
 
@@ -96,9 +94,9 @@ We even saw a slender mongoose!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2299%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785694666%2Fblogger-import%2Fd83c902458a4de607681.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785694686%2Fblogger-import%2F614290cba9d7f67d79bd.jpg%22%7D%2C%7B%22x%22%3A%224%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785694705%2Fblogger-import%2Ff8f019ab6ffaf4584a1f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-We stopped over another bridge where the largest croc I have EVER seen happened to live, just look at the size of him! And this guy looks like he is smiling devilishly. 
+We stopped over another bridge where the largest croc I have EVER seen happened to live, just look at the size of him! And this guy looks like he is smiling devilishly.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694728/blogger-import/ae38f7ed59aa8770e690.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694738/blogger-import/cf1f6e5918fec7eff748.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694750/blogger-import/9a5b92d3bbf3fecbdc3d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785694759/blogger-import/09e06f1b1647c109faa5.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785694738%2Fblogger-import%2Fcf1f6e5918fec7eff748.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785694759%2Fblogger-import%2F09e06f1b1647c109faa5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Look how close the elephants are to the side of the road! Apparently, our guide explained the rain is splashed off the road by the cars and nourishes the plant life on the side of the road which provides good food for the wildlife, so they are often seen nearby.
 
@@ -128,11 +126,9 @@ Social status, genetics, testosterone levels, heat stress, and even age have bee
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785694977%2Fblogger-import%2F945212770b07e376a55a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785694993%2Fblogger-import%2F94ce08353335322c275a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2249%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785695007%2Fblogger-import%2F53a80f695ff56979b49e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-Near another watering hole, we saw hippos all the way out of the water! And look at all these bones (ahhhh!) 
+Near another watering hole, we saw hippos all the way out of the water! And look at all these bones (ahhhh!)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785695027/blogger-import/5a3c4be0b504477d1ad4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785695036/blogger-import/3400b89e809f5fcadac1.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785695046/blogger-import/ceef927741f331728a3c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785695055/blogger-import/144ed159d499b43d1402.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785695036%2Fblogger-import%2F3400b89e809f5fcadac1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785695055%2Fblogger-import%2F144ed159d499b43d1402.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Look at how close up we saw more elephants! 
 

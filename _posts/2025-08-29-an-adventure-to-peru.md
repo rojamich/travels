@@ -67,28 +67,9 @@ The only good things about the flight delay were that I finished reading two boo
   
 
 
-We caught a taxi at the airport (here its the cheapest way to get to our area of the city and highly regulated). Our driver gave us a mini tour of the area and was really excited to show us the ocean! It was pretty cute. We made it to our hotel, freshened up to head to a massage (just in time!) I was given a very small woman who was shaking when she applied pressure to my shoulders but it was a very relaxing massage! 
+We caught a taxi at the airport (here its the cheapest way to get to our area of the city and highly regulated). Our driver gave us a mini tour of the area and was really excited to show us the ocean! It was pretty cute. We made it to our hotel, freshened up to head to a massage (just in time!) I was given a very small woman who was shaking when she applied pressure to my shoulders but it was a very relaxing massage!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708871/blogger-import/110fb8ded368f3d0447e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708881/blogger-import/3d40fa5579e0e5f703bc.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708891/blogger-import/1f6af181453a4d3cbcb8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708901/blogger-import/0e2a0b46c4183a891fa3.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708912/blogger-import/1c84985153c4a4640d6a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708922/blogger-import/a2ebb729bc3af36a2d5b.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708937/blogger-import/75552aa19097031c59b7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708950/blogger-import/4197954694fa9bff9099.jpg)
-
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785708881%2Fblogger-import%2F3d40fa5579e0e5f703bc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785708901%2Fblogger-import%2F0e2a0b46c4183a891fa3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785708922%2Fblogger-import%2Fa2ebb729bc3af36a2d5b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785708950%2Fblogger-import%2F4197954694fa9bff9099.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 On the way back, we found a Japanese Peruvian fusion dinner spot! Mike got sushi and I got ramen with spicy pork & fried quail eggs :o
 
