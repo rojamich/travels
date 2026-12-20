@@ -13,6 +13,18 @@ header:
   overlay_filter: 0
 tags:
   - South Korea
+  - Architecture
+  - Food
+  - Hiking
+  - Towers
+  - Mountains
+  - Nature
+  - Cityscapes
+  - IceCream
+  - Dessert
+  - Libraries
+  - Coffee
+  - History
 location:
   name: Itaewon, Seoul
   lat: 37.5345
