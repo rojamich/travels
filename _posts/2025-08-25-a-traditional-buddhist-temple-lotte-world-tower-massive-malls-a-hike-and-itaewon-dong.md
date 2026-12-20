@@ -1,13 +1,20 @@
 ---
-title: "A Traditional Buddhist Temple, Lotte World Tower, Massive Malls, a hike and Itaewon-dong."
+title: A Traditional Buddhist Temple, Lotte World Tower, Massive Malls, a hike
+  and Itaewon-dong.
 date: 2025-01-01
 categories:
   - bamboo-bulgogi
 order: 23
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785708662/blogger-import/862b3db466bda71d0b31.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785708694/blogger-import/e5619aa18d29dd5a568d.jpg
+  teaser_focal_x: 50
+  teaser_focal_y: 31
+  overlay_filter: 0
 tags:
   - South Korea
 location:
-  name: "Itaewon, Seoul"
+  name: Itaewon, Seoul
   lat: 37.5345
   lng: 126.9938
 ---
