@@ -1,13 +1,29 @@
 ---
-title: "A Sky Building, Hedgehogs, and weird foods."
+title: A Sky Building, Hedgehogs, and weird foods.
 date: 2024-12-26
 categories:
   - bamboo-bulgogi
 order: 17
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787506420/blogger-import/f0e820e028be82cfd481.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787510472/blogger-import/e70a8b689716ac56bda3.jpg
+  overlay_focal_x: 50
+  overlay_focal_y: 32
+  overlay_filter: 0
 tags:
   - Japan
+  - Adventure
+  - Architecture
+  - Art
+  - Wildlife
+  - Trains
+  - Coffee
+  - Food
+  - Dessert
+  - City
+  - Cityscapes
 location:
-  name: "Tokyo, Japan"
+  name: Tokyo, Japan
   lat: 35.6762
   lng: 139.6503
 ---
