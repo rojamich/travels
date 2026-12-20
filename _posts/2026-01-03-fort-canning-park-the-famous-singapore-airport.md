@@ -6,11 +6,11 @@ categories:
 order: 3
 header:
   teaser_focal_x: 50
-  teaser_focal_y: 52
+  teaser_focal_y: 19
   overlay_focal_x: 50
   overlay_focal_y: 11
   overlay_filter: 0.4
-  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787487109/20260104_104644_moghkt.jpg
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787483419/20260104_100835_grzval.jpg
   overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787055866/20260104_100819_kt7je3.jpg
 toc: false
 transit: false
