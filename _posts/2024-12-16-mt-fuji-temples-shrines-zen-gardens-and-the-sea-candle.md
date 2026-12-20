@@ -116,6 +116,10 @@ At the end of the tunnel, you can read about the Legend of Enoshima and enjoy a 
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491016%2Fblogger-import%2F6cc32576e4f3bc1ad881.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504120%2Fblogger-import%2Fbc8db0c603bbf55601eb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
+And we discovered that Mike can induce lightning INSIDE a cave!
+
+{% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutu.be%2F5-zEth2oajM%22%7D %}
+
 We emerged and set off in search of food while standing in awe of Japan. We got to see the sea candle again and noticed they have Christmas lights on it!
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785698176/blogger-import/a1cf32568e4fca7906a7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785698185/blogger-import/e6df89dea85cd382e379.jpg)
