@@ -1521,12 +1521,17 @@
             document.body.appendChild(bar);
           }
           bar.style.top = barTop() + "px";
+          // Signing in again only helps when GitHub said it did not know her.
+          // Anything else is a blip, and pressing Save again gets past it.
+          var advice = /^40[13]/.test(detail)
+            ? "Sign in again, then press Save. "
+            : "Press Save again. If this keeps coming back, sign out and in, then press Save. ";
           bar.innerHTML =
             "⛔ Your last save did NOT reach GitHub (" + detail + ").<br>" +
             "<span style=\"font-weight:normal;font-size:13px;\">" +
             "Do not close this tab. Everything on screen is still here and backed up locally " +
             "(🛟 Recover a draft, bottom-left, has every version). " +
-            "Sign in again, then press Save. Publishing now would ship " +
+            advice + "Publishing now would ship " +
             lastSavedLabel() + " instead.</span>";
         }
         function hideSaveFailBar() {
@@ -1662,8 +1667,16 @@
           return window.__FIELD_ERRORS ? window.__FIELD_ERRORS() : [];
         }
 
+        // And the other one, from 2026-12-20: the bar kept appearing over saves
+        // that had worked. She saved, pressed Save again to be sure, and went
+        // on writing. Nothing needed sending on that second press, so nothing
+        // was sent -- and thirty seconds later the NEW writing made the
+        // editor look ahead of GitHub, which read as that press having
+        // failed. So what counts is what was waiting when she pressed, not
+        // what she has typed since.
         function watchThisSaveLands() {
           var clickedAt = Date.now();
+          var waitingSince = lastEditMs;
           var refusedByFields = false;
           setTimeout(function () { refusedByFields = fieldErrorsNow().length > 0; }, 1500);
           setTimeout(function () {
@@ -1671,23 +1684,34 @@
             if (refusedByFields || fieldErrorsNow().length) return;  // the yellow bar has it
             if (!w || !w.seenAny) return;              // cannot tell; say nothing
             if (w.lastOkMs > clickedAt) return;        // something landed. good
-            if (saveState() !== "unsaved") return;     // nothing was pending
+            if (waitingSince <= w.lastOkMs) return;    // GitHub already had it
+            if (saveState() !== "unsaved") return;     // failed has its own bar
             console.warn("[admin] Save was pressed " + Math.round(SAVE_GRACE_MS / 1000) +
                          "s ago and nothing has reached GitHub");
             showSaveFailBar("it never completed");
           }, SAVE_GRACE_MS);
         }
 
-        // Watch every Save / Publish click land.
+        // Watch every Save click land.
         // ---------------------------------------------------------------
         // pointerdown, in the capture phase, so this sees the press before
         // Decap's own handler and whatever it does with it.
+        //
+        // Only a real Save button, and only while it can be pressed: a
+        // greyed-out one still gets a pointerdown. This used to go by the
+        // words alone, which also matched "Published", "Delete published
+        // entry" and the bare toolbar around them. None of those save what
+        // is on screen, so none of them can have lost it. Publish is not
+        // here either -- the publish guard above stops it while there is
+        // unsaved work.
         function looksLikeSaveButton(el) {
           if (!el || el.nodeType !== 1) return false;
+          if (el.tagName !== "BUTTON" && el.getAttribute("role") !== "button") return false;
+          if (el.disabled || el.getAttribute("aria-disabled") === "true") return false;
           var text = (el.textContent || "").trim().toLowerCase();
           if (text.length > 40) return false;
-          return /^(save|publish|publish now|save and publish|set status|set status:|new|delete)/.test(text) ||
-                 /^(save|publish)/.test((el.getAttribute("aria-label") || "").toLowerCase());
+          return /^save/.test(text) ||
+                 /^save/.test((el.getAttribute("aria-label") || "").toLowerCase());
         }
         document.addEventListener("pointerdown", function (e) {
           var el = e.target;

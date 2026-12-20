@@ -180,7 +180,7 @@ async function hit(url, method, status, opts = {}) {
     let fired = null;
     const fakeSetTimeout = (fn, ms) => { fired = ms; fn(); };
     new Function("window", "setTimeout", "console", "saveState", "showSaveFailBar",
-                 "Date",
+                 "Date", "lastEditMs",
       "var SAVE_GRACE_MS = 30 * 1000;\n" +
       grab("fieldErrorsNow") + "\n" +
       grab("watchThisSaveLands") + "\n" +
@@ -191,7 +191,9 @@ async function hit(url, method, status, opts = {}) {
       { warn: (m) => log.push("warn:" + m), log: () => {} },
       () => opts.state,
       (why) => log.push("bar:" + why),
-      { now: () => opts.now || 1000 });
+      { now: () => opts.now || 1000 },
+      // What she had last typed when she pressed: just before, unless told.
+      "edited" in opts ? opts.edited : (opts.now || 1000) - 100);
     return { log, delay: fired };
   }
 
@@ -238,6 +240,34 @@ async function hit(url, method, status, opts = {}) {
   check("but still speaks up when no field is wrong",
         barred(saveWatch({ watch: { seenAny: true, lastOkMs: CLICK - 5000 },
                            state: "unsaved", now: CLICK, fieldErrors: [] })), true);
+
+  // 2026-12-20: saved, pressed Save again to be sure, carried on writing. By
+  // the time the check ran she was "unsaved" again, from typing that came
+  // after the press, and it blamed the press.
+  check("stays quiet when GitHub already had everything at the press",
+        barred(saveWatch({ watch: { seenAny: true, lastOkMs: CLICK - 5000 },
+                           state: "unsaved", now: CLICK, edited: CLICK - 6000 })), false);
+  check("stays quiet when nothing had been typed at the press",
+        barred(saveWatch({ watch: { seenAny: true, lastOkMs: 500 },
+                           state: "unsaved", now: CLICK, edited: 0 })), false);
+
+  console.log("\nlooksLikeSaveButton — which presses start that wait");
+  const saveBtn = new Function("return " + grab("looksLikeSaveButton"))();
+  const press = (tagName, textContent, extra = {}) => ({
+    nodeType: 1, tagName, textContent, disabled: !!extra.disabled,
+    getAttribute: (k) => (k in extra ? extra[k] : null) });
+  [["Save", press("BUTTON", "Save"), true],
+   ["a Save that is a role=button", press("SPAN", "Save", { role: "button" }), true],
+   ["an icon labelled Save", press("BUTTON", "", { "aria-label": "Save entry" }), true],
+   ["Save while greyed out", press("BUTTON", "Save", { disabled: true }), false],
+   ["Save while aria-disabled", press("SPAN", "Save", { role: "button", "aria-disabled": "true" }), false],
+   ["Published", press("SPAN", "Published", { role: "button" }), false],
+   ["Delete published entry", press("BUTTON", "Delete published entry"), false],
+   ["New Post", press("BUTTON", "New Post"), false],
+   ["the toolbar around them", press("DIV", "SavePublishedDelete published entry"), false],
+   ["nothing", null, false]].forEach(([name, node, want]) => {
+    check(`${name} ${want ? "does" : "does not"}`, saveBtn(node), want);
+  });
 
   // ------------------------------------ Decap's shared new-post backup
   // Decap names a new post's backup after its collection alone, because it
