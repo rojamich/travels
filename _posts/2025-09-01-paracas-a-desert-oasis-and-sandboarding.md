@@ -35,11 +35,9 @@ We climbed onto the spacious and well-airconditioned bus that even had footrests
 
 The night prior, we donned our scopolamine patches to prevent motion-sickness. These work like a charm every time we go diving as boats regularly make us sick, and we weren't sure how the driving would be for a long a day as well. The only downside to these patches is that we get sooooo sleepy. This was especially true today, I passed out constantly. On the bus, on the boat, on the sand dunes (just kidding on this one, the dune buggies were wild! lol).
 
-We started the tour with a three and a half hour drive from Lima to Paracas - a coastal city where we would have a boat tour - This meant a wonderfully long nap, interspersed with podcasts for fantasy football. When we arrived, we had 10 minutes for the restroom and coffee, if we chose to spend the time this way. The bathroom was one soles for usage which is 28cents in USD. We found a coffee shop but the coffee wasn't what I hoped (this is typical when we are in other countries). If you know me, you know I love sugar, not coffee ☕ 
+We started the tour with a three and a half hour drive from Lima to Paracas - a coastal city where we would have a boat tour - This meant a wonderfully long nap, interspersed with podcasts for fantasy football. When we arrived, we had 10 minutes for the restroom and coffee, if we chose to spend the time this way. The bathroom was one soles for usage which is 28cents in USD. We found a coffee shop but the coffee wasn't what I hoped (this is typical when we are in other countries). If you know me, you know I love sugar, not coffee ☕
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709434/blogger-import/fc99a00316a73fc62fdd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709443/blogger-import/5d0f98265cb79c71b444.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709449/blogger-import/20cf626a6ad55481c540.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709459/blogger-import/85bed5654e1661e2e1e6.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709443%2Fblogger-import%2F5d0f98265cb79c71b444.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709459%2Fblogger-import%2F85bed5654e1661e2e1e6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was time for us to gather and head to the boats! These boats, and most other things here, are constructed for much shorter people. Mike and I have felt **very** tall here. Mike is 6'1, and I am 5'7 which is tall by US standards. The average height for males in the US is 5'9 and females is 5'4. 
 
@@ -51,13 +49,9 @@ The first ocean stop took us to some sleepy sea lions where we learned the diffe
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709497/blogger-import/c311180ec188e38f0412.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709501/blogger-import/ba640ef72a9c1608ed64.jpg)
 
-We had a surprising next stop where we were able to see a possible Nazca line. This one was called the Paracas Cadelabra and Mike was eager to see this because it's highlighted in the civilization game as a cultural phenomenon :) 
+We had a surprising next stop where we were able to see a possible Nazca line. This one was called the Paracas Cadelabra and Mike was eager to see this because it's highlighted in the civilization game as a cultural phenomenon :)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709506/blogger-import/fafafd64159e0f22fe9c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709510/blogger-import/97855614a7bf219d3350.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709514/blogger-import/b61e3044ba5b167cc1e2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709518/blogger-import/f23e48fb11b85a8bace7.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709522/blogger-import/8770c300844f769b28d3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709526/blogger-import/9e56c487c9af62025776.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709510%2Fblogger-import%2F97855614a7bf219d3350.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709518%2Fblogger-import%2Ff23e48fb11b85a8bace7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709526%2Fblogger-import%2F9e56c487c9af62025776.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The boat tour led us to a rock formation, far out in the ocean that was inhabited by penguins, sea lions, tons of crabs, and **so** many different species of birds - You could see them in every direction!
 
@@ -65,11 +59,7 @@ The boat tour led us to a rock formation, far out in the ocean that was inhabite
 
 If this video uploaded well, you should be able to see a very clumsy penguin trying to enter the ocean lol. Wow, look at how many birds are on this rock! These rock formations produce one of the world's best fertilizer thanks to all the guano! Aka Peru's white gold. Aka bird poop 💩 😂
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709549/blogger-import/94390ef2518b187d7c92.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709558/blogger-import/d1277f4b6b38d6f60112.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709568/blogger-import/37e1d4948f99ffaf1cd3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709578/blogger-import/eb3c8c5733f05142a539.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709588/blogger-import/28cbc9fa2836c3b701fb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709597/blogger-import/06423f664e3a85844cc0.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709558%2Fblogger-import%2Fd1277f4b6b38d6f60112.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709578%2Fblogger-import%2Feb3c8c5733f05142a539.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709597%2Fblogger-import%2F06423f664e3a85844cc0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The overcast day combined with the water color made the photos especially moody. After another nap on the boat ride back to shore, we had an hour drive to the lunch hosted at Cultur Pisco. On the ride, we were given a menu to choose two dishes out of six to try.
 
@@ -83,77 +73,45 @@ I chose the Arroz Chaufa for my main dish which is fried rice with veggies, eggs
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709636/blogger-import/8b3c92cc0328f6b4b021.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709645/blogger-import/08309c64f9efb5e413a3.jpg)
 
-Mike chose the Carapulcra con Sopa Seca which was a dried potato sancochada with green noodles and pork. Mike says his was...fine. I spied a popsicle stand nearby and promised myself one for being such a brave girl for trying new dishes and eating all of them 😆 
+Mike chose the Carapulcra con Sopa Seca which was a dried potato sancochada with green noodles and pork. Mike says his was...fine. I spied a popsicle stand nearby and promised myself one for being such a brave girl for trying new dishes and eating all of them 😆
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709660/blogger-import/f6a118839e3f1619aff8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709668/blogger-import/f89aa554a39dc3a21fe3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709668%2Fblogger-import%2Ff89aa554a39dc3a21fe3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709687%2Fblogger-import%2F4af179713ea4e8274b01.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709678/blogger-import/a452eb54e5bb21f1e736.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709687/blogger-import/4af179713ea4e8274b01.jpg)
+A fun surprise part of the tour was a Pisco Sour tasting! We learned all about how it's made and were given tons of samples - coffee flavored, lime, wine ones. It's the national drink here and Mike was rewarded with double the samples since I don't drink lol. The demonstrator took notice towards the end when we would all cheers and I would hand Mike my sample. I explained and he thought it was hilarious that Mike was able to have double.
 
-A fun surprise part of the tour was a Pisco Sour tasting! We learned all about how it's made and were given tons of samples - coffee flavored, lime, wine ones. It's the national drink here and Mike was rewarded with double the samples since I don't drink lol. The demonstrator took notice towards the end when we would all cheers and I would hand Mike my sample. I explained and he thought it was hilarious that Mike was able to have double. 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709696/blogger-import/66da5adfb34485c6fe98.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709699/blogger-import/54e79fb9577f4353abaa.jpg) 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709703/blogger-import/8673397296ffc0622b8d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709707/blogger-import/07dd69230e0f73c8eb3e.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709711/blogger-import/df2b294a1642ddda6428.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709714/blogger-import/b93c3fa926154933c6ea.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709699%2Fblogger-import%2F54e79fb9577f4353abaa.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709707%2Fblogger-import%2F07dd69230e0f73c8eb3e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709714%2Fblogger-import%2Fb93c3fa926154933c6ea.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 On the way out, I got my popsicle, as promised. If you can believe it, it did not have added sugar and was naturally flavored mango. I'm sure you can guess how I felt about that. On the road, we saw this homer simpson driver as well as these adorable TukTuks!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709719/blogger-import/1cd698160926c8110f20.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709724/blogger-import/28767a1bb998ec383168.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709734/blogger-import/030c15c3a18b9ee6c8fc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709741/blogger-import/acfd9afe1da541b2b30f.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709750/blogger-import/6a0ce5b86582537be4c0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709758/blogger-import/b521122fd26f44324b09.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709724%2Fblogger-import%2F28767a1bb998ec383168.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709741%2Fblogger-import%2Facfd9afe1da541b2b30f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709758%2Fblogger-import%2Fb521122fd26f44324b09.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The stop we had eagerly awaited was right around the corner - The desert Oasis. Look at how gorgeous it is here in the middle of the desert! We opted for the one hour sand experience which meant we had time to relax and enjoy the oasis beforehand. Be advised the next photo may not be appropriate for children lol
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709766/blogger-import/a89c600e871b9ee326b4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709775/blogger-import/04c8fc31ebd157a00304.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709785/blogger-import/bc08c854313e7f8831c7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709793/blogger-import/81994fbf3f5957871e47.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709775%2Fblogger-import%2F04c8fc31ebd157a00304.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709793%2Fblogger-import%2F81994fbf3f5957871e47.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We spotted a place that served mocktails and I got a strawberry daquiri mocktail and Mike tried a local beer. The bar had an interesting set of mugs if you were dining in. After soaking up the scenery and beverages we made our way to the meeting point. Here we were able to pre-order our dinner.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709800/blogger-import/3ff99131410e6a12ef94.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709810/blogger-import/3557b392ac84ca28b1c7.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709820/blogger-import/be27f7eacb5e64c415cd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709823/blogger-import/8eaf0cf0d95347de31c8.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709810%2Fblogger-import%2F3557b392ac84ca28b1c7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709823%2Fblogger-import%2F8eaf0cf0d95347de31c8.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our group accumulated and marched up to the dunebuggys for a Sand Dune excursion where we were buckled in tight. It was actually fun to be with this group because every time we went over a dune, they shrieked with excitement - I would involuntarily laugh every time. It was such a thrill and I'm so glad we did it, despite sand ending up EVERYWHERE lol
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709827/blogger-import/c87499ffa15c54ca316d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709831/blogger-import/e9f29cc43e7345ebdc4d.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709836/blogger-import/e4cce424e9669455c7a8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709840/blogger-import/878267f17ba05ec51ea2.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709844/blogger-import/4bca759435a662800a79.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709849/blogger-import/a542ada498e8752b9725.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709831%2Fblogger-import%2Fe9f29cc43e7345ebdc4d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709840%2Fblogger-import%2F878267f17ba05ec51ea2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709849%2Fblogger-import%2Fa542ada498e8752b9725.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 At the tip top of a sand dune, the guide pulled out snowboards and led us to the edge - ahhhhh!!!
 
 There was a small, practice dune, which actually turned out to be crazier than the steeper one because you start down, reach another ledge, and go over again - It was awesome!!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709852/blogger-import/c41fbc72edf7ec5754a9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709855/blogger-import/ad4b6a04f142cbff3b68.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709859/blogger-import/963d6657cb76e4c063d2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709863/blogger-import/a33417d759c11fb00d08.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709867/blogger-import/36fd1a78581e60c18a3a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709877/blogger-import/1f36b995e6cca02982e4.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709855%2Fblogger-import%2Fad4b6a04f142cbff3b68.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709863%2Fblogger-import%2Fa33417d759c11fb00d08.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709877%2Fblogger-import%2F1f36b995e6cca02982e4.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Mike and I marched back up the hill to go again - This knocked another item off my bucket list and I loved it ❤️❤️❤️
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709887/blogger-import/45c0a5135d42aa26a02f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709899/blogger-import/326b94b888eda0f7190e.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709909/blogger-import/9d5535ba2d42d01859e8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709918/blogger-import/a922c59cb68421a53d85.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709927/blogger-import/30f26e1ec6c07c2764e7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709937/blogger-import/7fd296fd768cb5df7a81.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709947/blogger-import/e79dd0228c028267e328.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709957/blogger-import/cd904d536530e429f79f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709899%2Fblogger-import%2F326b94b888eda0f7190e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709918%2Fblogger-import%2Fa922c59cb68421a53d85.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709937%2Fblogger-import%2F7fd296fd768cb5df7a81.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709957%2Fblogger-import%2Fcd904d536530e429f79f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Afterwards, we were dropped off where we could take photos and watch the sunset. A great ending to the experience 😃 
 
 Look at how cute this dog is in his little overalls 🥹
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709966/blogger-import/3d3363f8ea3833d00a91.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709976/blogger-import/e85526b77316334fd7b9.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709984/blogger-import/e1db7407a8b466b6c72f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709993/blogger-import/172f9592eb70ebd1a1a5.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785709998/blogger-import/22ca24189b687cce8764.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785710010/blogger-import/616317e852e774940409.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709976%2Fblogger-import%2Fe85526b77316334fd7b9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785709993%2Fblogger-import%2F172f9592eb70ebd1a1a5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785710010%2Fblogger-import%2F616317e852e774940409.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 While waiting to leave, we ate our pre-ordered pasta while looking out over this beautiful view. Here is where we tried two more must-haves of Peru. The Inka Cola beverage, which tastes like bubblegum, and alfajor cookies which were so freaking soft 😱
 

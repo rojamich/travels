@@ -21,9 +21,9 @@ location:
 ---
 We woke bright and early to get a jump start on the long lines into the Acropolis and to get ahead of the anticipated 96 degree heat. We had a filling, fresh, and refreshing breakfast and set off to get a good spot in line. From cruise day zero til the end of our Athens visit we religiously applied sunscreen. Often twice a day! We were grateful to have packed our travel sunscreen this time.
 
-We made it to the Acropolis entrance at about 730 Am and it opens at 8. We were sixth in line! What a deal! 
+We made it to the Acropolis entrance at about 730 Am and it opens at 8. We were sixth in line! What a deal!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686378/blogger-import/081457794d05dbff51a6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686386/blogger-import/4e576f9e1a2cdf619f57.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686390/blogger-import/ede14978ae332c701861.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686394/blogger-import/9151f9e6f46fc1e43984.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686386%2Fblogger-import%2F4e576f9e1a2cdf619f57.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686394%2Fblogger-import%2F9151f9e6f46fc1e43984.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were puzzled by those who stood in line for tickets. You could get them online while you wait. Otherwise you had to wait in the ticketline to buy them when they open at 8, then get into the line to enter! Here is a shot of the live behind us at 4 minutes til 8!
 
@@ -57,9 +57,7 @@ In this field of rubble is where the 30 foot Athena statue once stood. Directly 
 
 We took in the Parthenon from every side. It served as a place of worship to Athena and was a fort knox - type treasury. It took less than a decade to build! Also, it was not constructed by slaves.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686504/blogger-import/cbe54b3665e830c95d20.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686513/blogger-import/c7c25aabf95f64823b47.jpg) 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686522/blogger-import/403892c5031bdd659651.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785686532/blogger-import/2e1b2794f671a7447af9.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686513%2Fblogger-import%2Fc7c25aabf95f64823b47.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785686532%2Fblogger-import%2F2e1b2794f671a7447af9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 You can see it best in this photo how the restoration process is going with bright now pieces of marble cut precisely to fit.
 

@@ -23,10 +23,7 @@ We caught an early morning train out of Florence to Pisa, Italy. It was hard to 
 
 We made it to the tower before most of the other tourists could flood the area and we figured out how to take the cheesy leaning tower photos! These two are my favorites.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675707/blogger-import/a58f781c8c49d4deef8b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675720/blogger-import/aec97c174d143b12ab8a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675725/blogger-import/38d7d94e50ce644a43c4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675733/blogger-import/3723b8aae49305d8ed3b.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675720%2Fblogger-import%2Faec97c174d143b12ab8a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675733%2Fblogger-import%2F3723b8aae49305d8ed3b.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Since we nailed the photos before it was time to enter the various sights at the leaning tower, we set off for some coffee! This is where I found my only true caramel latte in all of UK and Europe. Aka more caramel than coffee. It was spectacular!
 

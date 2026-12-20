@@ -56,9 +56,7 @@ We made it to their huge outdoor market and found more than cheese and meat! I w
 
 We headed towards the main section of town near the Rhine and found the church from 1159, the "Schlossturm", and the promenade. What gorgeous sites!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681898/blogger-import/0207db1cb66cf628e8e0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681908/blogger-import/5d0b5ed9445712d0a862.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681917/blogger-import/40489d2a30b060e3ed29.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681926/blogger-import/e4b0e82f822982d548cc.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681935/blogger-import/b89ef6ac4290acda084a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681944/blogger-import/053cbb9310975858710a.jpg)  
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681908%2Fblogger-import%2F5d0b5ed9445712d0a862.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681926%2Fblogger-import%2Fe4b0e82f822982d548cc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681944%2Fblogger-import%2F053cbb9310975858710a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We found this neat looking wall along the river as well! A super sweet guy with his kids offered to take our photo.
 
@@ -73,13 +71,7 @@ Mike looked online for a highly rated Japanese spot for lunch and found one call
 
 It was REALLY delicious and we were surprised there was no line! It was about 2pm so I reasoned it must be because it was an off time for lunch? Still, it was odd because the post referring to the spot said it was hard to get a table at all times!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681972/blogger-import/f42771d3bb47e57e3ef4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681981/blogger-import/fbd4da47f9602073a822.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681990/blogger-import/ce73a474e6325044b57b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785681999/blogger-import/d5ce97af560cab5a65a7.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681981%2Fblogger-import%2Ffbd4da47f9602073a822.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785681999%2Fblogger-import%2Fd5ce97af560cab5a65a7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I cannot stress enough how good this ramen was. When we ordered it, the waiter clarified in English that we knew scharf meant spicy, right? Yes! Please! He brought it out with apprehension and it was barely even spicy?? What the heck haha!
 
@@ -104,21 +96,7 @@ We planned to see Dusseldorf on this particular day because they had a festival 
 
 It was packed there! And people kept streaming in! It was free to enter, there were water rides, roller coasters, beer gardens and food stands from so many different countries! We watched some of the different games offered, one which was highlighted on the Amazing Race! We were tempted to play but want to save it for Belgium pt 2!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682049/blogger-import/4379877f59a20a760d3e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682058/blogger-import/4d7bc30392562ca44335.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682068/blogger-import/20610dadf39bc360bf47.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682077/blogger-import/c3046b254efd60ecde9d.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682087/blogger-import/68dc0a3d6af59eecb945.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785682094/blogger-import/a8562030fb88314a6dbf.jpg)
-
-  
-
-
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682058%2Fblogger-import%2F4d7bc30392562ca44335.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682077%2Fblogger-import%2Fc3046b254efd60ecde9d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785682094%2Fblogger-import%2Fa8562030fb88314a6dbf.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Eventually we walked ourselves back to the car, exhausted, and headed back to Bad Homburg. We just had to stop for gelato and stumbled upon live music and a fountain at the park near by!
 

@@ -18,7 +18,7 @@ We were able to see an Amsterdam Windmill ✅
 
 And a bike tour around Amsterdam ✅
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679474/blogger-import/6755024f7653e87198f6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679477/blogger-import/17a12fac3d075c53dbdc.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679481/blogger-import/bb5ad65fabecc686cd48.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679486/blogger-import/c33459a8b6a5fd68721d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679477%2Fblogger-import%2F17a12fac3d075c53dbdc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679486%2Fblogger-import%2Fc33459a8b6a5fd68721d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This is a 300-year-old windmill!
 
@@ -32,7 +32,4 @@ This is a 300-year-old windmill!
 
 We ended the day at the Body works museum where we were able to see actual parts of human bodies that were donated to the museum and preserved to illustrate the importance of healthy living. We also learned some interesting studies about reproduction!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679497/blogger-import/2b16af1d634e92e51f2b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679500/blogger-import/b1308a6a9b31ea52387c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679503/blogger-import/ead347360d61ce19b45e.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679506/blogger-import/9a7556897c3f3c347db1.jpg).jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679500%2Fblogger-import%2Fb1308a6a9b31ea52387c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679506%2Fblogger-import%2F9a7556897c3f3c347db1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

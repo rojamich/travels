@@ -23,9 +23,7 @@ After a good night's rest I was determined to make the most out of the hotel ame
 
 Anyways! I practiced my dancing, got a run in on the treadmill and a workout before we hit the town in search of a good breakfast spot.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692274/blogger-import/0460348f9c40ebbb2c77.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692286/blogger-import/ee690265d3ae787693f2.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692292/blogger-import/38a4604b081ca16e68a3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692295/blogger-import/e180bf7022d8c5bde3c1.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692286%2Fblogger-import%2Fee690265d3ae787693f2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692295%2Fblogger-import%2Fe180bf7022d8c5bde3c1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This place was called "nice". Holy moly it was so good. The cheese was so gooey and we ordered something called a Crookie which is chocolate chip cookies surrounding a croissant with Nutella and powdered sugar (served hot). Holy lord it was divine! We vowed to return the next morning for our last meal in Cape Town.    
 
@@ -41,7 +39,7 @@ Mike managed to find a drop off laundry spot near us and I got a manicure! My na
 
 We wanted to highlight how lucky we got weather wise on this trip! This is Table Mountain with what the locals call it's "tablecloth"! It many times is covered in fog and we lucked out on the days we hiked to have beautiful sunny days! When we planned this trip, we saw the rain typically ends on August 30th and we are grateful this was true during our trip.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692327/blogger-import/30f8078f3b093514eafd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692336/blogger-import/8aa6e75bb60fd7d445af.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692345/blogger-import/f928f25d9e8b60cbc6de.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692354/blogger-import/c3b1d99949b7f7da9797.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692336%2Fblogger-import%2F8aa6e75bb60fd7d445af.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692354%2Fblogger-import%2Fc3b1d99949b7f7da9797.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I've been really eager to try Mochi and there was a spot near our hotel I'd been eyeing since our arrival in Cape Town. We went in and picked out a few to try! Mike tried a savory cheese bun and I picked out rose, salted caramel, milk tart, and Turkish delight!
 
@@ -58,7 +56,7 @@ Black Betty's had promised to call their other location to see if there was my s
 
 A few hours later we came back at the agreed upon time to see if the resize had been possible and OMG it was and I love it!!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692364/blogger-import/5471cde4790cc0036a83.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692384/blogger-import/00dc93fa85612df7c581.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692388/blogger-import/c63fcb843fe8e50713f1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692392/blogger-import/9b50c935b826936b7b12.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692384%2Fblogger-import%2F00dc93fa85612df7c581.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692392%2Fblogger-import%2F9b50c935b826936b7b12.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is a shot of both our rings, beautifully contrasted if I may say so!  
 
@@ -68,17 +66,17 @@ That night we followed another local recommendation to a Peruvian/Japanese fusio
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692414/blogger-import/9e969a34699d3416786f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692424/blogger-import/ea84be4e8874e497c4eb.jpg)
 
-This is the first thing they serve you upon seating, its oysters! That's all you honey but I'm proud of how willing you are to try new and disgusting looking things. 
+This is the first thing they serve you upon seating, its oysters! That's all you honey but I'm proud of how willing you are to try new and disgusting looking things.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692432/blogger-import/5b76be098636355fa0b3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692441/blogger-import/992a69604efa26fcb964.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692445/blogger-import/68360ad90c8f16119507.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692450/blogger-import/d5aa73e8ccb3ecae27f1.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692441%2Fblogger-import%2F992a69604efa26fcb964.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692450%2Fblogger-import%2Fd5aa73e8ccb3ecae27f1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-He also tried a new drink called a Pisco Sour which was egg white, lime and boggart's bitter. 
+He also tried a new drink called a Pisco Sour which was egg white, lime and boggart's bitter.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692458/blogger-import/4f8781ea4d2a1323303c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692478/blogger-import/530779fb132a29110e1c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692486/blogger-import/36420d912c239f673eeb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692489/blogger-import/5111ac54445bc985416e.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692478%2Fblogger-import%2F530779fb132a29110e1c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692489%2Fblogger-import%2F5111ac54445bc985416e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We both got starters, edamame for me and fried calamari with jalapeños for Mike. Both were great!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692494/blogger-import/2cda62850136cf2b69ce.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692498/blogger-import/c31e7a8448c384227ae6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692511/blogger-import/08f1c3e71f1863f070da.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785692521/blogger-import/8c750720cb104a4cb009.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692498%2Fblogger-import%2Fc31e7a8448c384227ae6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785692521%2Fblogger-import%2F8c750720cb104a4cb009.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Mike went wild with the King Salmon and Nigiri sushi and I played it safe with a recommendation for the soft shell crab but it was still new for me with the claw! Each was good.
 

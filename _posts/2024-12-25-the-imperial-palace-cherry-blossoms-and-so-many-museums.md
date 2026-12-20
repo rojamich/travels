@@ -29,9 +29,13 @@ location:
 
 We were rewarded with these paper tickets and told to return in about 30 minutes. We got cozy and read at the Starbucks across the street while keeping warm!
 
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700837/blogger-import/871bbbd424f23b58cd0b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700846/blogger-import/88811df0b468e5a9a50f.jpg)
+
 On the way back, I checked to see if my beret was sitting right and Mike hopped into the frame. I threatened to post the photo and now he knows this wasn't a bluff.
 
-We were in a mass of people who filed into a large room to be given instructions on our tour for the next 90 minutes and then split into groups based on language. There were tours in Japanese, English, Spanish, Chinese, and Korean! Amazing. We had such a sweet tour guide who was passionate about her job. 
+We were in a mass of people who filed into a large room to be given instructions on our tour for the next 90 minutes and then split into groups based on language. There were tours in Japanese, English, Spanish, Chinese, and Korean! Amazing. We had such a sweet tour guide who was passionate about her job.
+
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700856/blogger-import/3bbf15095d131014e64b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700865/blogger-import/23da84494a80e5030cde.jpg)
 
 The first stop on the tour led us past the Fujimi-Yagura watch tower which was reconstructed in 1659!
 

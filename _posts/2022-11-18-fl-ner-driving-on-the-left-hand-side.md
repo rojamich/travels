@@ -32,21 +32,8 @@ I tried it one day and was thoroughly amused especially when changing gears with
   
 
 
-We explored a coastal, downtown area and headed to One Tree Hill which no longer has a tree. 
+We explored a coastal, downtown area and headed to One Tree Hill which no longer has a tree.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679617/blogger-import/f4ec43f9626843f389c0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679621/blogger-import/46727b8497cf0c3842ff.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679626/blogger-import/6c713f81fcfb754a718b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679631/blogger-import/2febbada3507f768f2f7.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679636/blogger-import/2f1bd433a39aa623deb6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679646/blogger-import/acde3c6a208575dce511.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679621%2Fblogger-import%2F46727b8497cf0c3842ff.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679631%2Fblogger-import%2F2febbada3507f768f2f7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679646%2Fblogger-import%2Facde3c6a208575dce511.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The views of the city below were breath-taking!

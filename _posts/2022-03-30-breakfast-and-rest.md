@@ -10,7 +10,7 @@ tags:
 
 We woke up the next morning under the agreement there would be nothing accomplished this day. Recovery for the win! We joked that this was a vacation from the vacation. We tour hard! They had a breakfast upstairs in the castle in the mornings that was a huge spread of fancy foods. Fruits, rolls, cereals, boiled eggs, yogurts, meats and cheeses! I was in heaven finally being able to eat a good breakfast finally! We had juice too and even tried Raspberry and orange jams!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677621/blogger-import/d9aa2fd01fdb2498d581.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677625/blogger-import/b7f2ade791ddac8ef4dc.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677629/blogger-import/dd7602e91e7089b0b690.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677633/blogger-import/ebe9cd1825703590b910.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677625%2Fblogger-import%2Fb7f2ade791ddac8ef4dc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677633%2Fblogger-import%2Febe9cd1825703590b910.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 And what about that view?? Hotel guests got seated by the windows first so we were real spoiled!
 

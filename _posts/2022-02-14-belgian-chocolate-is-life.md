@@ -37,15 +37,8 @@ Michael popped his first piece into his mouth and said, “This is what heaven t
 
 As you walk down the streets of Brussels, the wafting smell of waffles surrounds you. I am not kidding. I could not turn the corner without the alluring aroma of fresh, hot waffles seducing me. 
 
-The first statue on our list was the dog peeing, aka Het Zinneke, it was so cute! 
+The first statue on our list was the dog peeing, aka Het Zinneke, it was so cute!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671020/blogger-import/ce6cf26529c7bb34f4d7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671051/blogger-import/fa0a2dff58e9cfde3756.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671056/blogger-import/6a5b330c51ecc313beac.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671077/blogger-import/40d60e7bb0d4f5b19736.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671051%2Fblogger-import%2Ffa0a2dff58e9cfde3756.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671077%2Fblogger-import%2F40d60e7bb0d4f5b19736.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-  
-
-
-  
-
-
-  
 .

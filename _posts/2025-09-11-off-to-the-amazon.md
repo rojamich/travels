@@ -42,7 +42,7 @@ Mike and I decided to drop our stuff and head to the gym. It was small but had w
 
 That night we enjoyed a delicious apple crumble pie 😍
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713597/blogger-import/851c991e33a7844f7e5c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713606/blogger-import/b61cb015710d2f21e6ea.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713611/blogger-import/973d2a220b79e39ff4dc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713614/blogger-import/d6b4a44e09bc86d988a0.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713606%2Fblogger-import%2Fb61cb015710d2f21e6ea.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713614%2Fblogger-import%2Fd6b4a44e09bc86d988a0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We woke up bright and early in anticipation! We even had enough time to work out again before breakfast. The buffet was plentiful, but average food. We got our fill and waited in the lobby for our guides. This is when we found out they have a military parade in the square every Sunday!
 
@@ -50,11 +50,7 @@ We woke up bright and early in anticipation! We even had enough time to work out
 
 They picked us up in a tour bus and we took off to pick up some late-comers from the airport, then onto the Amazon. It was a 1.5-hour drive to the gas station, just before reaching the Amazon 😍. It was nice to see they brake for animals here.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713622/blogger-import/a582a04cc8e6e3c130fe.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713626/blogger-import/a04224ea9c7e4c31af46.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713631/blogger-import/25232c38baca05bb2934.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713642/blogger-import/e9c96eb4aee6d55a5788.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713650/blogger-import/5715e29b694fd31b50e6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713650/blogger-import/5715e29b694fd31b50e6.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713626%2Fblogger-import%2Fa04224ea9c7e4c31af46.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713642%2Fblogger-import%2Fe9c96eb4aee6d55a5788.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713650%2Fblogger-import%2F5715e29b694fd31b50e6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were able to grab snacks and use the restroom here. So small! Mike got lime-flavored cracker snacks and I chose some saltines. 
 
@@ -62,9 +58,7 @@ We were able to grab snacks and use the restroom here. So small! Mike got lime-
 
 10 minutes down an incredibly bumpy road and we were at the river!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713670/blogger-import/a1bcc3866ba6916ac3bc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713670/blogger-import/a1bcc3866ba6916ac3bc.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713673/blogger-import/c800252d9c5f3e0e8970.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785713673/blogger-import/c800252d9c5f3e0e8970.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713670%2Fblogger-import%2Fa1bcc3866ba6916ac3bc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785713673%2Fblogger-import%2Fc800252d9c5f3e0e8970.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We all loaded up into the transport boat - I wasn't sure which one we were going in (the covered ones were ours!), and gorged ourselves on the views during the hour-long ride into the jungle 😲
 

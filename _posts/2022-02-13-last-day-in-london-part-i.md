@@ -48,8 +48,6 @@ The Tower Bridge is just outside the walls of the Tower of the London. The Bridg
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2222%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787858539%2Fblogger-import%2Fb31371fe3a6c98c83012.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2218%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787858422%2Fblogger-import%2Fa2951d653507fcf5b329.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-On our walk along the Thames, Mike spotted a sign that read “The Queen’s Walk” and suggested I take the following photo lol. We came upon YET ANOTHER set of stairs which about did me in, as you can see!  
+On our walk along the Thames, Mike spotted a sign that read “The Queen’s Walk” and suggested I take the following photo lol. We came upon YET ANOTHER set of stairs which about did me in, as you can see!
 
-![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785670821/blogger-import/c1322069cf68041520a7.jpg)
-
-![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787494297/blogger-import/f5d2c13b66bcd0fd1265.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785670821%2Fblogger-import%2Fc1322069cf68041520a7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787494297%2Fblogger-import%2Ff5d2c13b66bcd0fd1265.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

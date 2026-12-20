@@ -27,7 +27,7 @@ location:
 ---
 Disclaimer: I love paddleboarding. It's fun, it's a good workout, and I usually do it in some beautiful places. Mike does not like paddleboarding, he prefers kayaking. I tried to talk him into kayaking while I paddleboarded but he wanted to try paddleboarding with me. It was nothing short of entertaining!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688553/blogger-import/283425cdcc4afc4c9039.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688562/blogger-import/34a9d15e9efc960e7b1f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688569/blogger-import/f7cd24a2ef1134fcc4dc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688579/blogger-import/9d679e3f326fd233ce94.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688562%2Fblogger-import%2F34a9d15e9efc960e7b1f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688579%2Fblogger-import%2F9d679e3f326fd233ce94.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our paddleboard trip was in the city of Vassena so Mike mapped out our route for the day and we set off. We caught the first ferry of the day (nearly empty) from Lierna to Vassena with one quick stop between. This landed us in Vassena an hour earlier than our appointment time for our paddleboarding but we thought, what the heck, let's see if we can go early.
 
@@ -35,7 +35,7 @@ Our paddleboard trip was in the city of Vassena so Mike mapped out our route for
 
 It was a quiet morning in Vassena and the company had no problems letting us go early. They had a dry bag for us, water, and a place to store our backpacks and sandals. We even had our GoPro! The experience was so relaxing and beautiful.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688644/blogger-import/b2be59b02c1b0938444a.jpg).JPG)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688653/blogger-import/ac4f491fd14338ee27dc.jpg).JPG)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688661/blogger-import/6e0776a4dc0018f5ae83.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688670/blogger-import/f5078ccc7ba806cd3133.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688653%2Fblogger-import%2Fac4f491fd14338ee27dc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688670%2Fblogger-import%2Ff5078ccc7ba806cd3133.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It both reminded us of New Zealand and got me even more eager to one day visit Norway. SUP in Norway is a huge bucket-list item for me. 
 
@@ -51,9 +51,9 @@ Mike says I turned tomato red and then the waitress turned tomato red and said, 
 
 AND, in Florence last year, a woman told Mike and me we look like Ben Affleck and Jennifer Gardener so let's just add that to the reasons why we love Italy. 
 
-It was time for the ferry and we watched a woman get shouted at for being on the dock before the ferry arrived- we were about to walk down as well so ...whew close one. We took the ferry to Bellagio which is a very upscale seeming city on Lake Como. 
+It was time for the ferry and we watched a woman get shouted at for being on the dock before the ferry arrived- we were about to walk down as well so ...whew close one. We took the ferry to Bellagio which is a very upscale seeming city on Lake Como.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688677/blogger-import/e2c532ef69b797827794.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688686/blogger-import/2e55c4380e30ff930f28.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688696/blogger-import/6af5bac3f57bed080ac1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688705/blogger-import/1b7d695dac5dd5e1cc4a.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688686%2Fblogger-import%2F2e55c4380e30ff930f28.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688705%2Fblogger-import%2F1b7d695dac5dd5e1cc4a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Two ferries pulled in at the same time and FLOODED the entire area with tourists. The restaurants closest to the shore didn't really look like the food we were looking for so we tried searching the ratings of different restaurants. Unfortunately, we tend not to agree with most restaurant ratings in Europe so we just decided to wing it! 
 
@@ -63,7 +63,7 @@ We found a pasta place off the beaten path and I finally got one of my favorite 
 
 We took in the sights of Bellagio and Mike found a way to get a view from the top of the city. That man loves climbing/hiking/walking to the top of things when we vacation!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688738/blogger-import/d00c894821e453c96bf9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688747/blogger-import/d12273fe4a564f196e86.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688756/blogger-import/0f696603f087e5490a08.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688765/blogger-import/b881c6c0cda4b53a5f3f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688775/blogger-import/d469227e7bfd0f05f40b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785688785/blogger-import/24450c2229b5a3d5b57d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688747%2Fblogger-import%2Fd12273fe4a564f196e86.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688765%2Fblogger-import%2Fb881c6c0cda4b53a5f3f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785688785%2Fblogger-import%2F24450c2229b5a3d5b57d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 And as always, the view is worth the hike.
 
@@ -73,13 +73,13 @@ Mike had one last surprise this summer and led me to it. His sister, Julia got m
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787482011/blogger-import/f0f948b0e573527b8da6.png)
 
-Mike searched the internet for daiquiris in Lake Como and surprised me with this dazzling view of the coast and a delicious strawberry smoothie. No no, they don't use syrup. Only fresh ingredients. They also brought Mike a mojito and added chips, olives, and salted almonds! The salty chips really complimented the drinks. I needed to use the restroom and was allowed into the hotel to do so. A man in a hotel uniform led the way through a hotel that looked like it was modeled after the Beauty and the Beast castle. I think my mouth was open with awe. When I returned, I told Mike he should consider using the restroom lol. 
+Mike searched the internet for daiquiris in Lake Como and surprised me with this dazzling view of the coast and a delicious strawberry smoothie. No no, they don't use syrup. Only fresh ingredients. They also brought Mike a mojito and added chips, olives, and salted almonds! The salty chips really complimented the drinks. I needed to use the restroom and was allowed into the hotel to do so. A man in a hotel uniform led the way through a hotel that looked like it was modeled after the Beauty and the Beast castle. I think my mouth was open with awe. When I returned, I told Mike he should consider using the restroom lol.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733611/blogger-import/a5c328bcc9a5cb2b7c98.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733620/blogger-import/fe3e707c095e1bbad02d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733627/blogger-import/53c291797a0709f73e73.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733646/blogger-import/b32e11ac75fc1384f536.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733620%2Fblogger-import%2Ffe3e707c095e1bbad02d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733646%2Fblogger-import%2Fb32e11ac75fc1384f536.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-Our drinks drained and we were properly relaxed, we walked over to the ferry line and prepared to return to Varenna. There are fewer ferries back to Lierna so Varenna was the easy ferry to get. 
+Our drinks drained and we were properly relaxed, we walked over to the ferry line and prepared to return to Varenna. There are fewer ferries back to Lierna so Varenna was the easy ferry to get.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733655/blogger-import/e99f5e98f091d882f852.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733664/blogger-import/3a86756123279dbb4194.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733675/blogger-import/400b9d08f4c43ebf1ea0.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733684/blogger-import/6d407bfb1cd076497b20.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733664%2Fblogger-import%2F3a86756123279dbb4194.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733684%2Fblogger-import%2F6d407bfb1cd076497b20.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We had an easy ferry ride and walked the "Lover's Walk" for the last time. Gelato was, of course, a stop that had to be made. We took the last few photos we had missed on the first go-round and hiked uphill to our train. 
 

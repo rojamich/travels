@@ -37,6 +37,6 @@ As most of my USMS coworkers were convinced I was vegan, I had a vegan burger in
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785670353/blogger-import/bc6c7d1d54a3abd0bea8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785670373/blogger-import/f60e22ad6b85ee0cf6bf.jpg)
 
-Once we made it back into London, we found a dessert place where Michael and I finally tried London cheesecake (which he insists just tasted of cheese). I tried a chocolate cake, which was just supposed to have a hint of lemon flavor. Guess what? It just tasted like lemon. 
+Once we made it back into London, we found a dessert place where Michael and I finally tried London cheesecake (which he insists just tasted of cheese). I tried a chocolate cake, which was just supposed to have a hint of lemon flavor. Guess what? It just tasted like lemon.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785670377/blogger-import/67f9f5c44470750ab0c7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785670399/blogger-import/a39e6c55cc1f92a32a53.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785670404/blogger-import/9c453921d58112e483af.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785670416/blogger-import/bc1a9c4375829a7402cc.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785670399%2Fblogger-import%2Fa39e6c55cc1f92a32a53.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785670416%2Fblogger-import%2Fbc1a9c4375829a7402cc.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

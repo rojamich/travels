@@ -31,12 +31,12 @@ We received directions from the information desk at the train station and had to
 
 Rather than take a free bus to the port (we had sat a lot that day) we walked 40 minutes to our ship. My motto is, if I can see it, I can walk to it (even if it's ridiculously inaccurate and has been a lesson learned many a time). It was further than expected and hotter than I was ready for but we made it much earlier than expected. When we looked around the ship we were perplexed, where is the line? There was a several hour long line to get into our last cruise but we waltzed through security and right onto the boat!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684215/blogger-import/7e9041f6085907939879.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684224/blogger-import/336aa4bbb652b796dd32.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684238/blogger-import/a7a8fd95a65ca5708380.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684247/blogger-import/ce0b9c5ac3e3372d77cd.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684224%2Fblogger-import%2F336aa4bbb652b796dd32.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684247%2Fblogger-import%2Fce0b9c5ac3e3372d77cd.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We set our things down in  our room and headed out to find food. We just happened to fing Mike's family on the way!\
 After eating, we explored the boat with Mario 💗
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684256/blogger-import/071f7e16cefb6bbc8e1c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684265/blogger-import/3e8f4208504d27b0773a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684275/blogger-import/6bea31b0d8db4d246013.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684285/blogger-import/87c3ca7f21f9fa5fe5df.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684265%2Fblogger-import%2F3e8f4208504d27b0773a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684285%2Fblogger-import%2F87c3ca7f21f9fa5fe5df.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
  We scooped up some gelato along the way!
 

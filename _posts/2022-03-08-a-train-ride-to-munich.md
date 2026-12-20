@@ -14,16 +14,11 @@ location:
 
 An eight-hour train ride brought with it some beautiful views! We saw the northern Italian countryside and wove through the Austrian Alps! I finished writing about Venice and Pisa and nearly finished the book I had purchased in London.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677208/blogger-import/a29f7dcd9134a37f72fd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677212/blogger-import/0bd6f4386cedc56196be.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677216/blogger-import/54fe303086bd1b3709cf.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677220/blogger-import/8ba453d219126fdc5cad.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677230/blogger-import/7814930098b168e2032e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677241/blogger-import/357c9f59a0bf3ec89655.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677249/blogger-import/6ef156da249e2c128b97.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677253/blogger-import/ff3edb9951a10752b018.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677212%2Fblogger-import%2F0bd6f4386cedc56196be.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677220%2Fblogger-import%2F8ba453d219126fdc5cad.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677241%2Fblogger-import%2F357c9f59a0bf3ec89655.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677253%2Fblogger-import%2Fff3edb9951a10752b018.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We sank into the chairs of our second train as they were so deeply comfortable! We snacked on bueno bars and really loved the tiny table between us that was really convenient! Other than the business class train we took, this one was easily the best!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677261/blogger-import/acefcb3a08c9a241e6d4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677266/blogger-import/d2cb487b76d594a55e5f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677274/blogger-import/345d82414c31d097dee4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677278/blogger-import/b6362ba242676c275000.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677266%2Fblogger-import%2Fd2cb487b76d594a55e5f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677278%2Fblogger-import%2Fb6362ba242676c275000.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Mike snapped a photo of me, unexpectedly, as I thoroughly enjoyed the ride lol.
 

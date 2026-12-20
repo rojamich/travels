@@ -21,11 +21,10 @@ Unfortunately, our first train was delayed which meant our second train would be
   
 
 
-One thing to note is that, like much everywhere else we visited in Europe, everyone and their literal mothers smoked here. It was everywhere (thankfully not inside) but many places smelt of it anyways. Young, old, men, women, it didn’t matter. Everyone smokes.   
+One thing to note is that, like much everywhere else we visited in Europe, everyone and their literal mothers smoked here. It was everywhere (thankfully not inside) but many places smelt of it anyways. Young, old, men, women, it didn’t matter. Everyone smokes.
 
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785678068%2Fblogger-import%2F5b4b3730d7f8eeba53b0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785678088%2Fblogger-import%2F4f5f60d315a77bf02e9d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678059/blogger-import/95a5e8f31bf27f8c61a1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678068/blogger-import/5b4b3730d7f8eeba53b0.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678078/blogger-import/f27445d831c8b4ae6b8a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678088/blogger-import/4f5f60d315a77bf02e9d.jpg)
+As we self-toured the city, we ended up knocking some of the wander-log sights off our list. Our time in Nuremburg was short and we had to take advantage of it! We started with this odd fountain that is a sculpture-form of the poem called “Bitter-sweet Married Life”. It depicts the painful aspects that sometimes ruin marriages (gluttony, lust, envy, etc).
 
-As we self-toured the city, we ended up knocking some of the wander-log sights off our list. Our time in Nuremburg was short and we had to take advantage of it! We started with this odd fountain that is a sculpture-form of the poem called “Bitter-sweet Married Life”. It depicts the painful aspects that sometimes ruin marriages (gluttony, lust, envy, etc). 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678098/blogger-import/2937fd538b8387d6cbde.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678107/blogger-import/784b345463b46522fd00.jpg).jpg)
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678098/blogger-import/2937fd538b8387d6cbde.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678107/blogger-import/784b345463b46522fd00.jpg)

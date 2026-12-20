@@ -14,10 +14,7 @@ location:
 
 Sadly, the Notre Dame is still closed due to repairs from the 2019 fire so we were unable to enter it. The outside was surprisingly intact though!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672155/blogger-import/ba175c20980d26f237d8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672163/blogger-import/f9e5b2f309d6c02705f2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672168/blogger-import/3739a5354703a134efd3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672183/blogger-import/b06e3be98ad4bf85f9e3.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785672163%2Fblogger-import%2Ff9e5b2f309d6c02705f2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785672183%2Fblogger-import%2Fb06e3be98ad4bf85f9e3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Past Jenna would never believe what we did next! We had a six-course meal at a fancy restaurant in Paris on Valentines Day! And I tried every, single thing! 
 
@@ -85,9 +82,6 @@ Coffee shops with syrups are VERY hard to find in Paris! Apparently, people like
 
 The overall experience of the six-course meal really took us by surprise. We typically do not enjoy very fancy food and this really knocked our socks off! The waitresses were very sweet and professional and the courses were brought out based on how quickly we ate the previous one. We really inhaled that soup, it was so good! The restaurant was beautiful and we felt very uptown! Being able to try so many new things and share that with Mike was really special. It definitely changed our perspective on those types of meals.
 
-We ended the day with a beautiful view of the Eiffel Tower 💓 
+We ended the day with a beautiful view of the Eiffel Tower 💓
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785674893/blogger-import/c458e47a2f3f8ffe1c58.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785674897/blogger-import/ef9430822269a3d4556d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785674899/blogger-import/df5041df9e50b0564a20.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785674902/blogger-import/8792b80da5391063165f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785674897%2Fblogger-import%2Fef9430822269a3d4556d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785674902%2Fblogger-import%2F8792b80da5391063165f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

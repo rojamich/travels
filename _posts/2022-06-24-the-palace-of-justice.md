@@ -17,12 +17,9 @@ We found a chocolate place while walking around (I was still searching for a pas
   
 
 
-We ended a wonderful day of sightseeing with a lovely view of the lit-up castle from our AirBnB and doing some laundry. 
+We ended a wonderful day of sightseeing with a lovely view of the lit-up castle from our AirBnB and doing some laundry.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678996/blogger-import/959c8bbef146c6e09750.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679001/blogger-import/bd6eccdb8912c21b3372.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679015/blogger-import/5eee7127143f8f7ba512.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679025/blogger-import/74791d5d78124d531ea0.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679001%2Fblogger-import%2Fbd6eccdb8912c21b3372.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679025%2Fblogger-import%2F74791d5d78124d531ea0.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was still pretty cold here but not as cold as in Munich! Notice we are still wearing our heavy Winter clothes while walking around. 
 

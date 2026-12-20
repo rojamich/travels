@@ -42,14 +42,8 @@ Sam's and Bilbo's were of course the coolest!
   
 
 
-I hadn't realized just how wealthy Bilbo must have been. The higher your house sat on the hill, the more wealthy you were. And the more windows you had, the wealthier you were. Most Hobbit holes had 2-4 windows but he had 13!  
+I hadn't realized just how wealthy Bilbo must have been. The higher your house sat on the hill, the more wealthy you were. And the more windows you had, the wealthier you were. Most Hobbit holes had 2-4 windows but he had 13!
 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679833/blogger-import/513c98b10a82a319c661.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679842/blogger-import/8e6b7cfe3fc4b6020630.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679846/blogger-import/eee4c770c9fa305c79c4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785679851/blogger-import/675661bf05ba8eaea443.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679842%2Fblogger-import%2F8e6b7cfe3fc4b6020630.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785679851%2Fblogger-import%2F675661bf05ba8eaea443.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I loved hearing the fun facts about filming, the set, finding the location, and auditioning locals for the parts of hobbits! It was SO funny to hear the casting call was only for those 5'3" and under!

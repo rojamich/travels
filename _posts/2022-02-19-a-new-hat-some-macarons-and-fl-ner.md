@@ -16,12 +16,9 @@ Since we began planning the trip, I had been dying for a French beret! Everywher
 
 We jumped in line (which was short at the time) for the Laduree Macaron shop! They were divine! My only wish is that they had more flavors! 
 
-Here I can be seen happily strolling with my new hat and macarons. 
+Here I can be seen happily strolling with my new hat and macarons.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785674739/blogger-import/6766d5a3682d07b22f90.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785674756/blogger-import/fd110fcb74b5763d3af0.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785674761/blogger-import/b9441c1a6585d3df2cf9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785674775/blogger-import/e566d405414c7f39e845.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785674756%2Fblogger-import%2Ffd110fcb74b5763d3af0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785674775%2Fblogger-import%2Fe566d405414c7f39e845.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We desperately needed some coffee after our ventures and travels and finally found a shop. The owners had studied abroad at USC and spoke to us in English! Asking us what we were up to today, they described our ventures as the French word, “flâner,” pronounced "flah-nay", means to stroll, hang around, or dawdle. They explained it as the way whales might swim.
 

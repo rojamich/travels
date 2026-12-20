@@ -14,16 +14,12 @@ location:
 
 Here is the view of our castle at night and the view of the Rhine!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677820/blogger-import/52a2365a6988ca32fa97.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677830/blogger-import/500c86ff9e305a2bedb7.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677839/blogger-import/0c616b44ccf3f2c82123.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677849/blogger-import/54fe312b44fb3a2ddbdf.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677830%2Fblogger-import%2F500c86ff9e305a2bedb7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677849%2Fblogger-import%2F54fe312b44fb3a2ddbdf.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The next morning, our last full day in Sankt Goar, I woke up and went for a run along the river. It was a beautiful and cold run. After, Mike and I headed to the indoor pool and swam some laps which felt so good after a run!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677860/blogger-import/91a493bde489a832a5b6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677869/blogger-import/a7c97deabbdd8c0147dd.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677876/blogger-import/b7750a47a3dba05714f6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677886/blogger-import/f2b2fe048fa1e8af8b68.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677869%2Fblogger-import%2Fa7c97deabbdd8c0147dd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677886%2Fblogger-import%2Ff2b2fe048fa1e8af8b68.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-  
 We had another amazing and filling breakfast where I went back for more odd assortments of food and tried various tea flavors!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677896/blogger-import/f5141a9445e1930049e3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677906/blogger-import/6973b46e8bea6e385461.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677915/blogger-import/a3bf2e8fc29ad8ec937e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677919/blogger-import/7a69713e780d14773455.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677906%2Fblogger-import%2F6973b46e8bea6e385461.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677919%2Fblogger-import%2F7a69713e780d14773455.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

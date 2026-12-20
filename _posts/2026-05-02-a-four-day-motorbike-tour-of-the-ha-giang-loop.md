@@ -37,9 +37,7 @@ We were all a little nervous when we stopped halfway and were ignored by our dri
 
 We arrived at the hostel where the motorbike portion of our tour was set to begin. We were all circled up, anxious for what came next. The lead guide (only English speaker) identified who would be going on a 3-day, 2-night tour and a 4-day, 3-night tour. Neither of the groups knew the other existed! We were then assigned drivers and our materials strapped down to the back of the bike! This was actually a pretty convenient backrest lol.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718066/blogger-import/1f95616994a89a601fae.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718066/blogger-import/1f95616994a89a601fae.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718069/blogger-import/7ea5406aae5c90160ada.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718069/blogger-import/7ea5406aae5c90160ada.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718072/blogger-import/7f399c9be3b8a0f4772e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718072/blogger-import/7f399c9be3b8a0f4772e.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718066%2Fblogger-import%2F1f95616994a89a601fae.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718069%2Fblogger-import%2F7ea5406aae5c90160ada.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718072%2Fblogger-import%2F7f399c9be3b8a0f4772e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 In case anyone was unsure, this is where we confirmed Michael is the cutest man ever. I recently taught him about the heart symbol (originating in Korea) - see our previous trip log. Here you see him workshopping that!
 
@@ -47,25 +45,13 @@ In case anyone was unsure, this is where we confirmed Michael is the cutest man 
 
 I will, of course, keep you updated on his progress XD
 
-Our first day of riding took us through little towns and the lush mountainside. 
+Our first day of riding took us through little towns and the lush mountainside.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718079/blogger-import/b08b1218dfc2e9d369b3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718079/blogger-import/b08b1218dfc2e9d369b3.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718083/blogger-import/c19e1ca2ba5eb551e466.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718083/blogger-import/c19e1ca2ba5eb551e466.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718086/blogger-import/07479543e6266ad5ee8d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718086/blogger-import/07479543e6266ad5ee8d.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718090/blogger-import/7c3660c6b2eefa4cc6f6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718090/blogger-import/7c3660c6b2eefa4cc6f6.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718093/blogger-import/a0752bd00fd6f81b82ff.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718093/blogger-import/a0752bd00fd6f81b82ff.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718097/blogger-import/c26332b3058109816006.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718097/blogger-import/c26332b3058109816006.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718079%2Fblogger-import%2Fb08b1218dfc2e9d369b3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718083%2Fblogger-import%2Fc19e1ca2ba5eb551e466.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718086%2Fblogger-import%2F07479543e6266ad5ee8d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718090%2Fblogger-import%2F7c3660c6b2eefa4cc6f6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718093%2Fblogger-import%2Fa0752bd00fd6f81b82ff.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718097%2Fblogger-import%2Fc26332b3058109816006.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 This is where we ran into a bit of surprising traffic!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718103/blogger-import/62dd7a70002c1dbd6319.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718103/blogger-import/62dd7a70002c1dbd6319.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718109/blogger-import/d24396f0056f7685ea48.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718109/blogger-import/d24396f0056f7685ea48.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718112/blogger-import/8c0e445c835a031f02c6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718112/blogger-import/8c0e445c835a031f02c6.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718103%2Fblogger-import%2F62dd7a70002c1dbd6319.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718109%2Fblogger-import%2Fd24396f0056f7685ea48.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718112%2Fblogger-import%2F8c0e445c835a031f02c6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 These guys were huge! I was happy they didn't decide we were taking up too much road!
 
@@ -77,7 +63,7 @@ Waving and jumping for high fives kept us looking forward to every encounter. I'
 
 I'd been looking forward to the crazy loads people are capable of strapping down on their mopeds, but didn't get much of that in the cities. Finally, my long wait paid off.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718124/blogger-import/089296d68235423a366b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718124/blogger-import/089296d68235423a366b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718128/blogger-import/0e72fb42e4d4196b5597.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718128/blogger-import/0e72fb42e4d4196b5597.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718124%2Fblogger-import%2F089296d68235423a366b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718128%2Fblogger-import%2F0e72fb42e4d4196b5597.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I'm not sure how these guys manage this, but it sure is impressive!!
 
@@ -87,16 +73,14 @@ There was a brief reminder that out on the road there would be breaks for coffee
 
 We pulled into the town where we would be staying for the night!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718134/blogger-import/58c77347a25c45a46165.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718134/blogger-import/58c77347a25c45a46165.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718137/blogger-import/6e177f816d6b27c297d8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718137/blogger-import/6e177f816d6b27c297d8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718140/blogger-import/73c58d3185048953f657.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718140/blogger-import/73c58d3185048953f657.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718134%2Fblogger-import%2F58c77347a25c45a46165.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718137%2Fblogger-import%2F6e177f816d6b27c297d8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718140%2Fblogger-import%2F73c58d3185048953f657.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We chowed down on this bountiful feast and were given what Mike calls "Vietnamese water". (It's rice wine!)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718144/blogger-import/23dd81a992eabd376c50.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718144/blogger-import/23dd81a992eabd376c50.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718147/blogger-import/4cc731422c94f3eeb313.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718147/blogger-import/4cc731422c94f3eeb313.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718144%2Fblogger-import%2F23dd81a992eabd376c50.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718147%2Fblogger-import%2F4cc731422c94f3eeb313.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 None of us girls in the group drink alcohol, but that's not really common in many other countries, so the guides didn't understand when we wouldn't drink it. We collected our drinks and handed them to the guys in the group, who were happy to drink them lol. Some of the guides seemed a bit pushy on drinks for Raquel & Elizabeth and they seemed a bit uncomfortable when they kept insisting on us drinking, but (being 10 years older), I had no problem insisting we wanted to pass off our drinks.
 
 The view from our room was gorgeous! The bed was comfortable, and I was surprised by how easily sleep came when we were in a hostel.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718151/blogger-import/2797a23312763e7cd76f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718151/blogger-import/2797a23312763e7cd76f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718153/blogger-import/9ac0cb6ef3787c2c117d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718153/blogger-import/9ac0cb6ef3787c2c117d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718151%2Fblogger-import%2F2797a23312763e7cd76f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718153%2Fblogger-import%2F9ac0cb6ef3787c2c117d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

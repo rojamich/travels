@@ -16,12 +16,9 @@ This would be our last night of a big beautiful tub and cozy room. The next morn
 
 The breakfast was as wonderful as ever and I will miss the spread with so many options I am happy to eat!
 
-Here we are enjoying our balloons one more time and the cool sign indicating which way to our hotel. 
+Here we are enjoying our balloons one more time and the cool sign indicating which way to our hotel.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678011/blogger-import/fae6d4444760ff12914b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678014/blogger-import/2689a5dbee179d24e8e9.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678020/blogger-import/348e8e9218b7c27dba6b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785678029/blogger-import/afe82202daa48c621320.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785678014%2Fblogger-import%2F2689a5dbee179d24e8e9.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785678029%2Fblogger-import%2Fafe82202daa48c621320.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Some things we wish we had done/known for Sankt Goar. 
 

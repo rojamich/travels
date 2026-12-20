@@ -62,7 +62,7 @@ We hit our favorite gelato/cannoli shop once more and got coffee for the train. 
 
 The Milan Airport had these cool statues at the entry and one is seen in the Vatican!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689023/blogger-import/ae07960abbfcc3dbad37.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689032/blogger-import/2c5c226febdfbe8e3e1e.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689035/blogger-import/f3c48a6828948fd9c727.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785689040/blogger-import/42fd57f3e0c4f9f85e59.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785689032%2Fblogger-import%2F2c5c226febdfbe8e3e1e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785689040%2Fblogger-import%2F42fd57f3e0c4f9f85e59.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were early for our flight and there weren't any food options (unless you count a cafe with prepackaged sandwiches, which I do not) so we boarded before dinner. Naturally, our plane was delayed for an hour and a half with us sitting on the tarmac. We passed a teen crying, surrounded by family, as we boarded and found out during boarding that she was having a panic attack on the plane and kept demanding to be let off. Her mother was irate. 
 

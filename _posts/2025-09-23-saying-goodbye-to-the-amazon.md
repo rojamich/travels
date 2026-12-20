@@ -27,20 +27,7 @@ location:
 
 We had a 430am wake-up today to catch the sunrise over the Amazon Rainforest. It was utterly breathtaking to watch everything come alive as the sun rose.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715756/blogger-import/1d14d7f0772b4c6d1190.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715756/blogger-import/1d14d7f0772b4c6d1190.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715759/blogger-import/4ad8ddbcae82655816fa.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715759/blogger-import/4ad8ddbcae82655816fa.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715762/blogger-import/205e724071c7de09fa1e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715762/blogger-import/205e724071c7de09fa1e.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715756%2Fblogger-import%2F1d14d7f0772b4c6d1190.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715759%2Fblogger-import%2F4ad8ddbcae82655816fa.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715762%2Fblogger-import%2F205e724071c7de09fa1e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 First, it was the dragonflies, then the birds, then the monkeys! How neat to experience something I never thought we would! It was nice to take time and appreciate how quiet the world was.
 
@@ -55,39 +42,15 @@ After breakfast, we had our last boat ride and nature walk. It was filled with s
 
 And a spider just chilling on Mike's seat!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715772/blogger-import/6c06574c04c4ef425bd7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715772/blogger-import/6c06574c04c4ef425bd7.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715775/blogger-import/53e9ad97f0d0a870f57b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715775/blogger-import/53e9ad97f0d0a870f57b.jpg)
-
-  
-
-
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715772%2Fblogger-import%2F6c06574c04c4ef425bd7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715775%2Fblogger-import%2F53e9ad97f0d0a870f57b.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The walk was filled with groaning screams that sounded like a haunted house! They were going on and on as we got closer, we learned it was two different types of monkeys yelling at each other!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715778/blogger-import/f32095318e39ac878d10.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715778/blogger-import/f32095318e39ac878d10.jpg) [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715781/blogger-import/ccc7811cacdc6471945c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715781/blogger-import/ccc7811cacdc6471945c.jpg)  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715778%2Fblogger-import%2Ff32095318e39ac878d10.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715781%2Fblogger-import%2Fccc7811cacdc6471945c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our guide spotted this little guy fearfully looking out at us from his tree. Mike noticed the second one hiding under the leaf! On our way back to the boat, our guide decided to take a shortcut and began slashing at the trees, branches, and vines with his machete to make a path.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715784/blogger-import/547e04ae82dbd80825bf.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715784/blogger-import/547e04ae82dbd80825bf.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715788/blogger-import/a1fc4a82260dbbd63b04.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715788/blogger-import/a1fc4a82260dbbd63b04.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715792/blogger-import/ded59e68ca7f5870d767.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785715792/blogger-import/ded59e68ca7f5870d767.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715784%2Fblogger-import%2F547e04ae82dbd80825bf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715788%2Fblogger-import%2Fa1fc4a82260dbbd63b04.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785715792%2Fblogger-import%2Fded59e68ca7f5870d767.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 To Michael's delight, we were able to see a snake slithering across a downed log, and he got entirely too close for my comfort.
 

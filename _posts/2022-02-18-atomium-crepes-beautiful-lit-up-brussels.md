@@ -18,10 +18,7 @@ Finding the ticket box was unexpectedly complicated! Finally in line for the dis
 
 Also, I fell down an entire flight of stairs here and scared the heck out of two, very kind, Parisian girls.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671256/blogger-import/b2d5b20e16d0d94ced63.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671277/blogger-import/cf4659a482e12ca7864a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671281/blogger-import/2b1205f32fdf2ecd7151.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671301/blogger-import/920c6539aae67af2acd7.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671277%2Fblogger-import%2Fcf4659a482e12ca7864a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671301%2Fblogger-import%2F920c6539aae67af2acd7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 On the car ride back to our Airbnb we heard a woman yelling and saw two teens running off with her shopping bags. She was chasing them unsuccessfully and we heard sirens begin. We thought it would be cool if they were responding to that! Turns out, there was a “Polite” van right there and they began pursuing them! Go Belgian police! 
 
@@ -29,11 +26,8 @@ We made our way back to the city center and found a very fancy restaurant that s
 
 Michael and I both tried (yes, BOTH!) mussels. Apparently, mussels and frites are a major meal here in Belgium. I found the texture weird and disliked them. Mike said they’re fine lol.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671305/blogger-import/cac1320c51fac737dfeb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671327/blogger-import/e5e53909b49fd0701ea8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671331/blogger-import/0fce52a65cb016d07736.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671352/blogger-import/838209bb7309b4642edc.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671327%2Fblogger-import%2Fe5e53909b49fd0701ea8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671352%2Fblogger-import%2F838209bb7309b4642edc.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We walked back through the beautiful Grand Place Square and it was all lit up. A perfect ending to a perfect trip to Belgium.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671357/blogger-import/2750fa594b0bd0a33c85.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671375/blogger-import/55c0c04dce3a016ce190.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671380/blogger-import/f6dd9d14bd2e5c85f120.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671396/blogger-import/00d166d60faf10b0a75d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671375%2Fblogger-import%2F55c0c04dce3a016ce190.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785671396%2Fblogger-import%2F00d166d60faf10b0a75d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

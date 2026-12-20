@@ -37,61 +37,23 @@ What an interesting store name choice...
   
 
 
-We also tried to see a few sights during our errands, but many things were under reconstruction, like the Hoa Lo Prison and the Heritage House. 
+We also tried to see a few sights during our errands, but many things were under reconstruction, like the Hoa Lo Prison and the Heritage House.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717990/blogger-import/e42b44bf1bee934307aa.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717990/blogger-import/e42b44bf1bee934307aa.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717994/blogger-import/ef7fc4083d78c18761c7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717994/blogger-import/ef7fc4083d78c18761c7.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717997/blogger-import/daedc18021748535c451.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785717997/blogger-import/daedc18021748535c451.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717990%2Fblogger-import%2Fe42b44bf1bee934307aa.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717994%2Fblogger-import%2Fef7fc4083d78c18761c7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785717997%2Fblogger-import%2Fdaedc18021748535c451.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Along the way, we saw beautiful colonial architecture, cool decor, funny signs, and more resourceful motorbiking!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718001/blogger-import/4d363afdc7c2c532f86f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718001/blogger-import/4d363afdc7c2c532f86f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718005/blogger-import/8014497b1555f300e81f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718005/blogger-import/8014497b1555f300e81f.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718009/blogger-import/132e3c050078b0977c90.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718009/blogger-import/132e3c050078b0977c90.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718013/blogger-import/e13ec2a41aff81f2361c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718013/blogger-import/e13ec2a41aff81f2361c.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718016/blogger-import/783484cf34f32a27814f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718016/blogger-import/783484cf34f32a27814f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718001%2Fblogger-import%2F4d363afdc7c2c532f86f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718005%2Fblogger-import%2F8014497b1555f300e81f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718009%2Fblogger-import%2F132e3c050078b0977c90.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718013%2Fblogger-import%2Fe13ec2a41aff81f2361c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718016%2Fblogger-import%2F783484cf34f32a27814f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Mike made an appointment for the end of the month to see a professional barber! I had my consultation with a talented tattoo artist- I AM SO EXCITED! We saw another book street and took in the incredible cathedral!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718020/blogger-import/665ab52a536f5e669d62.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718020/blogger-import/665ab52a536f5e669d62.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718023/blogger-import/22d596370f18d23a5c54.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718023/blogger-import/22d596370f18d23a5c54.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718023/blogger-import/22d596370f18d23a5c54.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718027/blogger-import/ffd5e6fead8c33ea1cef.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718027/blogger-import/ffd5e6fead8c33ea1cef.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718030/blogger-import/c06115dce30cc2766771.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718030/blogger-import/c06115dce30cc2766771.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718020%2Fblogger-import%2F665ab52a536f5e669d62.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718023%2Fblogger-import%2F22d596370f18d23a5c54.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718027%2Fblogger-import%2Fffd5e6fead8c33ea1cef.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718030%2Fblogger-import%2Fc06115dce30cc2766771.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were repeatedly recommended 4P's Pizzeria and took a chance on it today! They only had an opening at 230pm, so we snagged it and snacked on fried spring rolls (YUM) until our reservation.
 
 WOW, this pizza did not disappoint! I'm not a huge pizza person at home, but this pizza was worth missing Vietnamese food for 😮
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718034/blogger-import/cb81985815dd6ecc789c.jpg)
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718034/blogger-import/cb81985815dd6ecc789c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718037/blogger-import/f794d43420b4616b30f2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718037/blogger-import/f794d43420b4616b30f2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718034/blogger-import/cb81985815dd6ecc789c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718034/blogger-import/cb81985815dd6ecc789c.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718041/blogger-import/48df2851d332c0d75449.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718041/blogger-import/48df2851d332c0d75449.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718037%2Fblogger-import%2Ff794d43420b4616b30f2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718034%2Fblogger-import%2Fcb81985815dd6ecc789c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718041%2Fblogger-import%2F48df2851d332c0d75449.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I had chorizo pepperoni, and Mike had a scrumptious pasta :)
 
@@ -108,14 +70,6 @@ It was straight delicious.
 
 We enjoyed a stroll by the lake and packed up our bags for the trip. One bag would be solely our extra items (not needed for the 4-day venture), and the other bag would be the daily necessities. This way, we wouldn't have to repack every night.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718052/blogger-import/1193721642d9edac3f75.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718052/blogger-import/1193721642d9edac3f75.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718055/blogger-import/1771a8771dbfbdc8a6c5.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785718055/blogger-import/1771a8771dbfbdc8a6c5.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718052%2Fblogger-import%2F1193721642d9edac3f75.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785718055%2Fblogger-import%2F1771a8771dbfbdc8a6c5.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We turned in early and set an alarm for the next day with enough time to have breakfast and coffee!

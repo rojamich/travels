@@ -12,12 +12,9 @@ location:
   lng: 2.3522
 ---
 
-Our first morning in Paris, I woke up and went for a run towards the Eiffel Tower 😍 The water was a really blue and the bridges were so pedestrian friendly! 
+Our first morning in Paris, I woke up and went for a run towards the Eiffel Tower 😍 The water was a really blue and the bridges were so pedestrian friendly!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785671973/blogger-import/040f44b6fb0181e9efbe.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672006/blogger-import/493d801b0b75ac0e9bb8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672011/blogger-import/9f41e52e39289de6267a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672020/blogger-import/be33f0dd901deea16031.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785672006%2Fblogger-import%2F493d801b0b75ac0e9bb8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785672020%2Fblogger-import%2Fbe33f0dd901deea16031.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was hard to find French restaurants in town using google so we had to walk and find them on our own, which was fun and adventurous! The reviews from others seem to mean nothing to us as 3.8 stars tasted like 4.5 to me! That morning we had a restaurant that became my favorite spot there! Café de Tullaries 💓 Mike had the best Nutella crepe known to mankind and I ordered a delicious Croque Madame. This is only different from a Croque Monsieur in that it has an egg on top!
 
@@ -35,10 +32,7 @@ We found a pastry shop on the way to the Eiffel Tower which had a minimal line (
 
 The Eiffel Tower was more beautiful and breath-taking than we could have imagined. The weather held out for us to experience it, as well. It threatened to rain the entire trip there but only did once! It was peaceful and quiet on the outside edge of the park around the Eiffel Tower.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672067/blogger-import/f3ac77e5fa5db532b586.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672078/blogger-import/b92dcf499b8a89861599.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672082/blogger-import/732a3b1f0010e411039d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785672103/blogger-import/78ace2feb8c5839cb2c4.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785672078%2Fblogger-import%2Fb92dcf499b8a89861599.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785672103%2Fblogger-import%2F78ace2feb8c5839cb2c4.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Once we got closer to the Tower, it was an entirely different story. Scammers, pick pockets and throngs of tourists were pushing their way around us to get to the line to entire the Tower. Neither of us had a desire to go into the tower because the view was really _the_ Tower. We already had tickets to see the city from Paris’s only skyscraper – the Montparnasse Tower, later that week.
 

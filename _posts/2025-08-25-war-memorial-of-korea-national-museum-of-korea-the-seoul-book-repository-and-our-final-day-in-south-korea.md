@@ -34,9 +34,9 @@ One amazing thing about Mike is that he can eat the same thing for a meal every 
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%22100%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708711%2Fblogger-import%2F915449720d2de136143d.jpg%22%7D%2C%7B%22x%22%3A%2239%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708714%2Fblogger-import%2F7e2096bdd830de95766f.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-We spotted this American-style breakfast spot the day before, and I was so excited! I enjoyed a blueberry bagel with blueberry cream cheese while Mike tried a pizza. It was really good! 
+We spotted this American-style breakfast spot the day before, and I was so excited! I enjoyed a blueberry bagel with blueberry cream cheese while Mike tried a pizza. It was really good!
 
-
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708717/blogger-import/b18f876ce6cbd35debd7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708717/blogger-import/b18f876ce6cbd35debd7.jpg)
 
 After breakfast, we took time to grab coffee, and I worked on the blog. I had to snap a photo of this amazing animated commercial on the side of this building! The dragon was moving and was huge!
 
@@ -70,7 +70,7 @@ It was food time, and Mike found me a taco place! Can you believe it?? They serv
 
 Next up was a trip to the National Museum of Korea. We were able to see this ornate headdress, many Buddhist statues, and a lot more!! It was very quiet and peaceful here.
 
-
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708789/blogger-import/484fd48aebae8c4c0dcc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708789/blogger-import/484fd48aebae8c4c0dcc.jpg)
 
 Outside, we walked through a convenience store while waiting for an Uber to get to our next location and found...packaged corndogs?? Before you ask, no, I didn't try one XD I don't even like hot corndogs!
 
@@ -78,7 +78,7 @@ Outside, we walked through a convenience store while waiting for an Uber to get 
 
 Our next stop knocked my socks off! It was the Seoul Book Repository! How beautiful is this?? We loved the aesthetic representation of the books! They seemed to go on forever. We scoured the stacks (which were in no particular order or language), and I found two I would love to own! We got to the front just before we had to leave and were told they only sell books at certain times of year, so we were unable to buy them :(
 
-
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708799/blogger-import/98bce90b47675a30ce79.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708799/blogger-import/98bce90b47675a30ce79.jpg)
 
 We located our escape room in the busy Itaewon-dong district and then strolled the neighborhood while we waited for our time slot. I was excited to show Mike this heart symbol used here, where you put your thumb and pointer finger together and it creates the shape of a heart!
 
@@ -94,15 +94,15 @@ We emerged from the multistory building in search of dinner and found sushi, yes
 
 That night, we treated ourselves to a Harry Potter cake from Starbucks, which had raspberry filling! Mike said yum, I said eh. We watched a [crash course](https://www.youtube.com/watch?v=Y2IcmLkuhG0) about Korean history while we snacked :)
 
-
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708822/blogger-import/be9d67c3340022b84a48.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708822/blogger-import/be9d67c3340022b84a48.jpg)
 
 After a night of great sleep, the day of our departure had arrived :( I got in an early morning run where I found this statue of a bear (?) holding up the heart symbol with his thumbs and pointer fingers!
 
-
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708825/blogger-import/d11702943971036f6229.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708825/blogger-import/d11702943971036f6229.jpg)
 
 I also enjoyed a chocolate chip croissant, which made me miss Africa, where I tried a crookie for the first time! That's a hot chocolate chip cookie inside a croissant, filled with Nutella. Amazing.
 
-
+[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708829/blogger-import/22b29aff8ac864007b1e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708829/blogger-import/22b29aff8ac864007b1e.jpg)
 
 The first day of our arrival, I spotted a nail salon near the hotel that had great reviews! They gave me a ***FANTASTIC*** manicure that ended up lasting me more than a month 😱😱
 

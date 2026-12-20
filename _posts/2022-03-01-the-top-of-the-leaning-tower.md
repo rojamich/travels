@@ -28,11 +28,8 @@ We walked up the stairs which were pretty narrow when shared by those going up a
 
 Here is the view from the top! You can see the Mountains from one side and the coast from the other!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675981/blogger-import/ae04ebea3107feea015d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675998/blogger-import/11445a4d62d3263b8eae.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785676003/blogger-import/0740d6afd4e7f4ea3639.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785676011/blogger-import/02b5c45415efa53ea8c7.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675998%2Fblogger-import%2F11445a4d62d3263b8eae.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785676011%2Fblogger-import%2F02b5c45415efa53ea8c7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 There were several other sights to see on the grounds including a cathedral, baptistery, camposanto, and two museums.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785676016/blogger-import/a3f0329bd23f6073968d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785676029/blogger-import/db006c8e75d9e9cd742c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785676032/blogger-import/2ac62085a8c651121fe3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785676047/blogger-import/d15d4198f0c3ac539bbd.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785676029%2Fblogger-import%2Fdb006c8e75d9e9cd742c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785676047%2Fblogger-import%2Fd15d4198f0c3ac539bbd.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

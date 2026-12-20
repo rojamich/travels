@@ -28,7 +28,4 @@ We were there for hours! Exhaustion was the best way to describe our state after
 
 I was dead on my feet afterwards but grateful we hadn’t gone to lunch and come back because here is the line around 1pm! We were able to see the line for the colosseum on our way out as well!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675769/blogger-import/c0fd0c9c92f1062ccfa4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675803/blogger-import/ea99ac8010a8de6e28ab.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675807/blogger-import/e6e35d75d7b4cb8ffc6a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785675840/blogger-import/34ddba801bd3d4a8d700.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675803%2Fblogger-import%2Fea99ac8010a8de6e28ab.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785675840%2Fblogger-import%2F34ddba801bd3d4a8d700.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}

@@ -56,9 +56,9 @@ Every time we visit a castle (which, in Europe, is frequently) Mike says, can yo
 We found out that our tickets to palace entry also got us a free ride on the funicular but we preferred to walk back down. So we went back through the city and got a coffee to walk along the Neckar River. The barista asked Mike if his name was spelled the English way or the Dutch way? Mike or Maik? That was fun to learn!\
 We actually ended up walking through the Heidelberg University campus! As we continued down the waterfront, we took a photo of these signs we have seen everywhere! Mandatory hand holding ! At least, that's how I interpret it heehee.  
 
-Now we arrived at a really cool bridge crossing which is guarded by a monkey (you rub the symbol for good luck)!  
+Now we arrived at a really cool bridge crossing which is guarded by a monkey (you rub the symbol for good luck)!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683833/blogger-import/5bfc65ddfd586e5795f8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683841/blogger-import/82e0e7e3696b38478826.jpg)[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683841/blogger-import/82e0e7e3696b38478826.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683848/blogger-import/879b13b5ed44c7546957.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683857/blogger-import/17357a4ae8f5893016a8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683867/blogger-import/392c46dfeb55b4618233.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683876/blogger-import/7dd8bb86d6d57167a2fc.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683841%2Fblogger-import%2F82e0e7e3696b38478826.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683857%2Fblogger-import%2F17357a4ae8f5893016a8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683876%2Fblogger-import%2F7dd8bb86d6d57167a2fc.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The recommended food from Heidelberg is a burger shop called "Joe Molese". It was REALLY good and we split a burger and fries. Their bathrooms were spa-sauna and it felt pretty good! It was relatively cold this day.
 
@@ -71,7 +71,7 @@ Halfway up, you get a view of the city and the palace!
 
 We spotted some rams along the next part of the path as well as a stone tablet that has "An Ode to Heidelberg" etched in it. A kind older German couple chatted with us as we waited out the rain storm! It was a challenging German conversation but really fun! It's been great for our German progress as well but very tiring. Once the rain subsided, we said our goodbyes and continued up the mountain.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683981/blogger-import/7ce35392037dc45e26a8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683990/blogger-import/3b9ae0bddfac397a892b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683999/blogger-import/085a757e00c6e965796a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684016/blogger-import/de98e761a38a9c41d956.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683990%2Fblogger-import%2F3b9ae0bddfac397a892b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684016%2Fblogger-import%2Fde98e761a38a9c41d956.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We arrived at an amphitheater at the top which was used by the Nazi's in WWII for their intimate rallies. Continuing upwards, we found a St. Michael's Monastery at the very top from the 11th century! This was gated off but we saw a few ruins nearby as well.
 
@@ -79,7 +79,7 @@ We arrived at an amphitheater at the top which was used by the Nazi's in WWII fo
 
 We finally got caught in a rainstorm and were grateful for the umbrellas this day! I had no idea it rained this much during summer in Germany but I loved it!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684162/blogger-import/91b7101e586fe5eda34f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684169/blogger-import/7a463199790ce257e9df.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684178/blogger-import/9e85000614b2ae8a113e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785684187/blogger-import/787da5651dd447cdba93.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684169%2Fblogger-import%2F7a463199790ce257e9df.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785684187%2Fblogger-import%2F787da5651dd447cdba93.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We made our way back to the parking garage and paid for our parking but the machine would not return our ticket! We attempted to find a parking attendant but it took awhile and we had to use German to explain what happened. By the time we got our ticket back, we had to pay for more parking since we took so long! Sheesh!   
 

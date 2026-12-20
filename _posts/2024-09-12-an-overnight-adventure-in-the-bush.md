@@ -54,15 +54,13 @@ Who knew that natural potholes could look this incredible!? You're allowed to wa
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693417%2Fblogger-import%2Fa35a1113cdd52db83087.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693435%2Fblogger-import%2Fabab089144549e1c3aa4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693451%2Fblogger-import%2Ff8354d3ee2054171b75d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2224%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693476%2Fblogger-import%2F33b31836ede9051b95dc.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-Our final sightseeing stop was called Libson Falls. You can see Mike pointing out the second waterfall for us here hahaha! The different colors were unexpected and lovely! The flowers never cease to surprise us! 
+Our final sightseeing stop was called Libson Falls. You can see Mike pointing out the second waterfall for us here hahaha! The different colors were unexpected and lovely! The flowers never cease to surprise us!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693486/blogger-import/41d8b35e8bd179c2fd5d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693495/blogger-import/7100c907a91c1253890d.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693515/blogger-import/760b3b5d06001c3edadb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693524/blogger-import/a3f73e092724f9dc0763.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693528/blogger-import/22dea337df9fb15de228.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693532/blogger-import/b9b25b22c4e636e68363.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693495%2Fblogger-import%2F7100c907a91c1253890d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693524%2Fblogger-import%2Fa3f73e092724f9dc0763.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693532%2Fblogger-import%2Fb9b25b22c4e636e68363.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Our lunch was trout for Mike (I had to separate us with a water bottle because the eye was staring at me) I had the ostrich kebab with fries and saw the Malva pudding on the menu so, naturally, that had to happen. Unfortunately none of it was good. We ate enough to sustain us and were sad 😔.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693537/blogger-import/9992d3a4fc370c145315.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693547/blogger-import/8dbad08f995537c670f0.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693558/blogger-import/800121ad1392ab19fa49.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693566/blogger-import/e796c85b3e4b96418bec.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693547%2Fblogger-import%2F8dbad08f995537c670f0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693566%2Fblogger-import%2Fe796c85b3e4b96418bec.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was FINALLY time to enter Kruger park, hooray! We were so excited to see some wild life but trying not to get our hopes up. I was most eager for the elephants, hippos, and giraffes. Mike was wanting to see lions and rhinos. (Oh my!)
 
@@ -74,9 +72,7 @@ IMMEDIATELY inside the gate we saw zebras and impala! Right by the road! We were
 
 We were driven to our accommodations for the night and it was really glamping! Look how cute this is! Once settled in, we headed to the camp shop and got a few snacks and spotted this really colorful bird!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693683/blogger-import/3f521d52161959586694.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693692/blogger-import/3f594896db5b1ecf805c.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693699/blogger-import/ee78149f5583e7a96c66.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693709/blogger-import/c66c5c0cd2e3e7e38039.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693692%2Fblogger-import%2F3f594896db5b1ecf805c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693709%2Fblogger-import%2Fc66c5c0cd2e3e7e38039.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Pretty quickly we saw a family of elephants traveling together - can you spot the baby?\
 This photo of a zebra is one of my favorite from the entire trip!\
@@ -86,33 +82,27 @@ We ended up seeing SO many zebras, elephants, kudu, and impala!
 
 Once we got close to the watering hole we saw hippos ominously peeking out of the water! It was really cool and scary lol (if you have seen Jumanji 2, this was a real treat!) The elephants were bathing themselves and trotting along for everyone to watch.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693762/blogger-import/c83854d2a28c0d123e63.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693771/blogger-import/f41a32b64bc63b2fd18e.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693776/blogger-import/f1b2a8a70e6af62ed269.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693779/blogger-import/88c5660f3d3319fab52e.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693771%2Fblogger-import%2Ff41a32b64bc63b2fd18e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693779%2Fblogger-import%2F88c5660f3d3319fab52e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is one thing we did not expect to see but were happily surprised by, a Warthog! Our guides call it one of the ugly five (rather than the big five: leopard, lion, elephant, buffalo, rhino). We got to see a pair of them running about and then entering their residence (a hole in the ground). Did you know the warthog enters the hole backwards? It's for an easy escape forwards! It was really entertaining to watch them backing in. 
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693783%2Fblogger-import%2F6695d4a372453f49f5d0.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693791%2Fblogger-import%2F4217827feab1424b5b5f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693800%2Fblogger-import%2F68c2eccf0a30dd0dafd7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-WOW! What a sunset. It felt so unreal to watch the sun go down over the landscape of Africa. I can't believe we really got to experience this!  
+WOW! What a sunset. It felt so unreal to watch the sun go down over the landscape of Africa. I can't believe we really got to experience this!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693818/blogger-import/7422b6971bcec250ace7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693828/blogger-import/19746cb9a3d3fc6d20ab.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693828%2Fblogger-import%2F19746cb9a3d3fc6d20ab.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693853%2Fblogger-import%2F4e29516fb0000035a0fb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693837/blogger-import/0b17590aa74e10749861.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693853/blogger-import/4e29516fb0000035a0fb.jpg)
+ Another surprise in store for us was a family of hyena! I didn't expect them to play like dogs! But they were play fighting over a stick (could've been a bone haha!)
 
- Another surprise in store for us was a family of hyena! I didn't expect them to play like dogs! But they were play fighting over a stick (could've been a bone haha!)  
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693861/blogger-import/bfcf2b9a3decd21110cd.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693868/blogger-import/eb4f5f96b1df5c15ebec.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693878/blogger-import/8cf4039bebebfda03295.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693887/blogger-import/7ee18849cc81adbcdda3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693868%2Fblogger-import%2Feb4f5f96b1df5c15ebec.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693887%2Fblogger-import%2F7ee18849cc81adbcdda3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I have NO IDEA how Mike spotted this but he somehow was able to pick out this giraffe for us to admire while the vehicle was moving! I can't believe how much we saw on our very first safari! Look how handsome this tall fella is!  
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693897%2Fblogger-import%2F37c8e2c46479d219ea7b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693912%2Fblogger-import%2Fe15e3911bbf406e29760.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785693939%2Fblogger-import%2Fa8172f52aa587a22047d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-I could not stop admiring the colorful backdrop as the sun went down. 
+I could not stop admiring the colorful backdrop as the sun went down.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693952/blogger-import/b06bcb01fb26cfd08af8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693955/blogger-import/92bf6dbf00ef08886a51.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693960/blogger-import/ca8966635582918f4267.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785693971/blogger-import/7e0265adade3d7638999.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693955%2Fblogger-import%2F92bf6dbf00ef08886a51.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785693971%2Fblogger-import%2F7e0265adade3d7638999.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 On the way back to camp, we were lucky to see a whole herd of water buffalo crossing the road! Man they're ugly too! The horns look like a giant eyebrow/mustache to me. 
 

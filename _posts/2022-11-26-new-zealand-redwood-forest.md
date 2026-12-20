@@ -24,12 +24,6 @@ location:
 
 When we planned this trip we were surprised to learn that the Redwood forests were introduced all over the world and are currently thriving right here in Rotorua! We found the perfect hike and went exploring the moment we got back from Gisborne!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680312/blogger-import/49accc8625c747407f41.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680320/blogger-import/533922f6bfef961b4b86.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680331/blogger-import/4ba569b08d9a650973ee.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680341/blogger-import/5d6439c9a881b6629060.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680349/blogger-import/cc288c66e4a2d3ae8975.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680360/blogger-import/9ab15345af0a97cc1dd2.jpg)
-
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680320%2Fblogger-import%2F533922f6bfef961b4b86.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680341%2Fblogger-import%2F5d6439c9a881b6629060.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680360%2Fblogger-import%2F9ab15345af0a97cc1dd2.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I was quickly reminded just how enormous they really are! It was a good 7 mile hike with a lot of tree-coverage to protect us from the sun and again, no rain!

@@ -27,9 +27,7 @@ Holy moly what a day this was! We had a total of 9 hours off the ship and used u
 
 It was so hot, busy, and complicated but utterly beautiful. The water was so clear and the island of Mykonos is exactly what we picture when we think of Greece. The night before, they had a parade through the dinning hall. We all shouted for our rep, Candice, when she was introduced. She was the best!!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685580/blogger-import/0912fa2c6147aed8cd5a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685584/blogger-import/e5d4ee419ec6e64413be.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685589/blogger-import/675377cf76a5b3e90c5c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685599/blogger-import/9298df89056b72ca8067.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685606/blogger-import/c75e30169053d819ec6d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685616/blogger-import/89a4812b7d860e6134dd.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685623/blogger-import/7232fd0f50545c296569.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685626/blogger-import/3f077decc4153dcacaa9.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685584%2Fblogger-import%2Fe5d4ee419ec6e64413be.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685599%2Fblogger-import%2F9298df89056b72ca8067.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685616%2Fblogger-import%2F89a4812b7d860e6134dd.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685626%2Fblogger-import%2F3f077decc4153dcacaa9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We got off the boat at about 9am and took the tender to the first port on Mykonos, we switched to two different ferries just to get over to Delos. This part had us missing Germany because it was literally 30 degrees hotter and they don't believe in lines or rules. We all just moved as a huge cluster everywhere. You had to fight, push, and shove to get on each ferry. People were using children as a shield to get ahead in lines! It was wild!
 
@@ -41,7 +39,7 @@ Unfortunately, the museum was closed on Delos but we enjoyed walking around the 
 
  This is the part where Mike and Mario get scolded by the islanders for imitating lions.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685766/blogger-import/c19e73cbe4809ef2c44f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685776/blogger-import/cfd1133bb960258859f2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685797/blogger-import/871e3de1b90394e6bfb3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785685804/blogger-import/b3f93c466fb76460793c.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685776%2Fblogger-import%2Fcfd1133bb960258859f2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785685804%2Fblogger-import%2Fb3f93c466fb76460793c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 There were cats EVERYWHERE! All over the place! Mike, Mario, Ryan, Jared and I decided to climb to the top of Delos! No shade or water whatsoever. But it was a great bonding experience and the sights were brilliant.
 
@@ -66,7 +64,7 @@ We found an amphitheater where Mike insisted I pretend to teach a class. Natural
 
 It was the last day of the cruise with Mike's family but we made the absolute most of it! Playing cards late into the night.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733551/blogger-import/a4b825e9135397771362.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733560/blogger-import/c6f2e76fea4a4fcbd7a6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733568/blogger-import/290fa0241dcf6becb592.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785733571/blogger-import/8eaf4253f24d14ce1618.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733560%2Fblogger-import%2Fc6f2e76fea4a4fcbd7a6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785733571%2Fblogger-import%2F8eaf4253f24d14ce1618.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Total distance walked in Delos/Mykonos: 8.71 miles.    
 

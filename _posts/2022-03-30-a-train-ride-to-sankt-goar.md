@@ -18,7 +18,7 @@ This resulted in us waiting at the station for about an hour for the next train 
 
 We arrived at about one pm to a tiny station that was only two platforms! The “station” was one room that led to some stairs! The town was so cute and lovely!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677557/blogger-import/dc2e226aa69efbd0e2cb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677560/blogger-import/7c8cf33b155b2566b14f.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677564/blogger-import/82f1276b71af302c2a97.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677569/blogger-import/e782b072d910f2f57602.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677560%2Fblogger-import%2F7c8cf33b155b2566b14f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677569%2Fblogger-import%2Fe782b072d910f2f57602.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We then realized that our stay would be at the top of a hill. Here comes the hike up! We found a series of stairs the led up there. With all our stuff, it was quite the workout lol. Here’s how it looked about halfway up the hill!
 
@@ -31,7 +31,7 @@ We had to have lunch there since we certainly weren’t going back down that hil
 
 Our room was ready in the nick of time! The suite was the top room in the castle and the balcony was beautiful and intimate! I loved this room and the décor of flower petals, candles, and hearts!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677590/blogger-import/15ced49706caef16b6cb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677594/blogger-import/117e9a88210fd14f511a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677598/blogger-import/3baad92b898219c0c2fb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677609/blogger-import/cf1b9e7b1d18c0caeee7.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677594%2Fblogger-import%2F117e9a88210fd14f511a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677609%2Fblogger-import%2Fcf1b9e7b1d18c0caeee7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The view from the balcony really takes your breath away. Good call on Mike to upgrade to the suite! It also came with a HUGE tub and free bath salts. It was all so relaxing. We also had a couch and chair to sprawl out in to read endlessly. The desk was helpful in the mornings to study our Duolingo languages! We were really cozy!
 

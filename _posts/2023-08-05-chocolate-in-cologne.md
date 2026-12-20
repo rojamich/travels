@@ -52,7 +52,7 @@ And the flower it comes from:
 
 After walking through the museum you arrive to the floor to watch how the chocolate is actually made and all the steps it follows to turn into the tiny blocks of chocolate, then it spits a free sample out into your hand!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683416/blogger-import/fd2485f701efb71519d6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683420/blogger-import/a8617c1c2f528aa81fc6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683423/blogger-import/5bedc6602f0599b4e5be.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683427/blogger-import/06219535f60feb13e948.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683420%2Fblogger-import%2Fa8617c1c2f528aa81fc6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683427%2Fblogger-import%2F06219535f60feb13e948.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 As you walk past the chocolate fountain, a chef hands out chocolate - flavored wafers. The entire process reminded me of Charlie and the chocolate factory. Naturally we got a few pieces for the journey to Athens.
 
@@ -60,7 +60,7 @@ As you walk past the chocolate fountain, a chef hands out chocolate - flavored w
 
 We found a good biergarten nearby where Mike finally got a Schnitzel and I asked for a pretzel with our favorite cheese (Obatzda) and he brought me this monsterous platter! Needless to say, it was delicious and the waiter was really kind and helped us with our German!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683438/blogger-import/39ffbfa4acd74ce972b5.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683441/blogger-import/8fd866bb501a1639bd34.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683446/blogger-import/fa4bb1b1be9d72e06cd4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683450/blogger-import/1df34f903027d33f6cf3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683441%2Fblogger-import%2F8fd866bb501a1639bd34.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683450%2Fblogger-import%2F1df34f903027d33f6cf3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After lunch we walked around the city where we came across the St. Martin church, Ludwig Museum, the Schildergasse (shopping area), and one of the most amazing Cathedral's I have ever seen!
 
@@ -78,7 +78,7 @@ Mike found a nail salon nearby so I could get a manicure before the cruise (I ge
 
 On the way home we enjoyed two pieces of chocolate (not to be confused with our traveling chocolate of course and mine were shaped like a cupcake and a donut!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683546/blogger-import/3435be6f9091a796355f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683558/blogger-import/1635685957fc8d114364.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683562/blogger-import/b93faa148ee5d1579e9e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683565/blogger-import/a01a6633ae212062bcda.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683558%2Fblogger-import%2F1635685957fc8d114364.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683565%2Fblogger-import%2Fa01a6633ae212062bcda.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We got home to take care of the cats and there were boxes waiting. I unpacked them and Rosine jumped in it as I set it on the ground lol. Same story with the second one except it was Otto's turn! Later that evening I had to take Otto's phone privileges away.
 

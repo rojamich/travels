@@ -51,18 +51,8 @@ Here is the view of leaving the habor into the Doubtful Sound !
 
 I must've taken hundreds of photos during our cruise but these are my favorite!
 
-  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680632%2Fblogger-import%2Ff984a9cb227755593d1c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785680649%2Fblogger-import%2Fcbd43ee6fe7bdd4388e1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680622/blogger-import/21c52094ddd25925de54.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680632/blogger-import/f984a9cb227755593d1c.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680640/blogger-import/d4e8aae427ab3666bdda.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785680649/blogger-import/cbd43ee6fe7bdd4388e1.jpg)
-
-  
-
-
-  
-
-
-  
 We were grateful for the copious amounts of seasick prevention meds we took because they cruised us all the way to the ocean!   
   
 We saw penguins, sea lions and dolphins!   

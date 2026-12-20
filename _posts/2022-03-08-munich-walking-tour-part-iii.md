@@ -21,18 +21,7 @@ Naturally, our trip would not be complete without finding a St. Michael’s chur
 
 We walked past the hunting and fishing shop which holds two statues outside: the fish and the boar. You grab the boar’s tusk for luck.
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677390/blogger-import/b0e92eb1249479998650.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677394/blogger-import/b1dbb5e8427488738da5.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677403/blogger-import/986193cafe8ca9d6718d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677407/blogger-import/80b16ecf77b901aebc7e.jpg)
-
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677410/blogger-import/e4bfd1d3d285fd4b701a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785677415/blogger-import/9cce964441f0c9c5e1e9.jpg)
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677394%2Fblogger-import%2Fb1dbb5e8427488738da5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677407%2Fblogger-import%2F80b16ecf77b901aebc7e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785677415%2Fblogger-import%2F9cce964441f0c9c5e1e9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We moved onto what is one of the coolest views here: The Frauenkirche, a cathedral. I just really liked the onion-styled domes! Something interesting about this cathedral was that in WWII, the window panes at the back of the church were all removed (one by one) and packed away safely to avoid destruction. Much of the church (Like everything in München) was destroyed during the war.
 

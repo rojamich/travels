@@ -65,13 +65,7 @@ But he found a fort nearby so, of course, we headed over to explore, right after
 
 We learned a lot about the history of the fort and stopped inside One room that had games ! This one looked like tic tac toe but The instructions were all in german, vague and did not translate well. So Ofcourse Mike made up rules as We went along🤣
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683276/blogger-import/1baefadf93223792a13c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683285/blogger-import/b0771fb49a5d1feae423.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683289/blogger-import/4457ac05ea98ad0bf802.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683293/blogger-import/0ce74171bc5d42b0211d.jpg)
-
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683285%2Fblogger-import%2Fb0771fb49a5d1feae423.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683293%2Fblogger-import%2F0ce74171bc5d42b0211d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were hoping the game behind us was chess but no luck.
 
@@ -80,19 +74,7 @@ We were hoping the game behind us was chess but no luck.
 
 We returned home for lunch and yoga and otto wanted to pester me so I pestered back haha. Rosie was not amused by our antics!
 
-  
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683298/blogger-import/feca21f55b0548081976.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683308/blogger-import/a2e2c31fead4faa04788.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683317/blogger-import/75fe2a7667573a143b08.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785683326/blogger-import/e4098be370a7a66e7b57.jpg)
-
-  
-
-
-  
-
-
-  
-
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683308%2Fblogger-import%2Fa2e2c31fead4faa04788.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fv1785683326%2Fblogger-import%2Fe4098be370a7a66e7b57.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We headed into Frankfurt for dinner at the Georgian restaurant again and it was perfect! Probably or last chance for along time! It's pretty hard to find.
 
