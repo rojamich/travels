@@ -46,23 +46,17 @@ The streets were littered with shops and you'd probably need several days to exp
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787496990%2Fblogger-import%2F11258112e21c3bcc3ab1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492741%2Fblogger-import%2Fad235a303a36a128fbf4.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707327/blogger-import/aa28345709a7460b428c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707337/blogger-import/11258112e21c3bcc3ab1.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707346/blogger-import/ad235a303a36a128fbf4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707356/blogger-import/243160ef626e6eb3af72.jpg)
-
 We made our way to Kobe China town which was huge, clean, and smelled of delicious foods.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707366/blogger-import/88d3173d8ab18b60ced4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707377/blogger-import/1e08318dee5aac433566.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707385/blogger-import/e3ae166a40753bbf9fe6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707395/blogger-import/f63e658b35aa2c08fa3b.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506429%2Fblogger-import%2F88d3173d8ab18b60ced4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498707%2Fblogger-import%2Fe3ae166a40753bbf9fe6.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
  It was also filled with interesting sights!
 
 [](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707406/blogger-import/6cc524a73aa019145036.jpg)
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707406/blogger-import/6cc524a73aa019145036.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707415/blogger-import/52a5bc3e9c1eea7e9b40.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707426/blogger-import/ebf832624bd6de3886ba.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505562%2Fblogger-import%2F52a5bc3e9c1eea7e9b40.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502186%2Fblogger-import%2F56c7bddb94646c7da9dc.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506617%2Fblogger-import%2F7e16c4b2454ad62e8f4d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707435/blogger-import/e719f55db27f82e165d7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707444/blogger-import/7e16c4b2454ad62e8f4d.jpg)
-
-![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707453/blogger-import/56c7bddb94646c7da9dc.jpg)
-
-We stopped at this stand that offered Kobe beef in various forms and Mike tried Kobe skewers while I got the Kobe beef sandwich - it was the best meat you will ever devour !!! The slices just melted in your mouth like perfection.
+[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707406/blogger-import/6cc524a73aa019145036.jpg)We stopped at this stand that offered Kobe beef in various forms and Mike tried Kobe skewers while I got the Kobe beef sandwich - it was the best meat you will ever devour !!! The slices just melted in your mouth like perfection.
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707463/blogger-import/12637072cb2c24ef358b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707474/blogger-import/2f9646c16f5d0cbcf1f6.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707483/blogger-import/e0ffcdc49fd9e744485a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707487/blogger-import/1c04955022125fa9c2d8.jpg)
 
