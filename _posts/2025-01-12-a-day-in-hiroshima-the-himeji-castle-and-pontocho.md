@@ -19,6 +19,7 @@ tags:
   - Trains
   - Tours
   - Sight-Seeing
+  - Sunset
 location:
   name: Hiroshima, Japan
   lat: 34.3853
@@ -72,15 +73,7 @@ One short brisk walk later, we arrived at the Hiroshima Castle to explore the g
 
 We were able to see what life was like here in the 16th century, wield a sword, various armor, and the ground ruins.
 
-
-
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
-
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706733/blogger-import/a4ce041d5dcdca984283.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706743/blogger-import/37fd0b6210d9044d605e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706753/blogger-import/c77db2ff2aacedfffb01.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706762/blogger-import/bf9342109e425a4b74ed.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706733/blogger-import/a4ce041d5dcdca984283.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706765/blogger-import/0aa8662755083c7a9a3f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706770/blogger-import/3cc4cc7cf7d0af567844.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706780/blogger-import/cacd1288715e460b2ffb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706789/blogger-import/13c3b7e7f901f7306370.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492973%2Fblogger-import%2F37fd0b6210d9044d605e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787511092%2Fblogger-import%2Fa4ce041d5dcdca984283.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510032%2Fblogger-import%2F0aa8662755083c7a9a3f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509553%2Fblogger-import%2F13c3b7e7f901f7306370.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 After a short taxi ride to save time, and energy, and get warm, we were back at the train station to sneak in a stop to the Himeji Castle. This was one of my favorite train rides because it was so scenic. Mike enjoyed some sushi and I had the weirdest lunch ever! A blueberry, cream cheese sandwich, dried and salted green broad beans (amazing and my favorite snack), and Crunky, strawberry-flavored candy.
 
@@ -90,66 +83,42 @@ Here is a map of our journey for the day, Kyoto, Hiroshima, Himeji, and back to 
 
 We were running short on time here because the castle's last admission was at 4pm! It was now 230pm and we wanted to make sure we had enough time to enjoy the experience. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706805/blogger-import/daa1591048ba55a3abb2.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706815/blogger-import/a3e80b4549d26b0e6eb0.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706822/blogger-import/e6a7c8f0860e62a3874a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706831/blogger-import/33ded15c6c8e4f2f5b95.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706841/blogger-import/29c9907b6d3b0135007e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706850/blogger-import/f33376f7c8a1b05eb114.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500788%2Fblogger-import%2Fdaa1591048ba55a3abb2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506507%2Fblogger-import%2Fe6a7c8f0860e62a3874a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504007%2Fblogger-import%2Ff33376f7c8a1b05eb114.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We quickly walked through the warm shop-filled halls that led from the train station to the castle and it was framed, beautifully by the river, and nature surrounding it. As we approached, we realized how imposing the castle is! It reminds me of a tiered cake!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706860/blogger-import/eb9856e3d790b4e5671a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706870/blogger-import/090a3cd5111117363f38.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706874/blogger-import/dfe81c8d50b3ece4e3c4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706879/blogger-import/c33defb4c92be53728ce.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706892/blogger-import/0d246f4419ec8efddb6e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706902/blogger-import/08810ea6b5da1c3d8197.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787494705%2Fblogger-import%2Feb9856e3d790b4e5671a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509902%2Fblogger-import%2Fc33defb4c92be53728ce.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787497374%2Fblogger-import%2F0d246f4419ec8efddb6e.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We really enjoyed seeing the ornate detail of the castle and grounds. This castle was significant for us to visit as it is one of the best castles remaining from the Shogun period (Kamakura period). 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706906/blogger-import/d8726461be9a934bce01.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706910/blogger-import/ac3bc4675a214715a852.jpg)
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787496811/blogger-import/d8726461be9a934bce01.jpg)
 
 Your reminder of how height was factored into our visit! Mike had to duck a lot during this visit, including going up and down steep staircases!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706915/blogger-import/6ed1c241c7895454b2a7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706926/blogger-import/afff9029fd7252e12b78.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706933/blogger-import/46abd114e6e5dc41b2f6.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706936/blogger-import/66453ed2a727dd5a0e2e.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706939/blogger-import/b055fb15d4bd5d124de8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706944/blogger-import/ac957b9379c99d718c03.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706948/blogger-import/dc6186c88eb4439c8e65.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706952/blogger-import/9b0917c9f9451057533c.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498509%2Fblogger-import%2F6ed1c241c7895454b2a7.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507981%2Fblogger-import%2F46abd114e6e5dc41b2f6.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510332%2Fblogger-import%2Fac957b9379c99d718c03.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498523%2Fblogger-import%2F9b0917c9f9451057533c.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The castle is used to demonstrate how it was used circa 1613 - as an armory! We can see the windows slit for arrows, the entire city as a display, and weapon racks, and then we learned about the families and shoguns that lived and visited here!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706957/blogger-import/ec6f9c148bad655fbfa3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706966/blogger-import/082883065471cdbdda91.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706977/blogger-import/368343467bfb7e2200aa.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706986/blogger-import/f80ba11a99f12e3adab4.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505859%2Fblogger-import%2Fec6f9c148bad655fbfa3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787494010%2Fblogger-import%2F368343467bfb7e2200aa.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were able to see Okiku's well next. This well is known to be haunted by Okiku. There are different legends of how and why this woman was tossed down the well, which you can read [here](https://www.artelino.com/articles/ghost_story_okiku.asp). 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706993/blogger-import/ebd9c0dbc43d577f73ce.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707003/blogger-import/58a310228f5b61bc834c.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707013/blogger-import/5ba1be65613e8acdc288.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707022/blogger-import/d20addc5a4327bb4aa01.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507269%2Fblogger-import%2F58a310228f5b61bc834c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506255%2Fblogger-import%2F5ba1be65613e8acdc288.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The last exhibit for us had information about various forms of traveling here and a close-up view of those fish decorations used to top the buildings here!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707031/blogger-import/740fc6f0e1bdafebadf1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707041/blogger-import/d3ed750e7531e4b3e78b.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707051/blogger-import/93e44c98b040d74a0c28.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707062/blogger-import/a77c13e66a4c9aeaff14.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493389%2Fblogger-import%2F740fc6f0e1bdafebadf1.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492239%2Fblogger-import%2Fa77c13e66a4c9aeaff14.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We couldn't resist the urge to take a photo with this stand outside the castle on our way out! Hilarious! This is also where we learned that my watch can act as a remote for my phone camera! We saw someone else do it and I was like, huh, no kidding. I've had this watch for two years. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707071/blogger-import/dc5e4e99f09d40d29cdc.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707081/blogger-import/635ca3d3d9c5e2a28632.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707091/blogger-import/e4330bded2e8ba6c41ca.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707110/blogger-import/ba41f81394fe392209de.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707120/blogger-import/51870e4be8d385ce24be.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707129/blogger-import/802d7560f07d8d212c01.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707135/blogger-import/7ea05eb828ce0781070d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707144/blogger-import/e4d8da44a2ef772f9ab9.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707148/blogger-import/765435e252824242ef2a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707152/blogger-import/db66c1582bb53fb01063.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707158/blogger-import/14c8d86e04b7e1b9bbca.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707166/blogger-import/cb68ea167050c5c0a5fb.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787491243%2Fblogger-import%2F635ca3d3d9c5e2a28632.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510965%2Fblogger-import%2Fe4330bded2e8ba6c41ca.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787500718%2Fblogger-import%2F51870e4be8d385ce24be.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507406%2Fblogger-import%2F7ea05eb828ce0781070d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787501260%2Fblogger-import%2Fdb66c1582bb53fb01063.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492159%2Fblogger-import%2F14c8d86e04b7e1b9bbca.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was a lovely sunset as we walked back to the train station. Naturally, I enjoyed the lovely manhole cover and this sneak peek into next year's trip to...Vietnam!
 
-
-
-
-
-![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707202/blogger-import/c11a2d5f4e4092ffa21d.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505256%2Fblogger-import%2F8253426f382d664ca87f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507455%2Fblogger-import%2Fc11a2d5f4e4092ffa21d.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Did we have a tight transfer to our next train? Yes. Did I risk it all for a pastry with Nutella (for me) and custard (for Mike)? Also yes. Totally worth the stress and we made the train!
 
-
-
-
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707287/blogger-import/07bb99824015b662edae.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707296/blogger-import/2a02f48e6dc1e4ca8eab.jpg).jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787495768%2Fblogger-import%2F519d6100bfacd68f1e76.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787511434%2Fblogger-import%2Ff4ff92b6fca86c94cceb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787498034%2Fblogger-import%2F86579666dac2f64f497b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787508131%2Fblogger-import%2Fe5a2e2d0d6556f1779c4.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787501693%2Fblogger-import%2F07bb99824015b662edae.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 On the way to our warm beds, we enjoyed the views of the Kamo river and then strolled the beautiful and traditional streets of the Pontocho neighborhood. After a warm bowl of spicy ramen we were beat and a little sad about our looming departure.
