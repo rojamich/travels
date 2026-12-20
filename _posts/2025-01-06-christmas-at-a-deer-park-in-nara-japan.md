@@ -1,13 +1,22 @@
 ---
-title: "Christmas at a Deer Park in Nara, Japan!"
+title: Christmas at a Deer Park in Nara, Japan!
 date: 2024-12-25
 categories:
   - bamboo-bulgogi
 order: 16
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787497474/blogger-import/47075d4cc7947aee5c61.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787501724/blogger-import/b02ce47f94a3c9d144f0.jpg
+  overlay_filter: 0
 tags:
   - Japan
+  - Architecture
+  - Tours
+  - Wildlife
+  - IceCream
+  - Sight-Seeing
 location:
-  name: "Nara Deer Park, Japan"
+  name: Nara Deer Park, Japan
   lat: 34.6851
   lng: 135.8048
 ---
