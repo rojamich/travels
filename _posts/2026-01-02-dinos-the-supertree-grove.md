@@ -6,18 +6,18 @@ categories:
 order: 2.5
 header:
   teaser_focal_x: 50
-  teaser_focal_y: 29
+  teaser_focal_y: 58
   overlay_focal_x: 50
   overlay_focal_y: 62
   overlay_filter: 0.4
-  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1786721395/20260103_193441_quhjdm.jpg
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787492996/IMG_9722_peaogy.jpg
   overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1786721304/20260103_184119_1_hl2nvy.jpg
+toc: false
+transit: false
 tags:
   - Dinosaurs
   - Nature
 new_tags: []
-transit: false
-toc: false
 ---
 Part two of our long first day in Singapore!
 
