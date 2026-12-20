@@ -86,7 +86,7 @@ We got to see cute little mini waterfalls on the way up the hike and the sound o
 
 
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492037%2Fblogger-import%2F3b646a92151a1a05caff.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787487757%2Fblogger-import%2F1fd49d9b45e89b89c5cb.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492037%2Fblogger-import%2F3b646a92151a1a05caff.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785707621%2Fblogger-import%2F9047f80d72bcaf46f925.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The hike was only about 15 minutes so we quickly reached the top for a beautiful view of this twisting waterfall pool. It was very serene and rewarding. We stopped for a moment to appreciate it and the journey - feeling a little low to have to leave this wonderful country.
 
