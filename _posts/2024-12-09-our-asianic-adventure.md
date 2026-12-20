@@ -6,12 +6,12 @@ categories:
 order: 1
 header:
   overlay_filter: 0
-  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785696989/blogger-import/0d718c9186d47e076357.png
-  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785696989/blogger-import/0d718c9186d47e076357.png
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787509203/blogger-import/665227694665bbbadcfb.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787492393/blogger-import/2a4eaceef60a8e05e624.jpg
   teaser_focal_x: 50
-  teaser_focal_y: 44
+  teaser_focal_y: 37
   overlay_focal_x: 50
-  overlay_focal_y: 2
+  overlay_focal_y: 77
 tags:
   - Japan
   - Flights
