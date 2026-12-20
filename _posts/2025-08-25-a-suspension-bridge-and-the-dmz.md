@@ -1,13 +1,30 @@
 ---
-title: "A Suspension Bridge and the DMZ!!"
+title: A Suspension Bridge and the DMZ!!
 date: 2024-12-31
 categories:
   - bamboo-bulgogi
 order: 22
+header:
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785708547/blogger-import/5a21487dbd8e5b2df8ae.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785708593/blogger-import/f405090597e68e78d8a7.jpg
+  teaser_focal_x: 50
+  teaser_focal_y: 77
+  overlay_focal_x: 50
+  overlay_focal_y: 56
+  overlay_filter: 0
 tags:
   - South Korea
+  - City
+  - Coffee
+  - DMZ
+  - Landmarks
+  - Tours
+  - Sight-Seeing
+  - Bridges
+  - Adventure
+  - History
 location:
-  name: "DMZ, Korea"
+  name: DMZ, Korea
   lat: 37.9568
   lng: 126.6776
 ---
