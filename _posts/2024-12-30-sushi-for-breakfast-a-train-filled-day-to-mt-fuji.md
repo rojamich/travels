@@ -45,7 +45,7 @@ Tokyo was fantastic and an amazing city with little pockets of mini cultures - e
 
 It also had a crap ton of walking. 
 
-Total distance walked: 71 miles!
+**Total distance walked:** 71 miles!
 
 It was time for another train adventure and I was all too excited. My Kindle is loaded with cozy mystery novels and we are loaded down with 7/11 snacks. Aka we are prepped!
 
@@ -55,19 +55,13 @@ After a brief local train, it was time to knock out a new bucket list item for m
 
 IT WAS FAST AS HELL. The wifi was not all I'd hoped it would be but it was still a thrill!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702450/blogger-import/865489e224b02cdcda7d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702458/blogger-import/3bf76a546456bd6bc203.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702476/blogger-import/d36b4cbf63facd024c57.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702485/blogger-import/dd9ad1d23807a4649ee1.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702492/blogger-import/6640923b773c5e18ed77.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702503/blogger-import/d57e054db689c73a838b.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702510/blogger-import/61cce89101d989e9c8e3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702519/blogger-import/a89ddf7b6a02337829d1.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702529/blogger-import/358888ce741bf533af1d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785702539/blogger-import/8e745a5c5d2593b5f33c.jpg)
-
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2233%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504294%2Fblogger-import%2F865489e224b02cdcda7d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2276%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493837%2Fblogger-import%2Fd36b4cbf63facd024c57.jpg%22%7D%2C%7B%22x%22%3A%2234%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502314%2Fblogger-import%2F6640923b773c5e18ed77.jpg%22%7D%2C%7B%22x%22%3A%2255%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507723%2Fblogger-import%2F358888ce741bf533af1d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505641%2Fblogger-import%2F61cce89101d989e9c8e3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Mike found us THE cutest little sightseeing train to take for our last leg to Mt. Fuji! An adorable little old man who was working the station gate ran over to take our photos and told us which side of the train to sit on for the best views. 
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510839%2Fblogger-import%2Fba2abb6855c8e1c5465e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2281%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787490716%2Fblogger-import%2F74c38e9b5011c49d5b48.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787492138%2Fblogger-import%2Fc16327551448eaf48491.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+{% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutu.be%2FAEgslGipqcA%22%7D %}
 
 It was a blissfully silent train ride with our books and gorgeous views of the rivers, mountains, SNOW, and Mt. Fuji!
 
