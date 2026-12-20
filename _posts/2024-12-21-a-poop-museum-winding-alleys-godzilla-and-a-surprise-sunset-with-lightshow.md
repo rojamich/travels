@@ -68,7 +68,11 @@ We made it to the Tokyo Metropolitan Government Building just before closing (or
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787499206%2Fblogger-import%2Fa3832fdbd797eb6da100.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493328%2Fblogger-import%2F7860d0e2f843e88243e2.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-We headed back downstairs and found their grassy area perfect for viewing the light show put on against the building! I also want to mention that the visit and light show were completely free! We were dazzled by the show. 
+We headed back downstairs and found their grassy area perfect for viewing the light show put on against the building! 
+
+{% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutube.com%2Fshorts%2F34JLFDCOE-k%3Ffeature%3Dshare%22%7D %}
+
+I also want to mention that the visit and light show were completely free! We were dazzled by the show. 
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700073/blogger-import/12996fe7949df1cd9b20.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785700076/blogger-import/e46dd04b42f42c25f3fc.jpg)
 
