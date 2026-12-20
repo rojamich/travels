@@ -19,6 +19,7 @@ tags:
   - Sight-Seeing
   - Trains
   - Dessert
+  - Christmas
 location:
   name: Nara Deer Park, Japan
   lat: 34.6851
