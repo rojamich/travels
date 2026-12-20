@@ -105,17 +105,11 @@ The height difference was important to note here as it was in Japan! For referen
 
 Different roof symbols have different meanings, some to ward off evil, some to avert fire, royal authority, and dignity. And some for religious or purity purposes. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708396/blogger-import/16e1fe8bee24ac9a525f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708396/blogger-import/16e1fe8bee24ac9a525f.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708399/blogger-import/2cd225b0ed19112022a8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708399/blogger-import/2cd225b0ed19112022a8.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708396%2Fblogger-import%2F16e1fe8bee24ac9a525f.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708399%2Fblogger-import%2F2cd225b0ed19112022a8.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 The final stop of the grounds was around a lake, which led to a greenhouse!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708402/blogger-import/4c9525ce0d65010cbf4e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708402/blogger-import/4c9525ce0d65010cbf4e.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708406/blogger-import/95b1040ea26be8582f1d.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708406/blogger-import/95b1040ea26be8582f1d.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708409/blogger-import/c1c357856001b3063e77.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708409/blogger-import/c1c357856001b3063e77.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708413/blogger-import/dd1db5f5217b88378607.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708413/blogger-import/dd1db5f5217b88378607.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708402%2Fblogger-import%2F4c9525ce0d65010cbf4e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708406%2Fblogger-import%2F95b1040ea26be8582f1d.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708409%2Fblogger-import%2Fc1c357856001b3063e77.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708413%2Fblogger-import%2Fdd1db5f5217b88378607.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 It was beautifully maintained and peaceful. What a variety of plant life. There were even fish living in the greenhouse! 
 
@@ -123,15 +117,11 @@ It was beautifully maintained and peaceful. What a variety of plant life. There 
 
 As you could probably guess, I was getting a bit hangry and we needed to find food fast! Korean BBQ was on our list of must-haves, and we found a spot filled with locals!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708420/blogger-import/4a0b63119e6cbc90a226.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708420/blogger-import/4a0b63119e6cbc90a226.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708423/blogger-import/a139384d2b7a22c882a8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708423/blogger-import/a139384d2b7a22c882a8.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708427/blogger-import/95ad5c42bf5e3e7e0039.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708427/blogger-import/95ad5c42bf5e3e7e0039.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708430/blogger-import/6537cb174b46c70f4e30.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708430/blogger-import/6537cb174b46c70f4e30.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708420%2Fblogger-import%2F4a0b63119e6cbc90a226.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708423%2Fblogger-import%2Fa139384d2b7a22c882a8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708427%2Fblogger-import%2F95ad5c42bf5e3e7e0039.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708430%2Fblogger-import%2F6537cb174b46c70f4e30.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 There were so many different cuts of meat to choose from and ways to fix it up! We snuck peeks at the locals to see how they liked theirs and went to town - it was delicious! It also kept us nice and warm XD
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708434/blogger-import/7dc90fd41174b69bd1d3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708434/blogger-import/7dc90fd41174b69bd1d3.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708438/blogger-import/9e9f16c837dab2bdb0bf.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708438/blogger-import/9e9f16c837dab2bdb0bf.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708441/blogger-import/14f93defebc9f8ed2f70.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708441/blogger-import/14f93defebc9f8ed2f70.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708434%2Fblogger-import%2F7dc90fd41174b69bd1d3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708438%2Fblogger-import%2F9e9f16c837dab2bdb0bf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708441%2Fblogger-import%2F14f93defebc9f8ed2f70.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We traveled along Insadong street, where we found these giant toy vending machines! Mike kindly posed for me in front of this mural, and we found a park filled with people playing Janggi!
 
@@ -139,9 +129,7 @@ We traveled along Insadong street, where we found these giant toy vending machin
 
 Our path took us to the packed Gwangjang Market where I found the cutest hand warmers and the softest scarf ever! Sorry, this photo was taken the next day and I will talk about the food then!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708448/blogger-import/1a055005aa7eae9b1f62.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708448/blogger-import/1a055005aa7eae9b1f62.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708452/blogger-import/33c1aae3c039e9e0fd68.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708452/blogger-import/33c1aae3c039e9e0fd68.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708456/blogger-import/7507bffc9cd5079326f3.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708456/blogger-import/7507bffc9cd5079326f3.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708448%2Fblogger-import%2F1a055005aa7eae9b1f62.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708452%2Fblogger-import%2F33c1aae3c039e9e0fd68.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708456%2Fblogger-import%2F7507bffc9cd5079326f3.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 As we made our way back towards our hotel, we saw how colorfully decorated with MASSIVE artistic pieces the Cheonggyecheon stream and downtown Seoul are! It was really fun to see the combination of world sites as well as Christmas decor :)
 
@@ -149,7 +137,7 @@ As we made our way back towards our hotel, we saw how colorfully decorated with 
 
 That night, we ventured out for dinner and found delicious street food on Myeongdong Shopping Street - the spicy wontons were to die for. Have you ever seen an Oreo churro?? It was pretty good! 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708464/blogger-import/e3cd7fe3f5717bd839d8.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708464/blogger-import/e3cd7fe3f5717bd839d8.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708467/blogger-import/5d344fa4a2a2c994ca01.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708467/blogger-import/5d344fa4a2a2c994ca01.jpg)  
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708464%2Fblogger-import%2Fe3cd7fe3f5717bd839d8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708467%2Fblogger-import%2F5d344fa4a2a2c994ca01.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is what the busy shopping street area looked like above ground...
 
@@ -157,6 +145,6 @@ Here is what the busy shopping street area looked like above ground...
 
 And this is it underground! How cool is that?!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708474/blogger-import/535fba6f7fd4a321c2ea.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708474/blogger-import/535fba6f7fd4a321c2ea.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708477/blogger-import/0e19d6e05d20dfb3b307.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708480/blogger-import/33a9493994058ea0153e.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708484/blogger-import/ddd77c01d497c47125f1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785708484/blogger-import/ddd77c01d497c47125f1.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708474%2Fblogger-import%2F535fba6f7fd4a321c2ea.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708480%2Fblogger-import%2F33a9493994058ea0153e.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1785708484%2Fblogger-import%2Fddd77c01d497c47125f1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 I fulfilled my tart promise from the beginning of the VERY long day and settled into our hotel lounge to work on the blog :) Surprised Mike by taking some photos haha! It was a relief to rest finally!
