@@ -28,9 +28,7 @@ While we enjoyed Osaka the previous day, we debated what our last day in Japan w
 
 Ideally, we would've taken three months to explore Japan fully, including the northern, central, southern, and outlying islands. We didn't have enough time on this trip (school is out for a month for winter break) and I'm not ready for the humidity of Asia in the summer! With all of this in mind, we planned an impromptu trip to Hiroshima for the next day - our final, full day in Japan. 
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493299%2Fblogger-import%2Fd39f9c1b42f9243ff603.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506355%2Fblogger-import%2Fd4d387a638dfa6c41895.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706515/blogger-import/3230c75905b86ae57aef.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706519/blogger-import/d39f9c1b42f9243ff603.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706523/blogger-import/d4d387a638dfa6c41895.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706527/blogger-import/02e4815a0b5d46e787f7.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787493299%2Fblogger-import%2Fd39f9c1b42f9243ff603.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787506355%2Fblogger-import%2Fd4d387a638dfa6c41895.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 To do that, meant waking up early and taking the first train out to Hiroshima! Of course, we were really excited to experience another bullet train adventure! If you haven't seen the movie, here's a [trailer](https://www.youtube.com/watch?v=0IOsk2Vlc4o). 
 
@@ -48,13 +46,11 @@ An example of that is here. The plaque says the following, "In early August 1955
 
 There was a section in the museum of items belonging to the victims of the bombings along with statements from their families. I sobbed throughout this entire display.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706570/blogger-import/e52d421eae5fdac4ebe5.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706583/blogger-import/3d2ff4105987864a5c86.jpg)
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1787500965/blogger-import/3d2ff4105987864a5c86.jpg)
 
 Here is a good visual of what the city of Hiroshima looked like pre and post-bombing. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706587/blogger-import/d91749426a9d5c4b7e8c.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706591/blogger-import/dce14f7fcfa3ae8467a8.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706595/blogger-import/6661b5bb92a68edcf9d1.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706599/blogger-import/06d6443f934f95dfb54f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787507313%2Fblogger-import%2Fdce14f7fcfa3ae8467a8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505392%2Fblogger-import%2F6661b5bb92a68edcf9d1.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 Here is the view from the rear of the peace museum and a display telling you what you can see from the window!
 
@@ -62,9 +58,7 @@ Here is the view from the rear of the peace museum and a display telling you wha
 
 It was time to go out and brave the chilly day once more, our walk took us past the Children's Peace Monument, a memorial to the child victims of the bombings. This is typically surrounded by paper cranes.
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706623/blogger-import/9edbe2e90ffe17c92611.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706632/blogger-import/3fa3fc14581bcf5bbee5.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706643/blogger-import/88a9b22cb166ad5a84b9.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706651/blogger-import/d232b9256b2c81eceb8f.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787511621%2Fblogger-import%2F9edbe2e90ffe17c92611.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787496714%2Fblogger-import%2F88a9b22cb166ad5a84b9.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were able to see our next stop on our way to food. We tried to focus on the beauty of the city despite the sadness of the morning. The pizza was delicious and a welcomed warmth!
 
@@ -74,13 +68,13 @@ We made it to the Atomic Bomb Dome, the remains of the Industrial Promotion Hal
 
 One short brisk walk later, we arrived at the Hiroshima Castle to explore the grounds and see the museum within it. 
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706676/blogger-import/665227694665bbbadcfb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706686/blogger-import/559c375d9160bdb99f00.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706696/blogger-import/6d6ca8dce2eb8e57882a.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706707/blogger-import/552551f34fd2fade3a55.jpg)
-
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706716/blogger-import/6015c5cdf5121b40d745.jpg)![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706726/blogger-import/44b7639b93ea8170cac7.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706707/blogger-import/552551f34fd2fade3a55.jpg)
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787509203%2Fblogger-import%2F665227694665bbbadcfb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787494556%2Fblogger-import%2F6d6ca8dce2eb8e57882a.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787504682%2Fblogger-import%2F6015c5cdf5121b40d745.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787502846%2Fblogger-import%2F44b7639b93ea8170cac7.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We were able to see what life was like here in the 16th century, wield a sword, various armor, and the ground ruins.
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706733/blogger-import/a4ce041d5dcdca984283.jpg)
+
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 [](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706733/blogger-import/a4ce041d5dcdca984283.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706743/blogger-import/37fd0b6210d9044d605e.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706753/blogger-import/c77db2ff2aacedfffb01.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706762/blogger-import/bf9342109e425a4b74ed.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785706733/blogger-import/a4ce041d5dcdca984283.jpg)
 
@@ -144,17 +138,17 @@ We couldn't resist the urge to take a photo with this stand outside the castle o
 
 It was a lovely sunset as we walked back to the train station. Naturally, I enjoyed the lovely manhole cover and this sneak peek into next year's trip to...Vietnam!
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707173/blogger-import/e0a2b63095117edf86a2.jpg)
 
-[](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707173/blogger-import/e0a2b63095117edf86a2.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707183/blogger-import/8253426f382d664ca87f.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707193/blogger-import/a90d688a04d413f74bb7.jpg)
+
+
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707202/blogger-import/c11a2d5f4e4092ffa21d.jpg)
 
 Did we have a tight transfer to our next train? Yes. Did I risk it all for a pastry with Nutella (for me) and custard (for Mike)? Also yes. Totally worth the stress and we made the train!
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707212/blogger-import/519d6100bfacd68f1e76.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707222/blogger-import/505c3cce3e49f64d450a.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707231/blogger-import/f4ff92b6fca86c94cceb.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707240/blogger-import/94cbfd64606b575504a6.jpg)
 
-[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707249/blogger-import/86579666dac2f64f497b.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707259/blogger-import/f59745a966bd3db3a682.jpg)[![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707266/blogger-import/e5a2e2d0d6556f1779c4.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707277/blogger-import/e025fde1236b7b8a568e.jpg)
+
+
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707287/blogger-import/07bb99824015b662edae.jpg).jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785707296/blogger-import/2a02f48e6dc1e4ca8eab.jpg).jpg)
 
