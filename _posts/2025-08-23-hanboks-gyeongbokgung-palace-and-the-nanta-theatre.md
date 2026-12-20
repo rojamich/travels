@@ -1,13 +1,28 @@
 ---
-title: "Hanboks, Gyeongbokgung Palace, and the NANTA theatre!"
+title: Hanboks, Gyeongbokgung Palace, and the NANTA theatre!
 date: 2024-12-30
 categories:
   - bamboo-bulgogi
 order: 21
+header:
+  overlay_filter: 0
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785707812/blogger-import/107c1d2618bc79bb2d80.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1785707886/blogger-import/38e6cd730862b5f88e90.jpg
+  teaser_focal_x: 50
+  teaser_focal_y: 56
+  overlay_focal_x: 50
+  overlay_focal_y: 60
 tags:
   - South Korea
+  - Food
+  - Dessert
+  - Adventure
+  - Sight-Seeing
+  - Tours
+  - History
+  - Architecture
 location:
-  name: "Gyeongbokgung Palace, Seoul"
+  name: Gyeongbokgung Palace, Seoul
   lat: 37.5796
   lng: 126.977
 ---
