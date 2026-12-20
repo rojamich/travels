@@ -107,6 +107,10 @@ How cute?!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787505762%2Fblogger-import%2Fb5abc75431fe038fe676.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1787510417%2Fblogger-import%2F236f7a714677e651890a.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
+Pretty amazing they can move like this!
+
+{% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutu.be%2FUoph50H8uQU%22%7D %}
+
 We decided to try the taxis here and Mike hailed one using a local app! The driver was super friendly and we used our limited Japanese to chat.
 
 [![](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699847/blogger-import/901919e316f846a48102.jpg)](https://res.cloudinary.com/dgw35sldo/image/upload/v1785699853/blogger-import/90086cf598a870eb6870.jpg)
