@@ -195,10 +195,17 @@ classes: wide
   {%- if t.lat and t.lng -%}
     {%- assign tlat = t.lat | plus: 0.0 -%}
     {%- assign tlng = t.lng | plus: 0.0 -%}
-    {%- if tlat > north_lat -%}{%- assign north_lat = tlat -%}{%- assign north_place = t.title -%}{%- assign north_url = t.url -%}{%- endif -%}
-    {%- if tlat < south_lat -%}{%- assign south_lat = tlat -%}{%- assign south_place = t.title -%}{%- assign south_url = t.url -%}{%- endif -%}
-    {%- if tlng > east_lng -%}{%- assign east_lng = tlng -%}{%- assign east_place = t.title -%}{%- assign east_url = t.url -%}{%- endif -%}
-    {%- if tlng < west_lng -%}{%- assign west_lng = tlng -%}{%- assign west_place = t.title -%}{%- assign west_url = t.url -%}{%- endif -%}
+    {%- comment -%}
+      Named by the trip's Location, the same way a post is named by its own.
+      A trip with no day posts (Hawaii) is the only thing marking its spot,
+      and its title says nothing about where that is. The title is only the
+      fallback, for a trip with no Location filled in.
+    {%- endcomment -%}
+    {%- assign tname = t.location | strip | default: t.title -%}
+    {%- if tlat > north_lat -%}{%- assign north_lat = tlat -%}{%- assign north_place = tname -%}{%- assign north_url = t.url -%}{%- endif -%}
+    {%- if tlat < south_lat -%}{%- assign south_lat = tlat -%}{%- assign south_place = tname -%}{%- assign south_url = t.url -%}{%- endif -%}
+    {%- if tlng > east_lng -%}{%- assign east_lng = tlng -%}{%- assign east_place = tname -%}{%- assign east_url = t.url -%}{%- endif -%}
+    {%- if tlng < west_lng -%}{%- assign west_lng = tlng -%}{%- assign west_place = tname -%}{%- assign west_url = t.url -%}{%- endif -%}
   {%- endif -%}
   {%- if t.countries -%}
     {%- for c in t.countries -%}
