@@ -32,7 +32,7 @@ Happy birthday honey pants!! Mike turned 35 this week 🤯and we celebrated just
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797859513/bujbfvsmtjdzd5nzzcuw.jpg "I lost obviously but it was still fun and I've been learning a lot!")
 
-We capped off the evening by going for a walk after dinner — a Verdauungsspaziergang (digestion walk) if you will and aimed for Alhambra but ended up no where near it thanks to my navigational skills. Getting lost isn't so bad when it's with the love of your life!
+We capped off the evening by going for a walk after dinner — a Verdauungsspaziergang (digestion walk) if you will and aimed for Alhambra but ended up no where near it thanks to my navigational skills. Getting lost isn't so bad when it's with the love of your life! Another bonus was we had been wanting to see this area of town if we happened to be near it and it was a lovely oops 😂
 
 This is the final week here in Granada and we are excited to see what Seville has in store for us 🙈🌱
 
@@ -46,4 +46,17 @@ Our workouts here have been awesome and we've surprisingly gotten to push oursel
 
 Eventually Id like to be able to do a solo handstand!
 
-The other evening
+We've gotten to try some new pastries here before leaving. This one shop had cookies that looked to die for!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797859517/v7jdhxqdnyq9tbcw7l9t.jpg)
+
+We got a pistachio cookie, kinder cookie, and classic cinnamon roll. They were all divine! Definitely getting one for the train 🍪🚂 I'll obviously not be getting a pistachio one but I'm very happy for Mike anyways haha!
+
+Our favorite restaurants have been revisited as a goodbye, its always hard to leave a delicious spot but I'm keeping my fingers crossed for good foods in Seville!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797859542/hooigkyfa05vrlh8eylp.jpg)
+
+Really scrumptious chicken from the Korean spot near our apartment 🤤\
+The other night we got to walk Alhambra after dark — it was so pretty to see everything lit up!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870555%2Flngjnpxta8ntllrxbctx.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870554%2Fxiiyxlwgm0gugyf065bf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870554%2Fwm4ivrzwkyrb1d7lo4jn.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
