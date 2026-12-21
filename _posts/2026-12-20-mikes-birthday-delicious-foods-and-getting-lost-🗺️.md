@@ -34,7 +34,7 @@ Happy birthday honey pants!! Mike turned 35 this week 🤯and we celebrated just
 
 We capped off the evening by going for a walk after dinner — a Verdauungsspaziergang (digestion walk) if you will and aimed for Alhambra but ended up no where near it thanks to my navigational skills. Getting lost isn't so bad when it's with the love of your life! Another bonus was we had been wanting to see this area of town if we happened to be near it and it was a lovely oops 😂
 
-The next morning, the barista at our nearby Starbucks is SO sweet and gave us free drink coupons for Mike's birthday! He got an iced brown sugar shaken espresso to go along with the latest new pastry we tried: pistachio of course!
+The next morning, the barista at our nearby Starbucks was SO sweet and gave us free drink coupons for Mike's birthday! He got an iced brown sugar shaken espresso to go along with the latest new pastry we tried: pistachio of course!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797871178/eqaqfn08ybli7tnpnh8i.jpg "It didn't taste like pistachio but it wasn't my favorite either. Like a sponge cake I guess? Mike says it wasn't bad but he wouldn't get it again.")
 
