@@ -6,12 +6,12 @@ categories:
 order: 36
 header:
   teaser_focal_x: 50
-  teaser_focal_y: 92
+  teaser_focal_y: 74
   overlay_focal_x: 50
   overlay_focal_y: 64
   overlay_filter: 0.4
-  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797859542/hooigkyfa05vrlh8eylp.jpg
-  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797859517/v7jdhxqdnyq9tbcw7l9t.jpg
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797859517/v7jdhxqdnyq9tbcw7l9t.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797870555/lngjnpxta8ntllrxbctx.jpg
 tags:
   - Food
   - Workout
@@ -63,7 +63,7 @@ Our favorite restaurants have been revisited as a goodbye, its always hard to le
 Really scrumptious chicken from the Korean spot near our apartment 🤤\
 The other night we got to walk Alhambra after dark — it was so pretty to see everything lit up!
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870555%2Flngjnpxta8ntllrxbctx.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870554%2Fxiiyxlwgm0gugyf065bf.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870554%2Fwm4ivrzwkyrb1d7lo4jn.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870555%2Flngjnpxta8ntllrxbctx.jpg%22%7D%2C%7B%22x%22%3A%2291%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870554%2Fxiiyxlwgm0gugyf065bf.jpg%22%7D%2C%7B%22x%22%3A%2241%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870554%2Fwm4ivrzwkyrb1d7lo4jn.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
 We finished the latest Amazing Race Season! No spoilers but Mike's team won so I lost our bet. I'll be doing a **whole month** of meal planning in Tbilisi, Georgia 🫨
 
