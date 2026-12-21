@@ -38,8 +38,6 @@ The next morning, the barista at our nearby Starbucks is SO sweet and gave us fr
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797871178/eqaqfn08ybli7tnpnh8i.jpg "It didn't taste like pistachio but it wasn't my favorite either. Like a sponge cake I guess? Mike says it wasn't bad but he wouldn't get it again.")
 
-This is the final week here in Granada and we are excited to see what Seville has in store for us 🙈🌱
-
 We tried a new recipe this week: Spicy Peanut Chicken Noodles! It was actually really good. I thought the peanut butter would be too overpowering but I put enough chili sauce that it balanced so well 🍝
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797869271/tn62ctzf3eujb5dgjoh5.jpg "It looks like Thai spaghetti!")
