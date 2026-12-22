@@ -46,7 +46,7 @@ Our workouts here have been awesome and we've surprisingly gotten to push oursel
 
 {% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutube.com%2Fshorts%2F4ftA9VO2pkI%22%7D %}
 
- *\    Eventually Id like to be able to do a solo handstand!*
+\     *  Eventually Id like to be able to do a solo handstand!*
 
 There is a tempting pastry shop nearby and we've gotten to try some new pastries here before leaving. This one shop had cookies that looked to die for!
 
@@ -58,8 +58,9 @@ This week we took time to revisit our favorite restaurants as a goodbye. Its alw
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797859542%2Fhooigkyfa05vrlh8eylp.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797936531%2Fgtd020aopglmdblweehk.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795943454%2Fmrgt1s6gkgfxcrv5z11t.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795943453%2Fdibuqzpidknesoq1f3to.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1795943452%2Fj3idiuluusc6rnrthftr.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-The first photo is new, a really scrumptious chicken dish from the Korean spot near our apartment 🤤The second is Mike capturing my bittersweet goodbye! The rest are repeat photos from our favorite spots here: the smash burger spot and Mexican restaurant! I didn't take new photos because I'm usually too hungry to wait, all the best spots don't open til 8pm!\
-The other night we got to walk Alhambra after dark — it was so pretty to see everything lit up!
+The first photo is new, a really scrumptious chicken dish from the Korean spot near our apartment 🤤The second is Mike capturing my bittersweet goodbye! The rest are repeat photos from our favorite Mexican food here 🌮 I didn't take new photos because I'm usually too hungry to wait, all the best spots don't open til 8pm!
+
+After eating the other night we got to walk Alhambra after dark — it was so pretty to see everything lit up!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2230%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870555%2Flngjnpxta8ntllrxbctx.jpg%22%7D%2C%7B%22x%22%3A%2291%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870554%2Fxiiyxlwgm0gugyf065bf.jpg%22%7D%2C%7B%22x%22%3A%2241%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1797870554%2Fwm4ivrzwkyrb1d7lo4jn.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
@@ -67,8 +68,8 @@ We also finished the latest Amazing Race Season! No spoilers but Mike's team won
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1797871027/mgawpwvnylkefojyrjcr.jpg)
 
-Naturally, during TAR (The Amazing Race) we tried a new dessert! This time it was a new oreo flavor: these actually tasted like the fruit, not the fruit-like flavor. Super weird and not my favorite lol. Mike says they weren't bad!
+Naturally, during TAR (The Amazing Race) we tried a new dessert! This time it was a new oreo flavor: these actually tasted like the fruit, not the fruit-like flavor. Super weird and not my favorite lol. Mike says they were fine!
 
-Mike just finished reading [Sharpe's Revenge](https://www.goodreads.com/en/book/show/422567.Sharpe_s_Revenge) by Bernard Cornwell and I'm reading [The Snakehead](https://www.goodreads.com/en/book/show/6004724-the-snakehead) by Patrick Radden Keefe 📖
+Mike just finished reading [Sharpe's Revenge](https://www.goodreads.com/en/book/show/422567.Sharpe_s_Revenge) by Bernard Cornwell (⭐⭐☹️) and I'm reading [The Snakehead](https://www.goodreads.com/en/book/show/6004724-the-snakehead) by Patrick Radden Keefe 📖👍🏻
 
 Today we will be hopping on a train to Seville and getting settled in to our new spot there! Meet you in Seville 📍
