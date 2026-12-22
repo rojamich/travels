@@ -1,9 +1,9 @@
 ---
 title: Mike's Birthday, delicious foods, and getting lost 🗺️
-date: 2026-12-21
+date: 2026-12-22
 categories:
   - our-spanish-home
-order: 36
+order: 37
 header:
   teaser_focal_x: 50
   teaser_focal_y: 74
@@ -69,6 +69,6 @@ We also finished the latest Amazing Race Season! No spoilers but Mike's team won
 
 Naturally, during TAR (The Amazing Race) we tried a new dessert! This time it was a new oreo flavor: these actually tasted like the fruit, not the fruit-like flavor. Super weird and not my favorite lol. Mike says they weren't bad!
 
-Mike is now reading [Sharpe's Revenge](https://www.goodreads.com/en/book/show/422567.Sharpe_s_Revenge) by Bernard Cornwell and I'm reading [The Snakehead](https://www.goodreads.com/en/book/show/6004724-the-snakehead) by Patrick Radden Keefe 📖
+Mike just finished reading [Sharpe's Revenge](https://www.goodreads.com/en/book/show/422567.Sharpe_s_Revenge) by Bernard Cornwell and I'm reading [The Snakehead](https://www.goodreads.com/en/book/show/6004724-the-snakehead) by Patrick Radden Keefe 📖
 
-Tomorrow we will be hopping on a train to Seville and getting settled in to our new spot there! Meet you in Seville 📍
+Today we will be hopping on a train to Seville and getting settled in to our new spot there! Meet you in Seville 📍
