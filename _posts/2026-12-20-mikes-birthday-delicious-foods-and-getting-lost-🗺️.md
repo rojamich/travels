@@ -46,7 +46,7 @@ Our workouts here have been awesome and we've surprisingly gotten to push oursel
 
 {% youtube_block %7B%22url%22%3A%22https%3A%2F%2Fyoutube.com%2Fshorts%2F4ftA9VO2pkI%22%7D %}
 
-\     *  Eventually Id like to be able to do a solo handstand!*
+*Eventually Id like to be able to do a solo handstand!*
 
 There is a tempting pastry shop nearby and we've gotten to try some new pastries here before leaving. This one shop had cookies that looked to die for!
 
