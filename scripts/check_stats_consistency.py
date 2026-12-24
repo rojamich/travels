@@ -215,6 +215,15 @@ if best:
     listed = [x.strip() for x in text(best.group(3)).split("— plus")[0].split("·")]
     check("and names the same countries that page lists", sorted(listed), sorted(top[2]))
 
+# ---------------------------------------------------------------- furthest points
+# A trip with no day posts is marked by its own pin. It used to be named by its
+# title there ("Sharks, Shaved Ice, and Summits") instead of where it was.
+print("\nfurthest points")
+points = [text(x) for x in re.findall(r'class="compass-place">(.*?)</div>', stats, re.S)]
+titles = {text(x) for x in re.findall(r'class="stats-trip-name">(.*?)</span>', stats, re.S)}
+check("north, south, east and west each have a place", len([p for p in points if p]), 4)
+check("each is named by where it is, not by a trip's title", [p for p in points if p in titles], [])
+
 # ---------------------------------------------------------------- admin
 print("\n/admin-stats/")
 try:
