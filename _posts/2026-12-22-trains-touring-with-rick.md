@@ -94,7 +94,7 @@ The next morning we were so refreshed we hit the ground running with a delicious
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%224%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798297460%2Fxaonfvigpadovrgmogu3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798297482%2Fmy8g4fkoqkhglm5rg4l8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798297466%2Fuotntuvy8soyso0ideti.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798297461%2Fhbnbb4zezmqoacxuyrd5.jpg%22%7D%5D%2C%22caption%22%3A%22That's%20a%20chapel%20that%20leads%20you%20down%20into%20the%20archaeological%20remains%20of%20a%20medieval%20fortress!%22%7D %}
 
-It was a beautiful, sunshiney walk with beautiful views of the river ☀️\
+It was a beautiful, sunshiney walk with wonderful views of the river ☀️\
 I was thrilled to find an English/Spanish bookstore here and it's actually run by a girl from South Dakota! She studied abroad here and fell in love with the city (and her Hubby!)
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798297897/greusyzeni8oysp24lae.jpg)
