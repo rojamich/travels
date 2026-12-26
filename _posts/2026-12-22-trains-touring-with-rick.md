@@ -145,11 +145,11 @@ We continued on to see the the Murillo Gardens which used to provide the produce
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798302062/fzpue9krmsdlt9vwrmqe.jpg "It was a tease not to go in, I'd love to revisit!")
 
-The tour took us to Plaza de Santa Cruz and it was originally centered around a synagogue. Unfortunately, in 1391, the racism here came to a boiling point and Christian mobs ravaged the neighborhood. They killed over 4000 Jews and drove 5000 more from their homes. They destroyed the synagogue and put a Christian church on top. This holy cross marks the spot of the atrocities. 
+The tour took us to Plaza de Santa Cruz and it was originally centered around a synagogue. Unfortunately, in 1391, the racism here came to a boiling point and Christian mobs ravaged the neighborhood. They killed over 4,000 Jews and drove 5,000 more from their homes. They destroyed the synagogue and put a Christian church on top. This holy cross marks the spot of the atrocities. 
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798302068/iptiruinulanzivdgqnd.jpg)
 
-This mindset paved the way for the Spanish Inquisition who held big rallies were Jews and heretics were burned a the stake. Due to the Spanish Inquisition, Spain became notorious as the enemy of freedom. Napoleon invaded Spain and the church was demolished under his rule.
+This mindset paved the way for the Spanish Inquisition who held big rallies where Jews and heretics were burned a the stake. Due to the Spanish Inquisition, Spain became notorious as the enemy of freedom. Napoleon invaded Spain and the church was demolished under his rule.
 
 Moving on, we continued through narrow alleyways, also known as "Kissing lanes" because they said neighbors could literally reach across and kiss!
 
