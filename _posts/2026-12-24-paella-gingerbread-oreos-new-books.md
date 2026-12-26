@@ -27,9 +27,9 @@ tags:
   - Dancing
 new_tags: []
 location:
-  name: Seville, Spain
-  lat: 34
-  lng: -5.9953403
+  name: ""
+  lat: ""
+  lng: ""
 stay: night
 toc: false
 ---
