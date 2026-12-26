@@ -45,7 +45,7 @@ The river path was soft and beautiful!
 
 The sun rose and gave me these great silhouettes of palm trees and even the Nao Victoria 500 replica! Thats the ship that completed the first circumnavigation of the globe in the 1500s 🌍🤯 
 
-I ended my run near this gorgeous architecture and chuckled when a little old man playfully shook his head at me. Presumably because I was wearing a tank top. 
+I ended my run near this gorgeous architecture and chuckled when a little old man playfully shook his head at me. Presumably because I was wearing a tank top in the cold! 
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798308202/f2fpc4m4te297mfueasq.jpg)
 
