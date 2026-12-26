@@ -105,3 +105,5 @@ I had a gingerbread latte and we settled in for more football and reading 😍�
 Our apartment managers tipped us off that restaurants were closed on12/24 for dinner service through 12/25 thankfully we'd already gone grocery shopping and made Korean beef bowls & tacos which were really delicious! We'd been trying different restaurants in an effort to have options for Kelli to try different places while she's here! So far we have paella, Japanese food, and Mexican food!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798310813/uidyhdpljvnu64fpsgbk.jpg "Unfortunately I didn't get a photo of the bowls before they were devoured!")
+
+The rest of the Christmas day was spent watching more football and reading — a truly perfect day 😍
