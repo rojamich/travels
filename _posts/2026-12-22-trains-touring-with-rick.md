@@ -44,3 +44,28 @@ As we approached the Cordoba train station, we passed this epic castle that used
 We had a tight connection to our next train towards Seville because we exited security to ensure I could run to customer service. I had to change our tickets for another day! We made it with time to spare and snacked on the platform that was positively packed with people! Thankfully we were in another silent car and we got to continue reading while we watched the sun set 😍
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798294541%2Fwwbeih6sjglkdmn94zk5.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798291812%2Fm3zagece8hmmiiy8kbd3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798294540%2Ftzxdtzedcko6tzn4tpqe.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+We rolled into Seville at 8pm and thankfully grabbed an uber to get to our place — easy peasy 🚗
+
+I'd done research on the train and found a few good food options near our place that would still be open late! We tossed our stuff down and hurried out to eat 🍜🫘🥟
+
+On our walk, we learned:
+
+1. Our neighborhood is filled with those classic, Spanish orange trees
+2. Its completely silent by our apartment
+3. We are within walking distance to the main strip of bars and restaurants on this side of the river
+4. And mosaic is everywhere here!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798295753%2Fhz5yco2ch3feseqrxvbs.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798295750%2Ftoop6vzgfurot3bgwu9q.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798295751%2Fh4qe3g3rwit7ts8q06hl.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+We basked in the decor and loved that there are fewer people here for us to try to walk around!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798295752/sumqdzzahx31huketbe6.jpg)
+
+I was SO ready for some dinner and the restaurant was decorated like Japan — it made us miss it so much!!
+
+Mike chose the chicken ramen while I ordered the spicy chicken gyoza, wontons with chicken and cream cheese. We split the edamame 🤤
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296334%2Fekuf4l7xckkkzw991ivi.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296431%2Fgoyldqmy1twfpgf4r6ir.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296332%2Fyq3rae4mvxbil9i4arjy.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+It was all so delicious and I can't wait to go back! It was time to turn in for the night but we decided to take a quick walk to see our surroundings a bit. Passing the waterfront, we saw people racing over and lights flashing so we headed over there too!
