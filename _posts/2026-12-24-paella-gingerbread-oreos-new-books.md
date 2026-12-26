@@ -1,0 +1,67 @@
+---
+title: Paella, Gingerbread Oreos, & New Books!
+date: 2026-12-25
+categories:
+  - our-spanish-home
+order: 40
+header:
+  teaser_focal_x: 50
+  teaser_focal_y: 50
+  overlay_focal_x: 50
+  overlay_focal_y: 50
+  overlay_filter: 0.4
+  teaser: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798280900/xlic0vhkdgxlppe1cy66.jpg
+  overlay_image: https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798280978/ncvsuk2bzbtezlpgysss.jpg
+tags:
+  - Sunrise
+  - Christmas
+  - Dessert
+  - Coffee
+  - Architecture
+  - Art
+  - Food
+  - Reading
+  - Books
+  - Running
+  - City
+  - Dancing
+new_tags: []
+location:
+  name: Seville, Spain
+  lat: 34
+  lng: -5.9953403
+stay: night
+toc: false
+---
+Another night of peaceful sleep! It was a beautiful and chilly morning so I popped up and took off for a run! 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798307825%2Fm7kofmntsaaxtweq8c7c.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798307828%2Fbyvv0rfzizckasjvjbfa.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798307843%2Fq5stpo7ohvatdednxdol.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The streets and sidewalks were near empty and it felt great just to let loose without dodging anyone. I took off for the river running path and felt so free!
+
+The river path was soft and beautiful!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798307966%2Fpoppd1dznrsbiavdjwsp.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The sun rose and gave me these great silhouettes of palm trees and even the Nao Victoria 500 replica! Thats the ship that completed the first circumnavigation of the globe in the 1500s 🌍🤯 
+
+I ended my run near this gorgeous architecture and chuckled when a little old man playfully shook his head at me. Presumably because I was wearing a tank top. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798308202/f2fpc4m4te297mfueasq.jpg)
+
+We spent the morning reading and I finished my book: The Snakehead by Patrick Radden Keefe and started on [The Writing Retreat](https://www.goodreads.com/en/book/show/61273863-the-writing-retreat) by Julia Bartz! It's SO FLIPPING GOOD!!!\
+Before I knew it, it was time for my nail appointment 💅🏻
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798308384%2Fotdcz77gmjqx0nzorizu.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798308461%2Fg9uoa3tdxnhjgroofcmz.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+These are definitely one of my all-time favorite sets! I keep staring at them 😍 The matte is so magnificent and feels nice too!
+
+That afternoon we had a reservation to try our final Spanish dish and last chance to like Spanish food. I love rice so it was a safe bet that paella would be good! Plus, traditional Valencia paella does not do seafood, instead it has rabbit and chicken. I don't love the thought of eating rabbit though. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798308646%2Fxe9omovrclctalalurhg.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+We were (of course) their first reservation and the first to be seated haha! I'm eating at 130pm, can you blame me?! The restaurant was inside a cool market place — similar to the one in Madrid but more grocery-leaning.
+
+The food finally arrives and....
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798308656%2Fncslz3lxhd2i1wywbupb.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798280900%2Fxlic0vhkdgxlppe1cy66.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
