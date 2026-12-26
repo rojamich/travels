@@ -541,6 +541,9 @@
         window.addEventListener("beforeunload", function () { snapshotForm("beforeunload"); });
 
         cleanOld();
+        // Versions kept before 2026-12-26 still carry the body's markup.
+        // Give that room back now, before the first snapshot needs it.
+        try { if (window.__STORAGE_GUARD) window.__STORAGE_GUARD.slimAll(); } catch (e) {}
         setInterval(function () { snapshotForm("interval"); }, 5 * 1000);
 
         // -----------------------------------------------------------------
@@ -742,45 +745,69 @@
             // screen text, and is still a change worth keeping.
             var dataSig = data ? JSON.stringify(data) : "";
             if (dataSig.length > MAX_SNAPSHOT) { data = null; dataSig = ""; }
+            // With Decap's data in hand, the body's markup is dead weight:
+            // nothing reads it back, and it was 57,000 of the 70,000
+            // characters in each version of her paella post. It stays only
+            // in a version taken from the screen alone. (storage-guard.js
+            // slims versions kept before this the same way.)
+            if (data) {
+              fields = fields.map(function (f) { return { label: f.label, value: f.value }; });
+              signature = JSON.stringify(fields);
+            }
             signature += dataSig;
             if (lastForm[key] === signature) return;
             lastForm[key] = signature;
 
             var storageKey = FORM_PREFIX + key;
-            var history;
-            try { history = JSON.parse(localStorage.getItem(storageKey)) || []; }
-            catch (e) { history = []; }
             var version = { ts: Date.now(), url: location.href, fields: fields };
             if (data) version.data = data;
-            history.push(version);
-            if (history.length > MAX_FORM_HIST) history = history.slice(-MAX_FORM_HIST);
+            function withVersion() {
+              var h;
+              try { h = JSON.parse(localStorage.getItem(storageKey)) || []; }
+              catch (e) { h = []; }
+              if (!Array.isArray(h)) h = [];
+              h.push(version);
+              return h.length > MAX_FORM_HIST ? h.slice(-MAX_FORM_HIST) : h;
+            }
 
             // Make room before asking, not after being refused. The guard
             // drops the oldest versions of the posts she is NOT in first,
             // which is where the space actually is — the old code trimmed
             // this post's history when this post's write failed, sacrificing
             // the one history worth keeping.
+            //
+            // The history is read AFTER that, not before. Read first, it was
+            // the untrimmed one, and writing it back undid the trim: the post
+            // she was in sat at thirty versions whatever the guard did, and on
+            // 2026-12-26 that, with everything else, filled the browser.
             var guard = window.__STORAGE_GUARD;
             if (guard) guard.evict(storageKey);
+            var history = withVersion();
 
             try {
               localStorage.setItem(storageKey, JSON.stringify(history));
             } catch (quotaErr) {
               // Refused anyway: something outside the safety net is using
-              // the room. Give back everything we can and try once more.
-              var freed = guard ? guard.freeSpaceNow() : 0;
+              // the room. Give back everything but this post's newest
+              // version and try once more.
+              var freed = guard ? guard.freeSpaceNow(storageKey) : 0;
+              history = withVersion();
               try {
                 localStorage.setItem(storageKey, JSON.stringify(history));
                 console.warn("[safety-net] storage was full; freed " +
                              Math.round(freed / 1024) + " KB and saved the snapshot");
               } catch (e2) {
-                // Say so out loud. A snapshot that silently did not happen
-                // is the safety net quietly not being there.
+                // Say so, and say what it means. The old wording — "Can't
+                // back up your draft... don't close this tab", in red — read
+                // as "your work isn't saving", and she was right to find that
+                // odd when Save went on working. This copy is a spare kept in
+                // the browser; saving to the blog does not depend on it.
                 console.error("[safety-net] COULD NOT SNAPSHOT — browser storage is " +
                               "full and could not be freed. Run STORAGE_REPORT() to see " +
                               "what is using it.");
-                showToast("Can't back up your draft — browser storage is full. " +
-                          "Your post is still on screen; don't close this tab.", "#c0392b");
+                showToast("This browser is out of space, so the editor couldn't keep its " +
+                          "spare copy of your draft. Saving still works: press Save to keep " +
+                          "your changes.", "#b9770e");
               }
             }
             console.log("[safety-net] " + reason + " -> form snapshot, " +
