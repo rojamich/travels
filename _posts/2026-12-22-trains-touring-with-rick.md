@@ -28,6 +28,10 @@ tags:
   - City
   - Cityscapes
 new_tags: []
+location:
+  name: Seville, Spain
+  lat: 37
+  lng: -5.9953403
 stay: night
 toc: false
 ---
