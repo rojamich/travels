@@ -101,7 +101,7 @@ We stopped at a nearby Asian market and found some of our favorite ingredients b
 
 Later that day, we headed out for lunch and chose a Mexican restaurant. 
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2271%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298159%2Fz8y18irelkq2y8ezgm4i.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2280%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298162%2Fi4fhsiyd8rj7e6aodafw.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2271%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298159%2Fz8y18irelkq2y8ezgm4i.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2280%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298162%2Fi4fhsiyd8rj7e6aodafw.jpg%22%7D%5D%2C%22caption%22%3A%22I%20got%20the%20nachos%20(the%20meat%20is%20incredible)%20and%20we%20tried%20the%20pastor%20%26%20pibil%20tacos!%22%7D %}
 
 It was DELICIOUS. I loved every bite! Mike says its fine. I ended up going back here for dinner later that night lol. Mike found taco bell and also fell in love 🌯😍
 
