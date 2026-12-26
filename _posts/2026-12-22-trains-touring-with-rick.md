@@ -101,4 +101,8 @@ Later that day, we headed out for lunch and chose a Mexican restaurant.
 
 It was DELICIOUS. I loved every bite! Mike says its fine. I ended up going back here for dinner later that night lol. Mike found taco bell and also fell in love 🌯😍
 
-Finally, it was time for a tour with
+Finally, it was time for a tour with Rick Steves and his assistant Lisa (audio tour, that is!) We started at the foot of the Sevilla Cathedral and Giralda Tower!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298637%2Fc79f5aiigql0g8c4kiej.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298635%2Fnhmmcvebmbxofhjfaaeq.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298636%2Fvlxmp28ksxsrw8f3kuou.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+The church was first created as a mosque! As is the theme in every city we've visited in Spain, the Islamic Moors ruled Spain for over 700 years until 1248. This site was vowed to become a cathedral so huge that "anyone who sees it will take us for madmen". It was the largest church for a century — until St. Peter's in Rome! St. Peter's is still the largest church. Seville is the largest Gothic & Catholic cathedral!
