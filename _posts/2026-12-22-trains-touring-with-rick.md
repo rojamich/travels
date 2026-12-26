@@ -1,5 +1,5 @@
 ---
-title: Trains & Touring with Rick!
+title: Seville Doesn't Have Ambiance, it IS Ambiance ⁓ James Michener
 date: 2026-12-23
 categories:
   - our-spanish-home
@@ -90,3 +90,15 @@ It was a beautiful, sunshiney walk with beautiful views of the river ☀️\
 I was thrilled to find an English/Spanish bookstore here and it's actually run by a girl from South Dakota! She studied abroad here and fell in love with the city (and her Hubby!)
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798297897/greusyzeni8oysp24lae.jpg)
+
+The store was BEAUTIFUL and had one of the best selections I've ever seen for an independent shop! We roamed the shelves, in search for ourselves and each other. We originally agreed to a new NYE tradition where we found a book for each other, secretly bought it, and then opened them on NYE to read all night. Unfortunately, we forgot and thought it was for Christmas and we bought books! I do not mind having a bad memory sometimes! I found the perfect book for Mike (no spoilers!) and he spoiled me with three — that man knows the way to my heart!
+
+We stopped at a nearby Asian market and found some of our favorite ingredients before heading to a second grocery store for everything else.
+
+Later that day, we headed out for lunch and chose a Mexican restaurant. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298159%2Fz8y18irelkq2y8ezgm4i.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298162%2Fi4fhsiyd8rj7e6aodafw.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+It was DELICIOUS. I loved every bite! Mike says its fine. I ended up going back here for dinner later that night lol. Mike found taco bell and also fell in love 🌯😍
+
+Finally, it was time for a tour with
