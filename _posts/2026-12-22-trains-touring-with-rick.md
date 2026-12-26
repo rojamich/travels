@@ -80,8 +80,12 @@ What a lovely cityscape view! But that can't be cause for such commotion!
 
 It was a water/lights show for Christmas! It was weird looking from the back but pretty cool nonetheless! We decided to head back and stopped by a corner store for the next morning's breakfast — thankfully, they had all the essentials!
 
-The waterfront and store were only about an 8 minute walk from our place so we had a short walk back to get settled in. This is probably the fastest we have ever gotten moved in and set up. We were in bed by a surprisingly decent hour and slept like the dead! Our apartment is comfortable and the blackout shades work wonders! The shower does not stay hot long enough which was a problem at the last place but we are super comfortable here and the neighbors are dead silent too! What a great spot!\
-\
+The waterfront and store were only about an 8 minute walk from our place so we had a short walk back to get settled in. This is probably the fastest we have ever gotten moved in and set up. We were in bed by a surprisingly decent hour and slept like the dead! Our apartment is comfortable and the blackout shades work wonders! The shower does not stay hot long enough which was a problem at the last place but we are super comfortable here and the neighbors are dead silent too! What a great spot!
+
+This is about the time we learned there was an earthquake in Granada after we left!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798300792/ffm3i1ddeiyn6e8jotxe.png "Three injured 😟")
+
 The next morning we were so refreshed we hit the ground running with a delicious breakfast and off to a bookstore before our first grocery run 📚🥕🛍️
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798297460%2Fxaonfvigpadovrgmogu3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798297482%2Fmy8g4fkoqkhglm5rg4l8.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798297466%2Fuotntuvy8soyso0ideti.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798297461%2Fhbnbb4zezmqoacxuyrd5.jpg%22%7D%5D%2C%22caption%22%3A%22That's%20a%20chapel%20that%20leads%20you%20down%20into%20the%20archaeological%20remains%20a%20medieval%20fortress!%22%7D %}
@@ -105,4 +109,20 @@ Finally, it was time for a tour with Rick Steves and his assistant Lisa (audio t
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298637%2Fc79f5aiigql0g8c4kiej.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298635%2Fnhmmcvebmbxofhjfaaeq.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798298636%2Fvlxmp28ksxsrw8f3kuou.jpg%22%7D%5D%2C%22caption%22%3A%22The%20tower%20you%20see%20here%20used%20to%20be%20a%20minaret%20which%20would%20be%20used%20for%20the%20call%20to%20prayer%20when%20it%20was%20still%20controlled%20by%20the%20Moors.%20The%20muezzin%20would%20ride%20a%20donkey%20all%20the%20way%20to%20the%20top%2C%20five%20times%20a%20day!%22%7D %}
 
-The church was first created as a mosque! As is the theme in every city we've visited in Spain, the Islamic Moors ruled Spain for over 700 years until 1248. This site was vowed to become a cathedral so huge that "anyone who sees it will take us for madmen". It was the largest church for a century — until St. Peter's in Rome! St. Peter's is still the largest church. Seville is the largest Gothic & Catholic cathedral!
+The church was first created as a mosque! As is the theme in every city we've visited in Spain, the Islamic Moors ruled Spain for over 700 years until 1248. This site was vowed to become a cathedral so huge that "anyone who sees it will take us for madmen". It was the largest church for a century — until St. Peter's in Rome! St. Peter's is still the largest church. Seville is the largest Gothic & Catholic cathedral, the size of an entire Manhattan block!
+
+Strolling down the lane beside the church, we learned this was a popular spot for German merchants, the street is even named "Calle Alemanes" aka German Street!
+
+We headed down the busy street which is pedestrian only, minus the tram!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798300224%2Fd2qrryzeongue64hqofv.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798300226%2Fhpfdjzhiqz8cgu8rlunp.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Circling the church, we were able to see the tourist entrance:
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798300299/jywilmrxbc9xbuwt6vro.jpg)
+
+Before heading towards the Alcazar, we noticed so many things are named "Virgen" this and Virgen that. They love their virgins here! 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798300864/j1dlwws0gscjpvgrugm5.jpg)
+
+The Alcazar is a massive royal palace and is home for Spain's rulers, before that , it was a 10th century castle for Moorish rulers! \[Spoiler!] I can't wait to see it in a few days!
