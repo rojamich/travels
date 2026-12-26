@@ -129,7 +129,7 @@ Before heading towards the Alcazar, we noticed so many things are named "Virgen"
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798300864/j1dlwws0gscjpvgrugm5.jpg)
 
-The Alcazar is a massive royal palace and is still the home for Spain's royals today, before that, it was a 10th century castle for Moorish rulers! This makes it the oldest royals residence in Europe! 
+The Alcazar is a massive royal palace and is still the home for Spain's royals today, before that, it was a 10th century castle for Moorish rulers! This makes it the oldest royal residence in Europe! 
 
 \[Spoiler!] I can't wait to see it in a few days! 
 
