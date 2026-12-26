@@ -31,4 +31,12 @@ toc: false
 ---
 Today was our moving day Granada ➡️ Seville, Spain! We enjoyed our last breakfast in the apartment, watched some football and packed up 🎒🎒Our checkout time was 11am and we had our train departure at 3pm so we worked at the Starbucks down the street until it was time to get going. Fully stocked on snacks, we decided to walk to the train station (25 mins with our bags!) it was a good workout but probably would've been easier on a day with less rain 🌧️
 
-There wasn't much seating at the station so we stood and scarfed down some McDonalds while we waited. We shuffled through security and headed to our train car. It was dead silent in our car! I couldn't believe how quiet it was, I could hear the man across the aisle breathing!
+There wasn't much seating at the station so we stood and scarfed down some McDonalds while we waited. We shuffled through security and headed to our train car. It was dead silent in our car! I couldn't believe how quiet it was, I could hear the man across the aisle breathing! 
+
+We could see the storm rolling in over the mountains as we wove through the valley towards Cordoba. 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798293016%2Fyypza0zbtzsdiorotfq3.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798293016%2Fh1ycyz4paqlqfhnrch04.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798293016%2Fpimvh9tdfnopv9g5t5no.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+As we approached the Cordoba train station, we passed this epic castle that used to be a Roman fort!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798294224%2Fkv4nc4hd3b2sqijsocsr.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798294225%2Fzd8wa1wnry7iy4kahlzw.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
