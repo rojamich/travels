@@ -72,7 +72,7 @@ I was SO ready for some dinner and the restaurant was decorated like Japan — i
 
 Mike chose the chicken ramen while I ordered the spicy chicken gyoza, wontons with chicken and cream cheese. We split the edamame 🤤
 
-{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296334%2Fekuf4l7xckkkzw991ivi.jpg%22%7D%2C%7B%22x%22%3A%2268%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296431%2Fgoyldqmy1twfpgf4r6ir.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2278%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296332%2Fyq3rae4mvxbil9i4arjy.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296334%2Fekuf4l7xckkkzw991ivi.jpg%22%7D%2C%7B%22x%22%3A%2268%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296431%2Fgoyldqmy1twfpgf4r6ir.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2278%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798296332%2Fyq3rae4mvxbil9i4arjy.jpg%22%7D%5D%2C%22caption%22%3A%22Mike%20says%20we%20%5C%22split%5C%22%20the%20edamame%20(98-2)%20I%20had%2098%25%20%F0%9F%98%82%22%7D %}
 
 It was all so delicious and I can't wait to go back! It was time to turn in for the night but we decided to take a quick walk to see our surroundings a bit. Passing the waterfront, we saw people racing over and lights flashing so we headed over there too!
 
@@ -84,9 +84,9 @@ What a lovely cityscape view! But that can't be cause for such commotion!
 
 It was a water/lights show for Christmas! It was weird looking from the back but pretty cool nonetheless! We decided to head back and stopped by a corner store for the next morning's breakfast — thankfully, they had all the essentials!
 
-The waterfront and store were only about an 8 minute walk from our place so we had a short walk back to get settled in. This is probably the fastest we have ever gotten moved in and set up. We were in bed by a surprisingly decent hour and slept like the dead! Our apartment is comfortable and the blackout shades work wonders! The shower does not stay hot long enough which was a problem at the last place but we are super comfortable here and the neighbors are dead silent too! What a great spot!
+The waterfront and store were only about an 8 minute walk from our place so we had a short walk back to get settled in. This is probably the fastest we have ever gotten moved in and set up. We were in bed by a surprisingly decent hour and slept like the dead! Our apartment is comfortable and the blackout shades work wonders! The shower does not stay hot long enough which was also a problem at the last place but we are super comfortable here and the neighbors are dead silent too! What a great spot!
 
-This is about the time we learned there was an earthquake in Granada after we left!
+This is about the time we learned there was an earthquake in Granada right after we left!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798300792/ffm3i1ddeiyn6e8jotxe.png "Three injured 😟")
 
