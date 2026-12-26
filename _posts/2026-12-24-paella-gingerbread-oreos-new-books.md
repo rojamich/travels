@@ -68,7 +68,7 @@ The food finally arrives and....
 
 HOLE-LEE-SHEET!!!! THE SIZE OF THIS DISH!! It was bigger than a basketball. Bigger than the large microwave plate. Bigger than A SKILLET! Bigger than the MOON!! Ok fine it wasn't as big as the moon but it was really big. Trust me. The sweet Italian gentleman next to us was awestruck by its size as well. We dug in and the sauce wasn't too bad. I ate the rice and butter beans. That's a new bean for me too! Mike convinced me to try the meat and it was...dry. I did not try the snails because no. Mike really liked the paella! There was SO much of it we could never hope to eat it all so we offered our neighbor some. We read that paella is a two-person minimum dish so he wouldn't have been able to order it himself. He only spoke Italian but gratefully took some! The waitress came by and saw him dishing some out and hurriedly asked if I had shared with him. I said yes! And she asked if I was sure and I said yes lol! Then we asked for a take home box and it was STILL two more servings even after our neighbor had seconds!! 
 
-In search of a full meal for me we ended up at... that Mexican restaurant! Man, its so good! We enjoyed walking around the city on the way over there and...what?! No freaking way!!!!!
+I'd spied a gingerbread cookie at the market when we entered so we headed back to that stall but it was closed! We combed through pastry shops online to run to and came up with a few that looked promising! Gingerbread cookie for Christmas day was our official mission. After hunting through six different shops, we only had one chance left... but we need to get me a full meal first! We ended up at... that Mexican restaurant! Man, its so good! We enjoyed walking around the city on the way over there and...what?! No freaking way!!!!!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2218%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798309665%2Fouiqqbd1ishn6mtxdy2p.jpg%22%7D%2C%7B%22x%22%3A%2244%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798309650%2Fyl7ikodhsvdeut1cwmwx.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
@@ -78,7 +78,9 @@ Looking out into the city from beneath the mushrooms you see this lovely archite
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2240%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798310180%2Fxx9iz6b2zuw2tqccvkzp.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798310179%2Fqzdv9mfpgm05biyjmd5u.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
 
-Can't wait to see more of this soon! On our way to gelato, we also saw this beautiful building. Seville is so impressive!
+Can't wait to see more of this soon! We made a quick stop at the grocery store where we found... gingerbread oreos! I'm so eager to have these tomorrow!
+
+It was time for a dessert and we made our way to gelato, we also saw this beautiful building. Seville is so impressive!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798310193/nuasuny5jgw4akeup3uv.jpg)
 
