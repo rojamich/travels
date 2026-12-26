@@ -130,3 +130,21 @@ The Alcazar is a massive royal palace and is home for Spain's rulers, before tha
 We were able to walk through the courtyard and could still see the Giralda Tower in the distance!
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798301047/dauzdngkkaots5d557nr.jpg "Reminder: do not eat the oranges! They're super bitter and you can get a fine for picking one!")
+
+We walked through the barrio Santa Cruz aka the Jewish Quarter which was used to segregate Jewish from the neighbors. Eventually they were driven out. The neighborhood gave way to Calle Agua which means Water street. It has residences with big courtyards and flowers that look like they're trying to escape. Pretty poetic for the history here. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798301946/hvorpckmkunqpyoomuxk.jpg)
+
+We continued on to see the the Murillo Gardens which used to provide the produce for the Alcazar! Literally feeding hundreds of people! 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798302062/fzpue9krmsdlt9vwrmqe.jpg "It was a tease not to go in, I'd love to revisit!")
+
+The tour took us to Plaza de Santa Cruz and it was originally centered around a synagogue. Unfortunately, in 1391, the racism here came to a boiling point and Christian mobs ravaged the neighborhood. They killed over 4000 Jews and drove 5000 more from their homes. They destroyed the synagogue and put a Christian church on top. This holy cross marks the spot of the atrocities. 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798302068/iptiruinulanzivdgqnd.jpg)
+
+This mindset paved the way for the Spanish Inquisition who held big rallies were Jews and heretics were burned a the stake. Due to the Spanish Inquisition, Spain became notorious as the enemy of freedom. Napoleon invaded Spain and the church was demolished under his rule.
+
+Moving on, we continued through narrow alleyways, also known as "Kissing lanes" because they said neighbors could literally reach across and kiss!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798302798%2Findcuhcvkcyybwwoi2x2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798302795%2Fhrwsaagnil0h7rnp0x0p.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798302792%2Fn5ysoh9efskbxckseigr.jpg%22%7D%5D%2C%22caption%22%3A%22Mike%20promised%20we%20could%20test%20this%20theory%20later%20so%20stay%20tuned%20for%20that%20%F0%9F%98%89%22%7D %}
