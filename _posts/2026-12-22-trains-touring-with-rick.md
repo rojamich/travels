@@ -125,4 +125,8 @@ Before heading towards the Alcazar, we noticed so many things are named "Virgen"
 
 ![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798300864/j1dlwws0gscjpvgrugm5.jpg)
 
-The Alcazar is a massive royal palace and is home for Spain's rulers, before that , it was a 10th century castle for Moorish rulers! \[Spoiler!] I can't wait to see it in a few days!
+The Alcazar is a massive royal palace and is home for Spain's rulers, before that , it was a 10th century castle for Moorish rulers! \[Spoiler!] I can't wait to see it in a few days! 
+
+We were able to walk through the courtyard and could still see the Giralda Tower in the distance!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798301047/dauzdngkkaots5d557nr.jpg "Reminder: do not eat the oranges! They're super bitter and you can get a fine for picking one!")
