@@ -148,3 +148,21 @@ This mindset paved the way for the Spanish Inquisition who held big rallies were
 Moving on, we continued through narrow alleyways, also known as "Kissing lanes" because they said neighbors could literally reach across and kiss!
 
 {% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798302798%2Findcuhcvkcyybwwoi2x2.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798302795%2Fhrwsaagnil0h7rnp0x0p.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798302792%2Fn5ysoh9efskbxckseigr.jpg%22%7D%5D%2C%22caption%22%3A%22Mike%20promised%20we%20could%20test%20this%20theory%20later%20so%20stay%20tuned%20for%20that%20%F0%9F%98%89%22%7D %}
+
+We wound our way back to the start of the tour, passing by more iconic orange trees, a beautiful view of the alcazar, and Christmas decor!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798302934%2Foxns9xlfnjs1miuldjfl.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798302938%2Fgrfql2xsmw6j9uwkdime.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798303434%2Fi9muslwwikbhhnnmywo2.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+It was time for our massage so we headed to our appointment and found true relaxation! What an awesome and productive stay! This has seriously been such a great start to Seville!
+
+That evening, we were treated to the lit up city views on our way back to the apartment!
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798303570%2Ftxfidkafaoniapsnbd7b.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798303573%2Fkfdgjk1lnogs8d6pkhtd.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+Back at home, we exchanged books and got straight to reading! 
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798303651/ihk8lbee7wcpfjmk8r3y.jpg)
+
+I got Mike [Packing for Mars: The Curious Science of Life in the Void](https://www.goodreads.com/en/book/show/9542311-packing-for-mars) by Mary Roach because he loves armchair travel! He spoiled me with these three!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798303763/b8oykmn2mfgqltzd0nkx.png "I am SO excited to get into these!!")
