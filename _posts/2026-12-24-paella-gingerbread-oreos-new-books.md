@@ -92,4 +92,14 @@ The rest of the day called for watching football and reading books. I am flying 
 
 🌲❄️🎄🎁🌲❄️🎄🎁🌲❄️🎄🎁🌲❄️🎄🎁🌲❄️🎄🎁🌲❄️🎄🎁🌲❄️🎄🎁🌲❄️🎄🎁🌲❄️🎄🎁
 
-Christmas morning
+Christmas morning I headed out to dance and Mike met me to grab coffee on the way home! 
+
+{% gallery_block %7B%22photos%22%3A%5B%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798310434%2Fsw1rduodj50zo4nkgtut.jpg%22%7D%2C%7B%22x%22%3A%2250%22%2C%22y%22%3A%2250%22%2C%22image%22%3A%22https%3A%2F%2Fres.cloudinary.com%2Fdgw35sldo%2Fimage%2Fupload%2Fc_limit%2Cf_auto%2Cq_auto%2Cw_1200%2Fv1798310436%2Fasrgjb0zplxpriex4kmu.jpg%22%7D%5D%2C%22caption%22%3A%22%22%7D %}
+
+I had a gingerbread latte and we settled in for more football and reading 😍🏈📖
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798310800/yq1zc3u8eipj8y1qk1rp.jpg "Check out the new Oreo flavor!! They're amazing!!")
+
+Our apartment managers tipped us off that restaurants were closed 12/24 dinner - 12/25 so we made Korean beef bowls & tacos which were really delicious!
+
+![](https://res.cloudinary.com/dgw35sldo/image/upload/c_limit,f_auto,q_auto,w_1200/v1798310813/uidyhdpljvnu64fpsgbk.jpg "Unfortunately I didn't get a photo of the bowls before they were devoured!")
