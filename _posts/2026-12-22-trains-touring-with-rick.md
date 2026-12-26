@@ -30,7 +30,7 @@ tags:
 new_tags: []
 location:
   name: Seville, Spain
-  lat: 37
+  lat: 37.3886303
   lng: -5.9953403
 stay: night
 toc: false
